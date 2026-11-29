@@ -10,14 +10,6 @@ export interface OklabColor {
 	b: number;
 }
 
-export function getLuminance(rgb: RgbColor): number {
-	// Using relative luminance formula
-	const r = rgb.r / 255;
-	const g = rgb.g / 255;
-	const b = rgb.b / 255;
-	return 0.2126 * r + 0.7152 * g + 0.0722 * b;
-}
-
 export function rgbToOklab(rgb: RgbColor): OklabColor {
 	// Normalize RGB values to 0-1
 	let r = rgb.r / 255;

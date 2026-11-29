@@ -15,8 +15,8 @@ Technique inspired by and aligned with Lean Rada’s [“Minimal CSS-only blurry
 
 Each image is reduced to 20 bits of information:
 
-- 12 bits: six 2-bit greyscale components arranged in a 3×2 grid
-- 8 bits: base color in Oklab — 2 bits for L, 3 bits for a, 3 bits for b
+- 12 bits: six 2-bit greyscale components arranged in a 3×2 grid, each storing how much lighter or darker that cell is than the base color
+- 8 bits: base color (the dominant color of the image) in Oklab — 2 bits for L, 3 bits for a, 3 bits for b
 
 The 20-bit value is offset by 2^19 to keep it comfortably within CSS integer precision limits and then exposed to the browser as:
 
@@ -77,7 +77,8 @@ Any element with a `style` attribute containing `--lqip:` gets the placeholder b
 ```ts
 export interface LQIPOptions {
 	/**
-	 * Fast mode resizes to 64px (longest side) before analysis.
+	 * Fast mode derives the grid from a copy of the image downscaled to
+	 * 64px (longest side), rather than from the full-size image.
 	 * Default: true
 	 */
 	fast?: boolean;
@@ -93,7 +94,10 @@ export async function generateLQIP(
 
 - This is intentionally a very low-fidelity placeholder — it should render instantly and be unobtrusive. It’s not a thumbnail replacement.
 - The technique assumes images have a sensible dominant color and broad structure that a 3×2 grid can suggest.
-- The decoder requires modern (baseline 2023) CSS features: `mod()`, `oklab()`
+- The base color has only 8 bits, with lightness limited to the range 0.2–0.8, so very dark, very light and very saturated images are approximated.
+- EXIF orientation is applied, so the placeholder matches the image as browsers display it.
+- Images with transparency are supported: the placeholder is based on the visible pixels only. Keep in mind that the placeholder is a background, so it stays visible through the transparent parts of the image after it has loaded.
+- The decoder requires modern CSS features: `mod()`, `round()`, `pow()`, `oklab()` and relative color syntax (`rgb(from …)`). These are available in Chrome 125+, Firefox 128+ and Safari 18+. Older browsers show no placeholder.
 
 ## Acknowledgements
 

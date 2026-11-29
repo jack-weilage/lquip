@@ -18,6 +18,7 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.1.4",
+		"@changesets/cli": "^3.1.0",
 		"@types/bun": "^1.2.19",
 		"typescript": "^5.9.2"
 	},
@@ -40,6 +41,9 @@
 		"test": "bun test",
 		"lint": "biome check",
 		"format": "biome format --write",
+		"changeset": "changeset",
+		"version-packages": "changeset version",
+		"release": "bun run build && changeset publish",
 		"prepublishOnly": "bun run build"
 	},
 	"type": "module"

@@ -104,5 +104,6 @@
 			rgb(from var(--lqip-cf-clr) r g b / calc(var(--lqip-stop20))) 80%,
 			rgb(from var(--lqip-cf-clr) r g b / calc(var(--lqip-stop10))) 90%,
 			transparent
-		), linear-gradient(0deg, var(--lqip-base-clr), var(--lqip-base-clr));
+		),
+		linear-gradient(0deg, var(--lqip-base-clr), var(--lqip-base-clr));
 }

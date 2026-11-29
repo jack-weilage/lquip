@@ -11,6 +11,7 @@
 		// Declaration files
 		"declaration": true,
 		"declarationDir": "dist",
+		"rootDir": "src",
 		"emitDeclarationOnly": true,
 
 		// Best practices
@@ -24,5 +25,6 @@
 		"noUnusedLocals": false,
 		"noUnusedParameters": false,
 		"noPropertyAccessFromIndexSignature": false
-	}
+	},
+	"include": ["src"]
 }

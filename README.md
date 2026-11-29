@@ -76,16 +76,16 @@ Any element with a `style` attribute containing `--lqip:` gets the placeholder b
 
 ```ts
 export interface LQIPOptions {
-  /**
-   * Fast mode resizes to 64px (longest side) before analysis.
-   * Default: true
-   */
-  fast?: boolean;
+	/**
+	 * Fast mode resizes to 64px (longest side) before analysis.
+	 * Default: true
+	 */
+	fast?: boolean;
 }
 
 export async function generateLQIP(
-  input: import("sharp").SharpInput,
-  options?: LQIPOptions,
+	input: import("sharp").SharpInput,
+	options?: LQIPOptions,
 ): Promise<number>;
 ```
 

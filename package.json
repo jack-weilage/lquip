@@ -14,13 +14,13 @@
 	"module": "dist/index.js",
 	"types": "dist/index.d.ts",
 	"dependencies": {
-		"sharp": "^0.34.3"
+		"sharp": "^0.34.3 || ^0.35.0"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.1.4",
+		"@biomejs/biome": "^2.6.9",
 		"@changesets/cli": "^3.1.0",
-		"@types/bun": "^1.2.19",
-		"typescript": "^5.9.2"
+		"@types/bun": "^1.4.5",
+		"typescript": "^7.0.2"
 	},
 	"files": [
 		"dist",
@@ -28,16 +28,16 @@
 	],
 	"exports": {
 		".": {
-			"require": "./dist/index.js",
-			"import": "./dist/index.js",
-			"types": "./dist/index.d.ts"
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
 		},
 		"./css": "./dist/lqip-decoder.css"
 	},
 	"scripts": {
-		"build": "bun build src/index.ts --outdir dist --target node && bun run build:css && bun run build:types",
+		"build": "rm -rf dist && bun build src/index.ts --outdir dist --target node --packages external && bun run build:css && bun run build:types",
 		"build:css": "bun build src/css/lqip-decoder.css --outfile dist/lqip-decoder.css",
-		"build:types": "tsc -p tsconfig.json",
+		"build:types": "tsc -p tsconfig.build.json",
+		"typecheck": "tsc -p tsconfig.json --noEmit",
 		"test": "bun test",
 		"lint": "biome check",
 		"format": "biome format --write",

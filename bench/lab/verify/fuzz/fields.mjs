@@ -61,7 +61,9 @@ for (const m of await all()) {
 	payloads.forEach((N, i) => {
 		const tag = list.get(N);
 		const want = m.fields.map((f) => Number(f.want(N)));
-		const wrong = m.fields.map((f, j) => (got[i][j] === want[j] ? null : `${f.name}: got ${got[i][j]} want ${want[j]}`)).filter(Boolean);
+		// typed <number> values are re-serialised with 6 significant digits, so huge top-field values (far out of range) are compared at that precision
+		const same = (g, w) => g === w || (Math.abs(w) >= 1e6 && g === Number(w.toPrecision(6)));
+		const wrong = m.fields.map((f, j) => (same(got[i][j], want[j]) ? null : `${f.name}: got ${got[i][j]} want ${want[j]}`)).filter(Boolean);
 		const emit = N >= lo && N <= hi;
 		const c = classes.get(tag) ?? { n: 0, bad: 0, badInRange: 0, examples: [] };
 		c.n++;
@@ -73,7 +75,7 @@ for (const m of await all()) {
 			if (examples.length < 40) examples.push({ payload: String(N), tag, emit, wrong });
 		}
 		// the JS model's own unpack (float) against the exact intent, where an encoder could emit the payload
-		if (emit) { const mu = m.modelUnpack(Number(N)); const w2 = m.kind === "tclow" || m.kind === "prog" || m.kind === "enc20" ? want : want; if (mu.some((v, j) => v !== w2[j])) modelBad++; }
+		if (emit) { const mu = m.modelUnpack(Number(N)); if (mu.some((v, j) => v !== want[j])) modelBad++; }
 		classes.set(tag, c);
 	});
 	const bad = [...classes.entries()].filter(([, c]) => c.bad);

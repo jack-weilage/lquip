@@ -3,3 +3,13 @@ s103-n10x7 pool=4x3,weight=16     dE 7.175 ssim 0.510 chroma 2.17 sat 0.93 | 103
 s103-n10x7 pool=4x3,weight=30     dE 7.406 ssim 0.481 chroma 2.12 sat 0.92 | 102 bits, 44 comps (19 chroma) 36.0 B
 s103-n10x7 pool=5x4,weight=24     dE 7.357 ssim 0.485 chroma 2.10 sat 0.93 | 103 bits, 45 comps (20 chroma) 36.0 B
 s103-n10x7 pool=6x4,weight=40     dE 7.649 ssim 0.439 chroma 2.03 sat 0.93 | 102 bits, 43 comps (24 chroma) 36.0 B
+s149-n12x8 pool=2x2,weight=3      dE 6.277 ssim 0.645 chroma 2.39 sat 0.88 | 149 bits, 64 comps (7 chroma) 51.0 B
+s149-n12x8 pool=4x3,weight=16     dE 6.475 ssim 0.595 chroma 2.06 sat 0.92 | 149 bits, 63 comps (20 chroma) 51.0 B
+s149-n12x8 pool=4x3,weight=30     dE 6.579 ssim 0.576 chroma 2.02 sat 0.93 | 149 bits, 63 comps (22 chroma) 51.0 B
+s149-n12x8 pool=5x4,weight=24     dE 6.729 ssim 0.551 chroma 1.95 sat 0.93 | 148 bits, 65 comps (28 chroma) 51.0 B
+s149-n12x8 pool=6x4,weight=40     dE 6.913 ssim 0.525 chroma 1.92 sat 0.94 | 149 bits, 62 comps (32 chroma) 51.0 B
+f265-n12x8 pool=2x2,weight=3      dE 5.603 ssim 0.729 chroma 2.27 sat 0.87 | 265 bits, 100 comps (8 chroma) 92.7 B
+f265-n12x8 pool=4x3,weight=16     dE 5.607 ssim 0.696 chroma 1.94 sat 0.91 | 264 bits, 102 comps (24 chroma) 92.8 B
+f265-n12x8 pool=4x3,weight=30     dE 5.624 ssim 0.694 chroma 1.94 sat 0.91 | 265 bits, 100 comps (24 chroma) 92.8 B
+f265-n12x8 pool=5x4,weight=24     dE 5.733 ssim 0.667 chroma 1.78 sat 0.92 | 265 bits, 103 comps (39 chroma) 92.8 B
+f265-n12x8 pool=6x4,weight=40     dE 5.868 ssim 0.646 chroma 1.76 sat 0.94 | 265 bits, 104 comps (46 chroma) 92.7 B

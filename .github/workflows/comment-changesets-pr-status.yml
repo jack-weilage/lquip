@@ -1,0 +1,44 @@
+name: Comment Changesets PR Status
+
+# Comments on each pull request to say whether it includes a changeset. It does not block merging.
+#
+# `pull_request_target` is used so this also works for pull requests from forks. It runs with the
+# permissions of this repository, so it must never execute code from the pull request: the steps
+# below only check out and read files.
+on:
+    pull_request_target:
+
+# Reset permissions, each job asks for what it needs
+permissions: {}
+
+# Avoid concurrent runs for the same pull request
+concurrency:
+    group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+
+jobs:
+    pr-status:
+        # Skip the release pull request, it never has changesets
+        if: ${{ !startsWith(github.head_ref, 'changeset-release/') }}
+        runs-on: ubuntu-slim
+        permissions:
+            contents: read # to check out repo (actions/checkout)
+        outputs:
+            comment-body: ${{ steps.pr-status.outputs.comment-body }}
+        steps:
+            - name: Check out repo
+              uses: actions/checkout@v7
+
+            - name: Generate PR status
+              id: pr-status
+              uses: changesets/action/pr-status@v2
+
+    pr-comment:
+        needs: pr-status
+        runs-on: ubuntu-slim
+        permissions:
+            pull-requests: write # to create and update comments on PRs (changesets/action/pr-comment)
+        steps:
+            - name: Comment on PR
+              uses: changesets/action/pr-comment@v2
+              with:
+                  body: ${{ needs.pr-status.outputs.comment-body }}

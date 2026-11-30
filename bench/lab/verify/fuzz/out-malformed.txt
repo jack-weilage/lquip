@@ -1,0 +1,424 @@
+
+lab-tclow-sep-d6
+  valid reference            "334905"                                         PICTURE (channel range 74)                 model diff mean 0.47 max 1.7
+  valid all-max              "967679"                                         PICTURE (channel range 244)                model diff mean 0.44 max 1.8
+  (attribute absent)         "(absent)"                                       NOTHING                                    
+  empty                      ""                                               NOTHING                                    
+  one space                  " "                                              NOTHING                                    
+  zero                       "0"                                              PICTURE (channel range 88)                 model diff mean 0.43 max 1.7
+  leading zeros              "000334905"                                      PICTURE (channel range 74)                 = reference model diff mean 0.47 max 1.7
+  leading +                  "+334905"                                        PICTURE (channel range 74)                 model diff mean 0.47 max 1.8
+  spaces around              "  334905  "                                     PICTURE (channel range 74)                 = reference model diff mean 0.47 max 1.7
+  tab/newline around         "\t334905\n"                                     PICTURE (channel range 74)                 = reference model diff mean 0.47 max 1.7
+  negative small             "-1"                                             PICTURE (channel range 254)                
+  negative                   "-334905"                                        PICTURE (channel range 8)                  
+  exponent 1e5               "1e5"                                            PICTURE (channel range 39)                 
+  exponent 1e15              "1e15"                                           PICTURE (channel range 54)                 
+  exponent 1E15              "1E15"                                           PICTURE (channel range 54)                 
+  exponent 1.5e3             "1.5e3"                                          PICTURE (channel range 126)                
+  decimal point .7           "334905.7"                                       PICTURE (channel range 80)                 
+  decimal .5                 ".5"                                             PICTURE (channel range 117)                
+  trailing dot               "334905."                                        NOTHING                                    
+  two numbers                "12 34"                                          NOTHING                                    
+  comma list                 "12,34"                                          NOTHING                                    
+  text abc                   "abc"                                            NOTHING                                    
+  text red                   "red"                                            NOTHING                                    
+  text NaN                   "NaN"                                            PICTURE (channel range 87)                 
+  text infinity              "infinity"                                       PICTURE (channel range 57)                 
+  hex 0x1F                   "0x1F"                                           NOTHING                                    
+  hash #123456               "#123456"                                        NOTHING                                    
+  fullwidth digits           "１２３４５"                                          NOTHING                                    
+  underscore 1_000           "1_000"                                          NOTHING                                    
+  unit 123px                 "123px"                                          NOTHING                                    
+  percent 50%                "50%"                                            NOTHING                                    
+  calc(100 + 23)             "calc(100 + 23)"                                 PICTURE (channel range 255)                
+  var(--nope)                "var(--nope)"                                    NOTHING                                    
+  semicolon 1;2              "1;2"                                            NOTHING                                    
+  close paren 1)             "1)"                                             NOTHING                                    
+  cap (first out of range)   "967680"                                         PICTURE (channel range 86)                 
+  cap + 1                    "967681"                                         PICTURE (channel range 144)                
+  below min                  "-2"                                             PICTURE (channel range 225)                
+  2^53                       "9007199254740992"                               PICTURE (channel range 14)                 
+  2^53 + 1                   "9007199254740993"                               PICTURE (channel range 14)                 
+  17 digits                  "12345678901234567"                              PICTURE (channel range 6)                  
+  20 digits                  "12345678901234567890"                           PICTURE (channel range 33)                 
+  40 digits                  "9999999999999999999999999999999999999999"       PICTURE (channel range 29)                 
+  400 digits                 "99999999999999999999…(400 chars)"               PICTURE (channel range 29)                 
+  1e400                      "1e400"                                          PICTURE (channel range 29)                 
+  -1e400                     "-1e400"                                         PICTURE (channel range 37)                 
+  1e-400                     "1e-400"                                         PICTURE (channel range 88)                 
+  short: 5                   "5"                                              PICTURE (channel range 136)                model diff mean 0.42 max 1.9
+  short: 12                  "12"                                             PICTURE (channel range 75)                 model diff mean 0.48 max 1.6
+  short: 123                 "123"                                            PICTURE (channel range 255)                model diff mean 0.43 max 1.9
+  short: 1234                "1234"                                           PICTURE (channel range 169)                model diff mean 0.39 max 1.9
+
+lab-tclow-dct-d8
+  valid reference            "32452665"                                       PICTURE (channel range 219)                model diff mean 0.65 max 4.5
+  valid all-max              "97320959"                                       PICTURE (channel range 207)                model diff mean 0.66 max 4.3
+  (attribute absent)         "(absent)"                                       NOTHING                                    
+  empty                      ""                                               NOTHING                                    
+  one space                  " "                                              NOTHING                                    
+  zero                       "0"                                              PICTURE (channel range 113)                model diff mean 0.51 max 3.7
+  leading zeros              "00032452665"                                    PICTURE (channel range 219)                model diff mean 0.65 max 4.5
+  leading +                  "+32452665"                                      PICTURE (channel range 218)                model diff mean 0.65 max 4.2
+  spaces around              "  32452665  "                                   PICTURE (channel range 218)                model diff mean 0.65 max 4.2
+  tab/newline around         "\t32452665\n"                                   PICTURE (channel range 219)                model diff mean 0.65 max 4.2
+  negative small             "-1"                                             PICTURE (channel range 254)                
+  negative                   "-32452665"                                      PICTURE (channel range 76)                 
+  exponent 1e5               "1e5"                                            PICTURE (channel range 56)                 
+  exponent 1e15              "1e15"                                           PICTURE (channel range 15)                 
+  exponent 1E15              "1E15"                                           PICTURE (channel range 15)                 
+  exponent 1.5e3             "1.5e3"                                          PICTURE (channel range 65)                 
+  decimal point .7           "32452665.7"                                     PICTURE (channel range 228)                
+  decimal .5                 ".5"                                             PICTURE (channel range 122)                
+  trailing dot               "32452665."                                      NOTHING                                    
+  two numbers                "12 34"                                          NOTHING                                    
+  comma list                 "12,34"                                          NOTHING                                    
+  text abc                   "abc"                                            NOTHING                                    
+  text red                   "red"                                            NOTHING                                    
+  text NaN                   "NaN"                                            PICTURE (channel range 109)                
+  text infinity              "infinity"                                       FLAT rgb(166,255,255)                      
+  hex 0x1F                   "0x1F"                                           NOTHING                                    
+  hash #123456               "#123456"                                        NOTHING                                    
+  fullwidth digits           "１２３４５"                                          NOTHING                                    
+  underscore 1_000           "1_000"                                          NOTHING                                    
+  unit 123px                 "123px"                                          NOTHING                                    
+  percent 50%                "50%"                                            NOTHING                                    
+  calc(100 + 23)             "calc(100 + 23)"                                 PICTURE (channel range 225)                
+  var(--nope)                "var(--nope)"                                    NOTHING                                    
+  semicolon 1;2              "1;2"                                            NOTHING                                    
+  close paren 1)             "1)"                                             NOTHING                                    
+  cap (first out of range)   "97320960"                                       PICTURE (channel range 111)                
+  cap + 1                    "97320961"                                       PICTURE (channel range 178)                
+  below min                  "-2"                                             PICTURE (channel range 253)                
+  2^53                       "9007199254740992"                               PICTURE (channel range 16)                 
+  2^53 + 1                   "9007199254740993"                               PICTURE (channel range 16)                 
+  17 digits                  "12345678901234567"                              PICTURE (channel range 70)                 
+  20 digits                  "12345678901234567890"                           PICTURE (channel range 38)                 
+  40 digits                  "9999999999999999999999999999999999999999"       PICTURE (channel range 18)                 
+  400 digits                 "99999999999999999999…(400 chars)"               PICTURE (channel range 18)                 
+  1e400                      "1e400"                                          PICTURE (channel range 18)                 
+  -1e400                     "-1e400"                                         PICTURE (channel range 18)                 
+  1e-400                     "1e-400"                                         PICTURE (channel range 113)                
+  short: 5                   "5"                                              PICTURE (channel range 130)                model diff mean 0.51 max 4.1
+  short: 12                  "12"                                             PICTURE (channel range 109)                model diff mean 0.52 max 4.0
+  short: 123                 "123"                                            PICTURE (channel range 225)                model diff mean 0.66 max 5.2
+  short: 1234                "1234"                                           PICTURE (channel range 114)                model diff mean 0.60 max 4.5
+
+lab-tclow-dct-d10
+  valid reference            "3317772345"                                     PICTURE (channel range 194)                model diff mean 0.67 max 4.3
+  valid all-max              "9953279999"                                     PICTURE (channel range 189)                model diff mean 0.64 max 5.1
+  (attribute absent)         "(absent)"                                       NOTHING                                    
+  empty                      ""                                               NOTHING                                    
+  one space                  " "                                              NOTHING                                    
+  zero                       "0"                                              PICTURE (channel range 112)                model diff mean 0.54 max 3.9
+  leading zeros              "0003317772345"                                  PICTURE (channel range 194)                model diff mean 0.67 max 4.3
+  leading +                  "+3317772345"                                    PICTURE (channel range 194)                model diff mean 0.67 max 4.4
+  spaces around              "  3317772345  "                                 PICTURE (channel range 194)                model diff mean 0.67 max 4.4
+  tab/newline around         "\t3317772345\n"                                 PICTURE (channel range 194)                model diff mean 0.67 max 4.4
+  negative small             "-1"                                             PICTURE (channel range 253)                
+  negative                   "-3317772345"                                    PICTURE (channel range 40)                 
+  exponent 1e5               "1e5"                                            PICTURE (channel range 85)                 
+  exponent 1e15              "1e15"                                           PICTURE (channel range 16)                 
+  exponent 1E15              "1E15"                                           PICTURE (channel range 16)                 
+  exponent 1.5e3             "1.5e3"                                          PICTURE (channel range 115)                
+  decimal point .7           "3317772345.7"                                   PICTURE (channel range 233)                
+  decimal .5                 ".5"                                             PICTURE (channel range 127)                
+  trailing dot               "3317772345."                                    NOTHING                                    
+  two numbers                "12 34"                                          NOTHING                                    
+  comma list                 "12,34"                                          NOTHING                                    
+  text abc                   "abc"                                            NOTHING                                    
+  text red                   "red"                                            NOTHING                                    
+  text NaN                   "NaN"                                            PICTURE (channel range 114)                
+  text infinity              "infinity"                                       PICTURE (channel range 27)                 
+  hex 0x1F                   "0x1F"                                           NOTHING                                    
+  hash #123456               "#123456"                                        NOTHING                                    
+  fullwidth digits           "１２３４５"                                          NOTHING                                    
+  underscore 1_000           "1_000"                                          NOTHING                                    
+  unit 123px                 "123px"                                          NOTHING                                    
+  percent 50%                "50%"                                            NOTHING                                    
+  calc(100 + 23)             "calc(100 + 23)"                                 PICTURE (channel range 214)                
+  var(--nope)                "var(--nope)"                                    NOTHING                                    
+  semicolon 1;2              "1;2"                                            NOTHING                                    
+  close paren 1)             "1)"                                             NOTHING                                    
+  cap (first out of range)   "9953280000"                                     PICTURE (channel range 151)                
+  cap + 1                    "9953280001"                                     PICTURE (channel range 184)                
+  below min                  "-2"                                             PICTURE (channel range 252)                
+  2^53                       "9007199254740992"                               PICTURE (channel range 7)                  
+  2^53 + 1                   "9007199254740993"                               PICTURE (channel range 7)                  
+  17 digits                  "12345678901234567"                              PICTURE (channel range 19)                 
+  20 digits                  "12345678901234567890"                           PICTURE (channel range 32)                 
+  40 digits                  "9999999999999999999999999999999999999999"       PICTURE (channel range 27)                 
+  400 digits                 "99999999999999999999…(400 chars)"               PICTURE (channel range 27)                 
+  1e400                      "1e400"                                          PICTURE (channel range 27)                 
+  -1e400                     "-1e400"                                         PICTURE (channel range 26)                 
+  1e-400                     "1e-400"                                         PICTURE (channel range 113)                
+  short: 5                   "5"                                              PICTURE (channel range 143)                model diff mean 0.57 max 4.9
+  short: 12                  "12"                                             PICTURE (channel range 113)                model diff mean 0.53 max 4.5
+  short: 123                 "123"                                            PICTURE (channel range 214)                model diff mean 0.98 max 8.2
+  short: 1234                "1234"                                           PICTURE (channel range 167)                model diff mean 0.64 max 5.0
+
+lab-tclow-dct-d16
+  valid reference            "2922295748210745"                               PICTURE (channel range 146)                model diff mean 0.80 max 3.7
+  valid all-max              "8766887244595199"                               PICTURE (channel range 183)                model diff mean 0.86 max 7.2
+  (attribute absent)         "(absent)"                                       NOTHING                                    
+  empty                      ""                                               NOTHING                                    
+  one space                  " "                                              NOTHING                                    
+  zero                       "0"                                              PICTURE (channel range 136)                model diff mean 0.53 max 4.2
+  leading zeros              "0002922295748210745"                            PICTURE (channel range 146)                model diff mean 0.80 max 3.5
+  leading +                  "+2922295748210745"                              PICTURE (channel range 146)                model diff mean 0.80 max 3.6
+  spaces around              "  2922295748210745  "                           PICTURE (channel range 146)                model diff mean 0.81 max 3.6
+  tab/newline around         "\t2922295748210745\n"                           PICTURE (channel range 146)                model diff mean 0.80 max 3.6
+  negative small             "-1"                                             PICTURE (channel range 253)                
+  negative                   "-2922295748210745"                              PICTURE (channel range 15)                 
+  exponent 1e5               "1e5"                                            PICTURE (channel range 147)                
+  exponent 1e15              "1e15"                                           PICTURE (channel range 119)                
+  exponent 1E15              "1E15"                                           PICTURE (channel range 119)                
+  exponent 1.5e3             "1.5e3"                                          PICTURE (channel range 142)                
+  decimal point .7           "2922295748210745.7"                             PICTURE (channel range 167)                
+  decimal .5                 ".5"                                             PICTURE (channel range 155)                
+  trailing dot               "2922295748210745."                              NOTHING                                    
+  two numbers                "12 34"                                          NOTHING                                    
+  comma list                 "12,34"                                          NOTHING                                    
+  text abc                   "abc"                                            NOTHING                                    
+  text red                   "red"                                            NOTHING                                    
+  text NaN                   "NaN"                                            PICTURE (channel range 141)                
+  text infinity              "infinity"                                       PICTURE (channel range 46)                 
+  hex 0x1F                   "0x1F"                                           NOTHING                                    
+  hash #123456               "#123456"                                        NOTHING                                    
+  fullwidth digits           "１２３４５"                                          NOTHING                                    
+  underscore 1_000           "1_000"                                          NOTHING                                    
+  unit 123px                 "123px"                                          NOTHING                                    
+  percent 50%                "50%"                                            NOTHING                                    
+  calc(100 + 23)             "calc(100 + 23)"                                 PICTURE (channel range 235)                
+  var(--nope)                "var(--nope)"                                    NOTHING                                    
+  semicolon 1;2              "1;2"                                            NOTHING                                    
+  close paren 1)             "1)"                                             NOTHING                                    
+  cap (first out of range)   "8766887244595200"                               PICTURE (channel range 191)                
+  cap + 1                    "8766887244595201"                               PICTURE (channel range 250)                
+  below min                  "-2"                                             PICTURE (channel range 252)                
+  2^53                       "9007199254740992"                               PICTURE (channel range 110)                
+  2^53 + 1                   "9007199254740993"                               PICTURE (channel range 110)                
+  17 digits                  "12345678901234567"                              PICTURE (channel range 7)                  
+  20 digits                  "12345678901234567890"                           PICTURE (channel range 61)                 
+  40 digits                  "9999999999999999999999999999999999999999"       PICTURE (channel range 73)                 
+  400 digits                 "99999999999999999999…(400 chars)"               PICTURE (channel range 73)                 
+  1e400                      "1e400"                                          PICTURE (channel range 73)                 
+  -1e400                     "-1e400"                                         PICTURE (channel range 42)                 
+  1e-400                     "1e-400"                                         PICTURE (channel range 136)                
+  short: 5                   "5"                                              PICTURE (channel range 187)                model diff mean 0.66 max 4.5
+  short: 12                  "12"                                             PICTURE (channel range 152)                model diff mean 0.53 max 3.9
+  short: 123                 "123"                                            PICTURE (channel range 235)                model diff mean 0.98 max 7.5
+  short: 1234                "1234"                                           PICTURE (channel range 219)                model diff mean 0.83 max 7.3
+
+lab-critic-prog-p16-l15-f19
+  valid reference            "2892739651212345"                               PICTURE (channel range 75)                 model diff mean 0.59 max 3.9
+  valid all-max              "8678218953599999"                               PICTURE (channel range 182)                model diff mean 0.88 max 5.3
+  (attribute absent)         "(absent)"                                       NOTHING                                    
+  empty                      ""                                               NOTHING                                    
+  one space                  " "                                              NOTHING                                    
+  zero                       "0"                                              PICTURE (channel range 87)                 model diff mean 0.79 max 3.5
+  leading zeros              "0002892739651212345"                            PICTURE (channel range 75)                 model diff mean 0.59 max 3.9
+  leading +                  "+2892739651212345"                              PICTURE (channel range 75)                 model diff mean 0.59 max 4.7
+  spaces around              "  2892739651212345  "                           PICTURE (channel range 75)                 model diff mean 0.59 max 4.7
+  tab/newline around         "\t2892739651212345\n"                           PICTURE (channel range 75)                 model diff mean 0.59 max 4.7
+  negative small             "-1"                                             PICTURE (channel range 182)                
+  negative                   "-2892739651212345"                              PICTURE (channel range 136)                
+  exponent 1e5               "1e5"                                            PICTURE (channel range 199)                
+  exponent 1e15              "1e15"                                           PICTURE (channel range 176)                
+  exponent 1E15              "1E15"                                           PICTURE (channel range 177)                
+  exponent 1.5e3             "1.5e3"                                          PICTURE (channel range 192)                
+  decimal point .7           "2892739651212345.7"                             PICTURE (channel range 77)                 
+  decimal .5                 ".5"                                             PICTURE (channel range 87)                 
+  trailing dot               "2892739651212345."                              NOTHING                                    
+  two numbers                "12 34"                                          NOTHING                                    
+  comma list                 "12,34"                                          NOTHING                                    
+  text abc                   "abc"                                            NOTHING                                    
+  text red                   "red"                                            NOTHING                                    
+  text NaN                   "NaN"                                            PICTURE (channel range 116)                
+  text infinity              "infinity"                                       PICTURE (channel range 116)                
+  hex 0x1F                   "0x1F"                                           NOTHING                                    
+  hash #123456               "#123456"                                        NOTHING                                    
+  fullwidth digits           "１２３４５"                                          NOTHING                                    
+  underscore 1_000           "1_000"                                          NOTHING                                    
+  unit 123px                 "123px"                                          NOTHING                                    
+  percent 50%                "50%"                                            NOTHING                                    
+  calc(100 + 23)             "calc(100 + 23)"                                 PICTURE (channel range 92)                 
+  var(--nope)                "var(--nope)"                                    NOTHING                                    
+  semicolon 1;2              "1;2"                                            NOTHING                                    
+  close paren 1)             "1)"                                             NOTHING                                    
+  cap (first out of range)   "8678218953600000"                               PICTURE (channel range 86)                 
+  cap + 1                    "8678218953600001"                               PICTURE (channel range 87)                 
+  below min                  "-2"                                             PICTURE (channel range 170)                
+  2^53                       "9007199254740992"                               PICTURE (channel range 247)                
+  2^53 + 1                   "9007199254740993"                               PICTURE (channel range 247)                
+  17 digits                  "12345678901234567"                              PICTURE (channel range 188)                
+  20 digits                  "12345678901234567890"                           PICTURE (channel range 250)                
+  40 digits                  "9999999999999999999999999999999999999999"       PICTURE (channel range 77)                 
+  400 digits                 "99999999999999999999…(400 chars)"               PICTURE (channel range 77)                 
+  1e400                      "1e400"                                          PICTURE (channel range 77)                 
+  -1e400                     "-1e400"                                         PICTURE (channel range 157)                
+  1e-400                     "1e-400"                                         PICTURE (channel range 86)                 
+  short: 5                   "5"                                              PICTURE (channel range 74)                 model diff mean 0.79 max 3.5
+  short: 12                  "12"                                             PICTURE (channel range 89)                 model diff mean 0.80 max 4.1
+  short: 123                 "123"                                            PICTURE (channel range 92)                 model diff mean 0.80 max 3.8
+  short: 1234                "1234"                                           PICTURE (channel range 107)                model diff mean 0.61 max 4.2
+
+lab-enc20-cast
+  valid reference            "123456"                                         PICTURE (channel range 149)                model diff mean 1.06 max 4.2
+  valid all-max              "524287"                                         PICTURE (channel range 118)                model diff mean 0.59 max 3.3
+  (attribute absent)         "(absent)"                                       NOTHING                                    
+  empty                      ""                                               NOTHING                                    
+  one space                  " "                                              NOTHING                                    
+  zero                       "0"                                              PICTURE (channel range 138)                model diff mean 0.47 max 3.1
+  leading zeros              "000123456"                                      PICTURE (channel range 149)                = reference model diff mean 1.06 max 4.2
+  leading +                  "+123456"                                        PICTURE (channel range 149)                model diff mean 1.07 max 4.2
+  spaces around              "  123456  "                                     PICTURE (channel range 149)                = reference model diff mean 1.06 max 4.2
+  tab/newline around         "\t123456\n"                                     PICTURE (channel range 149)                = reference model diff mean 1.06 max 4.2
+  negative small             "-1"                                             PICTURE (channel range 205)                model diff mean 0.77 max 3.5
+  negative                   "-123456"                                        PICTURE (channel range 152)                model diff mean 1.05 max 4.2
+  exponent 1e5               "1e5"                                            PICTURE (channel range 154)                
+  exponent 1e15              "1e15"                                           PICTURE (channel range 164)                
+  exponent 1E15              "1E15"                                           PICTURE (channel range 164)                
+  exponent 1.5e3             "1.5e3"                                          PICTURE (channel range 161)                
+  decimal point .7           "123456.7"                                       PICTURE (channel range 147)                
+  decimal .5                 ".5"                                             PICTURE (channel range 124)                
+  trailing dot               "123456."                                        NOTHING                                    
+  two numbers                "12 34"                                          NOTHING                                    
+  comma list                 "12,34"                                          NOTHING                                    
+  text abc                   "abc"                                            NOTHING                                    
+  text red                   "red"                                            NOTHING                                    
+  text NaN                   "NaN"                                            FLAT rgb(0,0,0)                            
+  text infinity              "infinity"                                       FLAT rgb(0,0,0)                            
+  hex 0x1F                   "0x1F"                                           NOTHING                                    
+  hash #123456               "#123456"                                        NOTHING                                    
+  fullwidth digits           "１２３４５"                                          NOTHING                                    
+  underscore 1_000           "1_000"                                          NOTHING                                    
+  unit 123px                 "123px"                                          NOTHING                                    
+  percent 50%                "50%"                                            NOTHING                                    
+  calc(100 + 23)             "calc(100 + 23)"                                 PICTURE (channel range 144)                
+  var(--nope)                "var(--nope)"                                    NOTHING                                    
+  semicolon 1;2              "1;2"                                            PICTURE (channel range 111)                
+  close paren 1)             "1)"                                             NOTHING                                    
+  cap (first out of range)   "524288"                                         PICTURE (channel range 70)                 
+  cap + 1                    "524289"                                         PICTURE (channel range 51)                 
+  below min                  "-524289"                                        PICTURE (channel range 118)                
+  2^53                       "9007199254740992"                               PICTURE (channel range 138)                
+  2^53 + 1                   "9007199254740993"                               PICTURE (channel range 138)                
+  17 digits                  "12345678901234567"                              PICTURE (channel range 179)                
+  20 digits                  "12345678901234567890"                           PICTURE (channel range 152)                
+  40 digits                  "9999999999999999999999999999999999999999"       PICTURE (channel range 70)                 
+  400 digits                 "99999999999999999999…(400 chars)"               PICTURE (channel range 69)                 
+  1e400                      "1e400"                                          PICTURE (channel range 70)                 
+  -1e400                     "-1e400"                                         PICTURE (channel range 70)                 
+  1e-400                     "1e-400"                                         PICTURE (channel range 138)                
+  short: 5                   "5"                                              PICTURE (channel range 75)                 model diff mean 0.42 max 2.5
+  short: 12                  "12"                                             PICTURE (channel range 74)                 model diff mean 0.39 max 2.4
+  short: 123                 "123"                                            PICTURE (channel range 144)                model diff mean 0.62 max 3.0
+  short: 1234                "1234"                                           PICTURE (channel range 193)                model diff mean 0.82 max 4.5
+
+lab-enc20-fn
+  valid reference            "123456"                                         PICTURE (channel range 149)                model diff mean 1.06 max 4.2
+  valid all-max              "524287"                                         PICTURE (channel range 118)                model diff mean 0.59 max 3.3
+  (attribute absent)         "(absent)"                                       NOTHING                                    
+  empty                      ""                                               NOTHING                                    
+  one space                  " "                                              NOTHING                                    
+  zero                       "0"                                              PICTURE (channel range 138)                model diff mean 0.47 max 3.1
+  leading zeros              "000123456"                                      PICTURE (channel range 149)                = reference model diff mean 1.06 max 4.2
+  leading +                  "+123456"                                        PICTURE (channel range 149)                model diff mean 1.07 max 4.2
+  spaces around              "  123456  "                                     PICTURE (channel range 149)                = reference model diff mean 1.06 max 4.2
+  tab/newline around         "\t123456\n"                                     PICTURE (channel range 149)                = reference model diff mean 1.06 max 4.2
+  negative small             "-1"                                             PICTURE (channel range 205)                model diff mean 0.77 max 3.5
+  negative                   "-123456"                                        PICTURE (channel range 152)                model diff mean 1.05 max 4.2
+  exponent 1e5               "1e5"                                            PICTURE (channel range 154)                
+  exponent 1e15              "1e15"                                           PICTURE (channel range 164)                
+  exponent 1E15              "1E15"                                           PICTURE (channel range 164)                
+  exponent 1.5e3             "1.5e3"                                          PICTURE (channel range 161)                
+  decimal point .7           "123456.7"                                       PICTURE (channel range 147)                
+  decimal .5                 ".5"                                             PICTURE (channel range 124)                
+  trailing dot               "123456."                                        NOTHING                                    
+  two numbers                "12 34"                                          NOTHING                                    
+  comma list                 "12,34"                                          NOTHING                                    
+  text abc                   "abc"                                            NOTHING                                    
+  text red                   "red"                                            NOTHING                                    
+  text NaN                   "NaN"                                            FLAT rgb(0,0,0)                            
+  text infinity              "infinity"                                       FLAT rgb(0,0,0)                            
+  hex 0x1F                   "0x1F"                                           NOTHING                                    
+  hash #123456               "#123456"                                        NOTHING                                    
+  fullwidth digits           "１２３４５"                                          NOTHING                                    
+  underscore 1_000           "1_000"                                          NOTHING                                    
+  unit 123px                 "123px"                                          NOTHING                                    
+  percent 50%                "50%"                                            NOTHING                                    
+  calc(100 + 23)             "calc(100 + 23)"                                 PICTURE (channel range 144)                
+  var(--nope)                "var(--nope)"                                    NOTHING                                    
+  semicolon 1;2              "1;2"                                            PICTURE (channel range 111)                
+  close paren 1)             "1)"                                             NOTHING                                    
+  cap (first out of range)   "524288"                                         PICTURE (channel range 70)                 
+  cap + 1                    "524289"                                         PICTURE (channel range 51)                 
+  below min                  "-524289"                                        PICTURE (channel range 118)                
+  2^53                       "9007199254740992"                               PICTURE (channel range 138)                
+  2^53 + 1                   "9007199254740993"                               PICTURE (channel range 138)                
+  17 digits                  "12345678901234567"                              PICTURE (channel range 179)                
+  20 digits                  "12345678901234567890"                           PICTURE (channel range 152)                
+  40 digits                  "9999999999999999999999999999999999999999"       PICTURE (channel range 70)                 
+  400 digits                 "99999999999999999999…(400 chars)"               PICTURE (channel range 69)                 
+  1e400                      "1e400"                                          PICTURE (channel range 70)                 
+  -1e400                     "-1e400"                                         PICTURE (channel range 70)                 
+  1e-400                     "1e-400"                                         PICTURE (channel range 138)                
+  short: 5                   "5"                                              PICTURE (channel range 75)                 model diff mean 0.42 max 2.5
+  short: 12                  "12"                                             PICTURE (channel range 74)                 model diff mean 0.39 max 2.4
+  short: 123                 "123"                                            PICTURE (channel range 144)                model diff mean 0.62 max 3.0
+  short: 1234                "1234"                                           PICTURE (channel range 193)                model diff mean 0.82 max 4.5
+
+lab-enc20-attr
+  valid reference            "123456"                                         PICTURE (channel range 149)                model diff mean 1.06 max 4.2
+  valid all-max              "524287"                                         PICTURE (channel range 118)                model diff mean 0.59 max 3.3
+  (attribute absent)         "(absent)"                                       NOTHING                                    
+  empty                      ""                                               NOTHING                                    
+  one space                  " "                                              NOTHING                                    
+  zero                       "0"                                              PICTURE (channel range 138)                model diff mean 0.47 max 3.1
+  leading zeros              "000123456"                                      PICTURE (channel range 149)                = reference model diff mean 1.06 max 4.2
+  leading +                  "+123456"                                        PICTURE (channel range 149)                model diff mean 1.07 max 4.2
+  spaces around              "  123456  "                                     PICTURE (channel range 149)                = reference model diff mean 1.06 max 4.2
+  tab/newline around         "\t123456\n"                                     PICTURE (channel range 149)                = reference model diff mean 1.06 max 4.2
+  negative small             "-1"                                             PICTURE (channel range 205)                model diff mean 0.77 max 3.5
+  negative                   "-123456"                                        PICTURE (channel range 152)                model diff mean 1.05 max 4.2
+  exponent 1e5               "1e5"                                            PICTURE (channel range 154)                
+  exponent 1e15              "1e15"                                           PICTURE (channel range 164)                
+  exponent 1E15              "1E15"                                           PICTURE (channel range 164)                
+  exponent 1.5e3             "1.5e3"                                          PICTURE (channel range 161)                
+  decimal point .7           "123456.7"                                       PICTURE (channel range 147)                
+  decimal .5                 ".5"                                             PICTURE (channel range 124)                
+  trailing dot               "123456."                                        NOTHING                                    
+  two numbers                "12 34"                                          NOTHING                                    
+  comma list                 "12,34"                                          NOTHING                                    
+  text abc                   "abc"                                            NOTHING                                    
+  text red                   "red"                                            NOTHING                                    
+  text NaN                   "NaN"                                            FLAT rgb(0,0,0)                            
+  text infinity              "infinity"                                       FLAT rgb(0,0,0)                            
+  hex 0x1F                   "0x1F"                                           NOTHING                                    
+  hash #123456               "#123456"                                        NOTHING                                    
+  fullwidth digits           "１２３４５"                                          NOTHING                                    
+  underscore 1_000           "1_000"                                          NOTHING                                    
+  unit 123px                 "123px"                                          NOTHING                                    
+  percent 50%                "50%"                                            NOTHING                                    
+  calc(100 + 23)             "calc(100 + 23)"                                 PICTURE (channel range 144)                
+  var(--nope)                "var(--nope)"                                    NOTHING                                    
+  semicolon 1;2              "1;2"                                            NOTHING                                    
+  close paren 1)             "1)"                                             NOTHING                                    
+  cap (first out of range)   "524288"                                         PICTURE (channel range 70)                 
+  cap + 1                    "524289"                                         PICTURE (channel range 51)                 
+  below min                  "-524289"                                        PICTURE (channel range 118)                
+  2^53                       "9007199254740992"                               PICTURE (channel range 138)                
+  2^53 + 1                   "9007199254740993"                               PICTURE (channel range 138)                
+  17 digits                  "12345678901234567"                              PICTURE (channel range 179)                
+  20 digits                  "12345678901234567890"                           PICTURE (channel range 152)                
+  40 digits                  "9999999999999999999999999999999999999999"       PICTURE (channel range 70)                 
+  400 digits                 "99999999999999999999…(400 chars)"               PICTURE (channel range 69)                 
+  1e400                      "1e400"                                          PICTURE (channel range 70)                 
+  -1e400                     "-1e400"                                         PICTURE (channel range 70)                 
+  1e-400                     "1e-400"                                         PICTURE (channel range 138)                
+  short: 5                   "5"                                              PICTURE (channel range 75)                 model diff mean 0.42 max 2.5
+  short: 12                  "12"                                             PICTURE (channel range 74)                 model diff mean 0.39 max 2.4
+  short: 123                 "123"                                            PICTURE (channel range 144)                model diff mean 0.62 max 3.0
+  short: 1234                "1234"                                           PICTURE (channel range 193)                model diff mean 0.82 max 4.5

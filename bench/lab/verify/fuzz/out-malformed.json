@@ -1,0 +1,4122 @@
+{
+ "lab-tclow-sep-d6": {
+  "errors": [],
+  "res": [
+   {
+    "label": "valid reference",
+    "value": "334905",
+    "paints": "PICTURE (channel range 74)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 0.47 max 1.7",
+    "bgImage": "linear-gradient(90deg, rgb(8, 8, 8) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "valid all-max",
+    "value": "967679",
+    "paints": "PICTURE (channel range 244)",
+    "sameAsReference": false,
+    "meanDiffToReference": 68.59,
+    "model": "model diff mean 0.44 max 1.8",
+    "bgImage": "linear-gradient(90deg, rgb(0, 0, 0) 12.5%, rgb(5, 5, 5) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "(attribute absent)",
+    "value": null,
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "empty",
+    "value": "",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "one space",
+    "value": " ",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "zero",
+    "value": "0",
+    "paints": "PICTURE (channel range 88)",
+    "sameAsReference": false,
+    "meanDiffToReference": 58,
+    "model": "model diff mean 0.43 max 1.7",
+    "bgImage": "linear-gradient(90deg, rgb(28, 28, 28) 12.5%, rgb(0, 0, 0) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "leading zeros",
+    "value": "000334905",
+    "paints": "PICTURE (channel range 74)",
+    "sameAsReference": true,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 0.47 max 1.7",
+    "bgImage": "linear-gradient(90deg, rgb(8, 8, 8) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "leading +",
+    "value": "+334905",
+    "paints": "PICTURE (channel range 74)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.13,
+    "model": "model diff mean 0.47 max 1.8",
+    "bgImage": "linear-gradient(90deg, rgb(8, 8, 8) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "spaces around",
+    "value": "  334905  ",
+    "paints": "PICTURE (channel range 74)",
+    "sameAsReference": true,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 0.47 max 1.7",
+    "bgImage": "linear-gradient(90deg, rgb(8, 8, 8) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "tab/newline around",
+    "value": "\t334905\n",
+    "paints": "PICTURE (channel range 74)",
+    "sameAsReference": true,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 0.47 max 1.7",
+    "bgImage": "linear-gradient(90deg, rgb(8, 8, 8) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "negative small",
+    "value": "-1",
+    "paints": "PICTURE (channel range 254)",
+    "sameAsReference": false,
+    "meanDiffToReference": 55.47,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(0, 0, 0) 12.5%, rgb(5, 5, 5) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "negative",
+    "value": "-334905",
+    "paints": "PICTURE (channel range 8)",
+    "sameAsReference": false,
+    "meanDiffToReference": 82.59,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(8, 8, 8) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1e5",
+    "value": "1e5",
+    "paints": "PICTURE (channel range 39)",
+    "sameAsReference": false,
+    "meanDiffToReference": 47.73,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(0, 0, 0) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1e15",
+    "value": "1e15",
+    "paints": "PICTURE (channel range 54)",
+    "sameAsReference": false,
+    "meanDiffToReference": 99.25,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(0, 0, 0) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1E15",
+    "value": "1E15",
+    "paints": "PICTURE (channel range 54)",
+    "sameAsReference": false,
+    "meanDiffToReference": 99.25,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(0, 0, 0) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1.5e3",
+    "value": "1.5e3",
+    "paints": "PICTURE (channel range 126)",
+    "sameAsReference": false,
+    "meanDiffToReference": 59.89,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(1, 1, 1) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "decimal point .7",
+    "value": "334905.7",
+    "paints": "PICTURE (channel range 80)",
+    "sameAsReference": false,
+    "meanDiffToReference": 1.72,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(8, 8, 8) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "decimal .5",
+    "value": ".5",
+    "paints": "PICTURE (channel range 117)",
+    "sameAsReference": false,
+    "meanDiffToReference": 58.26,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(35, 35, 35) 12.5%, rgb(0, 0, 0) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "trailing dot",
+    "value": "334905.",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "two numbers",
+    "value": "12 34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "comma list",
+    "value": "12,34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text abc",
+    "value": "abc",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text red",
+    "value": "red",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text NaN",
+    "value": "NaN",
+    "paints": "PICTURE (channel range 87)",
+    "sameAsReference": false,
+    "meanDiffToReference": 58.04,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(28, 28, 28) 12.5%, rgb(0, 0, 0) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text infinity",
+    "value": "infinity",
+    "paints": "PICTURE (channel range 57)",
+    "sameAsReference": false,
+    "meanDiffToReference": 125.56,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(28, 28, 28) 12.5%, rgb(0, 0, 0) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "hex 0x1F",
+    "value": "0x1F",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "hash #123456",
+    "value": "#123456",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "fullwidth digits",
+    "value": "１２３４５",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "underscore 1_000",
+    "value": "1_000",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "unit 123px",
+    "value": "123px",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "percent 50%",
+    "value": "50%",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "calc(100 + 23)",
+    "value": "calc(100 + 23)",
+    "paints": "PICTURE (channel range 255)",
+    "sameAsReference": false,
+    "meanDiffToReference": 70.18,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(47, 47, 47) 12.5%, rgb(9, 9, 9) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "var(--nope)",
+    "value": "var(--nope)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "semicolon 1;2",
+    "value": "1;2",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "close paren 1)",
+    "value": "1)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "cap (first out of range)",
+    "value": "967680",
+    "paints": "PICTURE (channel range 86)",
+    "sameAsReference": false,
+    "meanDiffToReference": 121.44,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(28, 28, 28) 12.5%, rgb(0, 0, 0) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "cap + 1",
+    "value": "967681",
+    "paints": "PICTURE (channel range 144)",
+    "sameAsReference": false,
+    "meanDiffToReference": 117.06,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(42, 42, 42) 12.5%, rgb(0, 0, 0) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "below min",
+    "value": "-2",
+    "paints": "PICTURE (channel range 225)",
+    "sameAsReference": false,
+    "meanDiffToReference": 60.87,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(0, 0, 0) 12.5%, rgb(1, 1, 1) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "2^53",
+    "value": "9007199254740992",
+    "paints": "PICTURE (channel range 14)",
+    "sameAsReference": false,
+    "meanDiffToReference": 145.87,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(1, 1, 1) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "2^53 + 1",
+    "value": "9007199254740993",
+    "paints": "PICTURE (channel range 14)",
+    "sameAsReference": false,
+    "meanDiffToReference": 145.87,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(1, 1, 1) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "17 digits",
+    "value": "12345678901234567",
+    "paints": "PICTURE (channel range 6)",
+    "sameAsReference": false,
+    "meanDiffToReference": 162.11,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(1, 1, 1) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "20 digits",
+    "value": "12345678901234567890",
+    "paints": "PICTURE (channel range 33)",
+    "sameAsReference": false,
+    "meanDiffToReference": 156.11,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(0, 0, 0) 12.5%, rgb(0, 0, 0) 37.5",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "40 digits",
+    "value": "9999999999999999999999999999999999999999",
+    "paints": "PICTURE (channel range 29)",
+    "sameAsReference": false,
+    "meanDiffToReference": 132.11,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(11, 11, 11) 12.5%, rgb(4, 4, 4) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "400 digits",
+    "value": "99999999999999999999…(400 chars)",
+    "paints": "PICTURE (channel range 29)",
+    "sameAsReference": false,
+    "meanDiffToReference": 132.11,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(11, 11, 11) 12.5%, rgb(4, 4, 4) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "1e400",
+    "value": "1e400",
+    "paints": "PICTURE (channel range 29)",
+    "sameAsReference": false,
+    "meanDiffToReference": 132.11,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(11, 11, 11) 12.5%, rgb(4, 4, 4) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "-1e400",
+    "value": "-1e400",
+    "paints": "PICTURE (channel range 37)",
+    "sameAsReference": false,
+    "meanDiffToReference": 75.09,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(19, 19, 19) 12.5%, rgb(0, 0, 0) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "1e-400",
+    "value": "1e-400",
+    "paints": "PICTURE (channel range 88)",
+    "sameAsReference": false,
+    "meanDiffToReference": 58,
+    "model": "",
+    "bgImage": "linear-gradient(90deg, rgb(28, 28, 28) 12.5%, rgb(0, 0, 0) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 5",
+    "value": "5",
+    "paints": "PICTURE (channel range 136)",
+    "sameAsReference": false,
+    "meanDiffToReference": 58.85,
+    "model": "model diff mean 0.42 max 1.9",
+    "bgImage": "linear-gradient(90deg, rgb(42, 42, 42) 12.5%, rgb(0, 0, 0) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 12",
+    "value": "12",
+    "paints": "PICTURE (channel range 75)",
+    "sameAsReference": false,
+    "meanDiffToReference": 58.66,
+    "model": "model diff mean 0.48 max 1.6",
+    "bgImage": "linear-gradient(90deg, rgb(17, 17, 17) 12.5%, rgb(0, 0, 0) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 123",
+    "value": "123",
+    "paints": "PICTURE (channel range 255)",
+    "sameAsReference": false,
+    "meanDiffToReference": 70.19,
+    "model": "model diff mean 0.43 max 1.9",
+    "bgImage": "linear-gradient(90deg, rgb(47, 47, 47) 12.5%, rgb(9, 9, 9) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 1234",
+    "value": "1234",
+    "paints": "PICTURE (channel range 169)",
+    "sameAsReference": false,
+    "meanDiffToReference": 57.51,
+    "model": "model diff mean 0.39 max 1.9",
+    "bgImage": "linear-gradient(90deg, rgb(0, 0, 0) 12.5%, rgb(12, 12, 12) 3",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   }
+  ]
+ },
+ "lab-tclow-dct-d8": {
+  "errors": [],
+  "res": [
+   {
+    "label": "valid reference",
+    "value": "32452665",
+    "paints": "PICTURE (channel range 219)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 0.65 max 4.5",
+    "bgImage": "radial-gradient(closest-side, oklab(0.485654 -0.06412 -0.124",
+    "bgColor": "oklab(0.459196 -0.06412 -0.123)"
+   },
+   {
+    "label": "valid all-max",
+    "value": "97320959",
+    "paints": "PICTURE (channel range 207)",
+    "sameAsReference": false,
+    "meanDiffToReference": 126.14,
+    "model": "model diff mean 0.66 max 4.3",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.120645 0.168674), rg",
+    "bgColor": "oklab(0.8619 0.120645 0.163909)"
+   },
+   {
+    "label": "(attribute absent)",
+    "value": null,
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "empty",
+    "value": "",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "one space",
+    "value": " ",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "zero",
+    "value": "0",
+    "paints": "PICTURE (channel range 113)",
+    "sameAsReference": false,
+    "meanDiffToReference": 52.29,
+    "model": "model diff mean 0.51 max 3.7",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.14569), rg",
+    "bgColor": "oklab(0.235 -0.06412 -0.123)"
+   },
+   {
+    "label": "leading zeros",
+    "value": "00032452665",
+    "paints": "PICTURE (channel range 219)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.07,
+    "model": "model diff mean 0.65 max 4.5",
+    "bgImage": "radial-gradient(closest-side, oklab(0.485654 -0.06412 -0.124",
+    "bgColor": "oklab(0.459196 -0.06412 -0.123)"
+   },
+   {
+    "label": "leading +",
+    "value": "+32452665",
+    "paints": "PICTURE (channel range 218)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.19,
+    "model": "model diff mean 0.65 max 4.2",
+    "bgImage": "radial-gradient(closest-side, oklab(0.485654 -0.06412 -0.124",
+    "bgColor": "oklab(0.459196 -0.06412 -0.123)"
+   },
+   {
+    "label": "spaces around",
+    "value": "  32452665  ",
+    "paints": "PICTURE (channel range 218)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.26,
+    "model": "model diff mean 0.65 max 4.2",
+    "bgImage": "radial-gradient(closest-side, oklab(0.485654 -0.06412 -0.124",
+    "bgColor": "oklab(0.459196 -0.06412 -0.123)"
+   },
+   {
+    "label": "tab/newline around",
+    "value": "\t32452665\n",
+    "paints": "PICTURE (channel range 219)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.22,
+    "model": "model diff mean 0.65 max 4.2",
+    "bgImage": "radial-gradient(closest-side, oklab(0.485654 -0.06412 -0.124",
+    "bgColor": "oklab(0.459196 -0.06412 -0.123)"
+   },
+   {
+    "label": "negative small",
+    "value": "-1",
+    "paints": "PICTURE (channel range 254)",
+    "sameAsReference": false,
+    "meanDiffToReference": 96.28,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.120645 0.168674), rg",
+    "bgColor": "oklab(0.120523 0.120645 0.163909)"
+   },
+   {
+    "label": "negative",
+    "value": "-32452665",
+    "paints": "PICTURE (channel range 76)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.26,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 0.120645 0.0965664), r",
+    "bgColor": "oklab(0 0.120645 0.163909)"
+   },
+   {
+    "label": "exponent 1e5",
+    "value": "1e5",
+    "paints": "PICTURE (channel range 56)",
+    "sameAsReference": false,
+    "meanDiffToReference": 79.29,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.107805 -0.06412 0.0761",
+    "bgColor": "oklab(0.235 -0.06412 0.080148)"
+   },
+   {
+    "label": "exponent 1e15",
+    "value": "1e15",
+    "paints": "PICTURE (channel range 15)",
+    "sameAsReference": false,
+    "meanDiffToReference": 154.28,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.033765 -0.0496862),",
+    "bgColor": "oklab(1 -0.033765 -0.026996)"
+   },
+   {
+    "label": "exponent 1E15",
+    "value": "1E15",
+    "paints": "PICTURE (channel range 15)",
+    "sameAsReference": false,
+    "meanDiffToReference": 154.28,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.033765 -0.0496862),",
+    "bgColor": "oklab(1 -0.033765 -0.026996)"
+   },
+   {
+    "label": "exponent 1.5e3",
+    "value": "1.5e3",
+    "paints": "PICTURE (channel range 65)",
+    "sameAsReference": false,
+    "meanDiffToReference": 55.99,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.154489 -0.06412 -0.145",
+    "bgColor": "oklab(0.235 -0.06412 -0.123)"
+   },
+   {
+    "label": "decimal point .7",
+    "value": "32452665.7",
+    "paints": "PICTURE (channel range 228)",
+    "sameAsReference": false,
+    "meanDiffToReference": 5.82,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.485227 -0.06412 -0.122",
+    "bgColor": "oklab(0.459196 -0.06412 -0.123)"
+   },
+   {
+    "label": "decimal .5",
+    "value": ".5",
+    "paints": "PICTURE (channel range 122)",
+    "sameAsReference": false,
+    "meanDiffToReference": 52,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.151784), r",
+    "bgColor": "oklab(0.235 -0.06412 -0.123)"
+   },
+   {
+    "label": "trailing dot",
+    "value": "32452665.",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "two numbers",
+    "value": "12 34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "comma list",
+    "value": "12,34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text abc",
+    "value": "abc",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text red",
+    "value": "red",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text NaN",
+    "value": "NaN",
+    "paints": "PICTURE (channel range 109)",
+    "sameAsReference": false,
+    "meanDiffToReference": 52.66,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.026173 -0.06412 -0.123",
+    "bgColor": "oklab(0.235 -0.06412 -0.123)"
+   },
+   {
+    "label": "text infinity",
+    "value": "infinity",
+    "paints": "FLAT rgb(166,255,255)",
+    "sameAsReference": false,
+    "meanDiffToReference": 135.12,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.06412 -0.123), rgba",
+    "bgColor": "oklab(1 -0.06412 -0.123)"
+   },
+   {
+    "label": "hex 0x1F",
+    "value": "0x1F",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "hash #123456",
+    "value": "#123456",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "fullwidth digits",
+    "value": "１２３４５",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "underscore 1_000",
+    "value": "1_000",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "unit 123px",
+    "value": "123px",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "percent 50%",
+    "value": "50%",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "calc(100 + 23)",
+    "value": "calc(100 + 23)",
+    "paints": "PICTURE (channel range 225)",
+    "sameAsReference": false,
+    "meanDiffToReference": 64.4,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.118235), r",
+    "bgColor": "oklab(0.235 -0.06412 -0.123)"
+   },
+   {
+    "label": "var(--nope)",
+    "value": "var(--nope)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "semicolon 1;2",
+    "value": "1;2",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "close paren 1)",
+    "value": "1)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 143.91,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "cap (first out of range)",
+    "value": "97320960",
+    "paints": "PICTURE (channel range 111)",
+    "sameAsReference": false,
+    "meanDiffToReference": 124.75,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.72059 -0.06412 -0.1456",
+    "bgColor": "oklab(0.971394 -0.06412 -0.123)"
+   },
+   {
+    "label": "cap + 1",
+    "value": "97320961",
+    "paints": "PICTURE (channel range 178)",
+    "sameAsReference": false,
+    "meanDiffToReference": 117.78,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.510067 -0.06412 -0.157",
+    "bgColor": "oklab(0.971394 -0.06412 -0.123)"
+   },
+   {
+    "label": "below min",
+    "value": "-2",
+    "paints": "PICTURE (channel range 253)",
+    "sameAsReference": false,
+    "meanDiffToReference": 97.26,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.801011 0.120645 0.1647",
+    "bgColor": "oklab(0.120523 0.120645 0.163909)"
+   },
+   {
+    "label": "2^53",
+    "value": "9007199254740992",
+    "paints": "PICTURE (channel range 16)",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.78,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.033765 -0.14569), r",
+    "bgColor": "oklab(1 -0.033765 -0.123)"
+   },
+   {
+    "label": "2^53 + 1",
+    "value": "9007199254740993",
+    "paints": "PICTURE (channel range 16)",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.78,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.033765 -0.14569), r",
+    "bgColor": "oklab(1 -0.033765 -0.123)"
+   },
+   {
+    "label": "17 digits",
+    "value": "12345678901234567",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 150.04,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.003055 0.141219), r",
+    "bgColor": "oklab(1 -0.003055 0.163909)"
+   },
+   {
+    "label": "20 digits",
+    "value": "12345678901234567890",
+    "paints": "PICTURE (channel range 38)",
+    "sameAsReference": false,
+    "meanDiffToReference": 155.96,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.01558 0.0092848), r",
+    "bgColor": "oklab(1 -0.01558 0.031975)"
+   },
+   {
+    "label": "40 digits",
+    "value": "9999999999999999999999999999999999999999",
+    "paints": "PICTURE (channel range 18)",
+    "sameAsReference": false,
+    "meanDiffToReference": 135.14,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.06412 -0.14569), rg",
+    "bgColor": "oklab(1 -0.06412 -0.123)"
+   },
+   {
+    "label": "400 digits",
+    "value": "99999999999999999999…(400 chars)",
+    "paints": "PICTURE (channel range 18)",
+    "sameAsReference": false,
+    "meanDiffToReference": 135.14,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.06412 -0.14569), rg",
+    "bgColor": "oklab(1 -0.06412 -0.123)"
+   },
+   {
+    "label": "1e400",
+    "value": "1e400",
+    "paints": "PICTURE (channel range 18)",
+    "sameAsReference": false,
+    "meanDiffToReference": 135.14,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.06412 -0.14569), rg",
+    "bgColor": "oklab(1 -0.06412 -0.123)"
+   },
+   {
+    "label": "-1e400",
+    "value": "-1e400",
+    "paints": "PICTURE (channel range 18)",
+    "sameAsReference": false,
+    "meanDiffToReference": 82.93,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.14569), rg",
+    "bgColor": "oklab(0 -0.06412 -0.123)"
+   },
+   {
+    "label": "1e-400",
+    "value": "1e-400",
+    "paints": "PICTURE (channel range 113)",
+    "sameAsReference": false,
+    "meanDiffToReference": 52.29,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.14569), rg",
+    "bgColor": "oklab(0.235 -0.06412 -0.123)"
+   },
+   {
+    "label": "short: 5",
+    "value": "5",
+    "paints": "PICTURE (channel range 130)",
+    "sameAsReference": false,
+    "meanDiffToReference": 53.86,
+    "model": "model diff mean 0.51 max 4.1",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.15749), rg",
+    "bgColor": "oklab(0.235 -0.06412 -0.123)"
+   },
+   {
+    "label": "short: 12",
+    "value": "12",
+    "paints": "PICTURE (channel range 109)",
+    "sameAsReference": false,
+    "meanDiffToReference": 52.78,
+    "model": "model diff mean 0.52 max 4.0",
+    "bgImage": "radial-gradient(closest-side, oklab(0.0467777 -0.06412 -0.14",
+    "bgColor": "oklab(0.235 -0.06412 -0.123)"
+   },
+   {
+    "label": "short: 123",
+    "value": "123",
+    "paints": "PICTURE (channel range 225)",
+    "sameAsReference": false,
+    "meanDiffToReference": 64.4,
+    "model": "model diff mean 0.66 max 5.2",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.118235), r",
+    "bgColor": "oklab(0.235 -0.06412 -0.123)"
+   },
+   {
+    "label": "short: 1234",
+    "value": "1234",
+    "paints": "PICTURE (channel range 114)",
+    "sameAsReference": false,
+    "meanDiffToReference": 61.39,
+    "model": "model diff mean 0.60 max 4.5",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.17052), rg",
+    "bgColor": "oklab(0.235 -0.06412 -0.123)"
+   }
+  ]
+ },
+ "lab-tclow-dct-d10": {
+  "errors": [],
+  "res": [
+   {
+    "label": "valid reference",
+    "value": "3317772345",
+    "paints": "PICTURE (channel range 194)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 0.67 max 4.3",
+    "bgImage": "radial-gradient(closest-side, oklab(0.152663 -0.06412 -0.099",
+    "bgColor": "oklab(0.511 -0.06412 -0.123)"
+   },
+   {
+    "label": "valid all-max",
+    "value": "9953279999",
+    "paints": "PICTURE (channel range 189)",
+    "sameAsReference": false,
+    "meanDiffToReference": 147.1,
+    "model": "model diff mean 0.64 max 5.1",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.120645 0.225062), rg",
+    "bgColor": "oklab(0.872159 0.120645 0.163909)"
+   },
+   {
+    "label": "(attribute absent)",
+    "value": null,
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "empty",
+    "value": "",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "one space",
+    "value": " ",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "zero",
+    "value": "0",
+    "paints": "PICTURE (channel range 112)",
+    "sameAsReference": false,
+    "meanDiffToReference": 59.92,
+    "model": "model diff mean 0.54 max 3.9",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.157189), r",
+    "bgColor": "oklab(0.2403 -0.06412 -0.123)"
+   },
+   {
+    "label": "leading zeros",
+    "value": "0003317772345",
+    "paints": "PICTURE (channel range 194)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.06,
+    "model": "model diff mean 0.67 max 4.3",
+    "bgImage": "radial-gradient(closest-side, oklab(0.152663 -0.06412 -0.099",
+    "bgColor": "oklab(0.511 -0.06412 -0.123)"
+   },
+   {
+    "label": "leading +",
+    "value": "+3317772345",
+    "paints": "PICTURE (channel range 194)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.19,
+    "model": "model diff mean 0.67 max 4.4",
+    "bgImage": "radial-gradient(closest-side, oklab(0.152663 -0.06412 -0.099",
+    "bgColor": "oklab(0.511 -0.06412 -0.123)"
+   },
+   {
+    "label": "spaces around",
+    "value": "  3317772345  ",
+    "paints": "PICTURE (channel range 194)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.26,
+    "model": "model diff mean 0.67 max 4.4",
+    "bgImage": "radial-gradient(closest-side, oklab(0.152663 -0.06412 -0.099",
+    "bgColor": "oklab(0.511 -0.06412 -0.123)"
+   },
+   {
+    "label": "tab/newline around",
+    "value": "\t3317772345\n",
+    "paints": "PICTURE (channel range 194)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.22,
+    "model": "model diff mean 0.67 max 4.4",
+    "bgImage": "radial-gradient(closest-side, oklab(0.152663 -0.06412 -0.099",
+    "bgColor": "oklab(0.511 -0.06412 -0.123)"
+   },
+   {
+    "label": "negative small",
+    "value": "-1",
+    "paints": "PICTURE (channel range 253)",
+    "sameAsReference": false,
+    "meanDiffToReference": 119.16,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.120645 0.225062), rg",
+    "bgColor": "oklab(0.146333 0.120645 0.163909)"
+   },
+   {
+    "label": "negative",
+    "value": "-3317772345",
+    "paints": "PICTURE (channel range 40)",
+    "sameAsReference": false,
+    "meanDiffToReference": 97.45,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.125603 0.120645 0.0521",
+    "bgColor": "oklab(0 0.120645 0.163909)"
+   },
+   {
+    "label": "exponent 1e5",
+    "value": "1e5",
+    "paints": "PICTURE (channel range 85)",
+    "sameAsReference": false,
+    "meanDiffToReference": 61.35,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.137656 -0.06412 -0.136",
+    "bgColor": "oklab(0.2403 -0.06412 -0.123)"
+   },
+   {
+    "label": "exponent 1e15",
+    "value": "1e15",
+    "paints": "PICTURE (channel range 16)",
+    "sameAsReference": false,
+    "meanDiffToReference": 139.31,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.120645 0.017197), rg",
+    "bgColor": "oklab(1 0.120645 0.006592)"
+   },
+   {
+    "label": "exponent 1E15",
+    "value": "1E15",
+    "paints": "PICTURE (channel range 16)",
+    "sameAsReference": false,
+    "meanDiffToReference": 139.31,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.120645 0.017197), rg",
+    "bgColor": "oklab(1 0.120645 0.006592)"
+   },
+   {
+    "label": "exponent 1.5e3",
+    "value": "1.5e3",
+    "paints": "PICTURE (channel range 115)",
+    "sameAsReference": false,
+    "meanDiffToReference": 60.63,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.0465707 -0.06412 -0.15",
+    "bgColor": "oklab(0.2403 -0.06412 -0.123)"
+   },
+   {
+    "label": "decimal point .7",
+    "value": "3317772345.7",
+    "paints": "PICTURE (channel range 233)",
+    "sameAsReference": false,
+    "meanDiffToReference": 11.11,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.0314796 -0.06412 -0.08",
+    "bgColor": "oklab(0.511 -0.06412 -0.123)"
+   },
+   {
+    "label": "decimal .5",
+    "value": ".5",
+    "paints": "PICTURE (channel range 127)",
+    "sameAsReference": false,
+    "meanDiffToReference": 58.13,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.16777), rg",
+    "bgColor": "oklab(0.2403 -0.06412 -0.123)"
+   },
+   {
+    "label": "trailing dot",
+    "value": "3317772345.",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "two numbers",
+    "value": "12 34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "comma list",
+    "value": "12,34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text abc",
+    "value": "abc",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text red",
+    "value": "red",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text NaN",
+    "value": "NaN",
+    "paints": "PICTURE (channel range 114)",
+    "sameAsReference": false,
+    "meanDiffToReference": 60.87,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.157189), r",
+    "bgColor": "oklab(0.2403 -0.06412 -0.123)"
+   },
+   {
+    "label": "text infinity",
+    "value": "infinity",
+    "paints": "PICTURE (channel range 27)",
+    "sameAsReference": false,
+    "meanDiffToReference": 123.83,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.06412 -0.157189), r",
+    "bgColor": "oklab(1 -0.06412 -0.123)"
+   },
+   {
+    "label": "hex 0x1F",
+    "value": "0x1F",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "hash #123456",
+    "value": "#123456",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "fullwidth digits",
+    "value": "１２３４５",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "underscore 1_000",
+    "value": "1_000",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "unit 123px",
+    "value": "123px",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "percent 50%",
+    "value": "50%",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "calc(100 + 23)",
+    "value": "calc(100 + 23)",
+    "paints": "PICTURE (channel range 214)",
+    "sameAsReference": false,
+    "meanDiffToReference": 40.96,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.23472), rg",
+    "bgColor": "oklab(0.2403 -0.06412 -0.123)"
+   },
+   {
+    "label": "var(--nope)",
+    "value": "var(--nope)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "semicolon 1;2",
+    "value": "1;2",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "close paren 1)",
+    "value": "1)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 141.87,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "cap (first out of range)",
+    "value": "9953280000",
+    "paints": "PICTURE (channel range 151)",
+    "sameAsReference": false,
+    "meanDiffToReference": 109.94,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.655774 -0.06412 -0.157",
+    "bgColor": "oklab(0.95865 -0.06412 -0.123)"
+   },
+   {
+    "label": "cap + 1",
+    "value": "9953280001",
+    "paints": "PICTURE (channel range 184)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.21,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.40781 -0.06412 -0.1776",
+    "bgColor": "oklab(0.95865 -0.06412 -0.123)"
+   },
+   {
+    "label": "below min",
+    "value": "-2",
+    "paints": "PICTURE (channel range 252)",
+    "sameAsReference": false,
+    "meanDiffToReference": 116.55,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.956875 0.120645 0.2026",
+    "bgColor": "oklab(0.146333 0.120645 0.163909)"
+   },
+   {
+    "label": "2^53",
+    "value": "9007199254740992",
+    "paints": "PICTURE (channel range 7)",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.24,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.01558 -0.050192), r",
+    "bgColor": "oklab(1 -0.01558 -0.060797)"
+   },
+   {
+    "label": "2^53 + 1",
+    "value": "9007199254740993",
+    "paints": "PICTURE (channel range 7)",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.24,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.01558 -0.050192), r",
+    "bgColor": "oklab(1 -0.01558 -0.060797)"
+   },
+   {
+    "label": "17 digits",
+    "value": "12345678901234567",
+    "paints": "PICTURE (channel range 19)",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.99,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.06566 -0.00677651), ",
+    "bgColor": "oklab(1 0.06566 0.006592)"
+   },
+   {
+    "label": "20 digits",
+    "value": "12345678901234567890",
+    "paints": "PICTURE (channel range 32)",
+    "sameAsReference": false,
+    "meanDiffToReference": 147.5,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.01032 0.174514), rgb",
+    "bgColor": "oklab(1 0.01032 0.163909)"
+   },
+   {
+    "label": "40 digits",
+    "value": "9999999999999999999999999999999999999999",
+    "paints": "PICTURE (channel range 27)",
+    "sameAsReference": false,
+    "meanDiffToReference": 123.83,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.06412 -0.157189), r",
+    "bgColor": "oklab(1 -0.06412 -0.123)"
+   },
+   {
+    "label": "400 digits",
+    "value": "99999999999999999999…(400 chars)",
+    "paints": "PICTURE (channel range 27)",
+    "sameAsReference": false,
+    "meanDiffToReference": 123.83,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.06412 -0.157189), r",
+    "bgColor": "oklab(1 -0.06412 -0.123)"
+   },
+   {
+    "label": "1e400",
+    "value": "1e400",
+    "paints": "PICTURE (channel range 27)",
+    "sameAsReference": false,
+    "meanDiffToReference": 123.83,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.06412 -0.157189), r",
+    "bgColor": "oklab(1 -0.06412 -0.123)"
+   },
+   {
+    "label": "-1e400",
+    "value": "-1e400",
+    "paints": "PICTURE (channel range 26)",
+    "sameAsReference": false,
+    "meanDiffToReference": 94.23,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.157189), r",
+    "bgColor": "oklab(0 -0.06412 -0.123)"
+   },
+   {
+    "label": "1e-400",
+    "value": "1e-400",
+    "paints": "PICTURE (channel range 113)",
+    "sameAsReference": false,
+    "meanDiffToReference": 59.92,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.157189), r",
+    "bgColor": "oklab(0.2403 -0.06412 -0.123)"
+   },
+   {
+    "label": "short: 5",
+    "value": "5",
+    "paints": "PICTURE (channel range 143)",
+    "sameAsReference": false,
+    "meanDiffToReference": 56.35,
+    "model": "model diff mean 0.57 max 4.9",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.177678), r",
+    "bgColor": "oklab(0.2403 -0.06412 -0.123)"
+   },
+   {
+    "label": "short: 12",
+    "value": "12",
+    "paints": "PICTURE (channel range 113)",
+    "sameAsReference": false,
+    "meanDiffToReference": 60.5,
+    "model": "model diff mean 0.53 max 4.5",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.157189), r",
+    "bgColor": "oklab(0.2403 -0.06412 -0.123)"
+   },
+   {
+    "label": "short: 123",
+    "value": "123",
+    "paints": "PICTURE (channel range 214)",
+    "sameAsReference": false,
+    "meanDiffToReference": 40.96,
+    "model": "model diff mean 0.98 max 8.2",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.23472), rg",
+    "bgColor": "oklab(0.2403 -0.06412 -0.123)"
+   },
+   {
+    "label": "short: 1234",
+    "value": "1234",
+    "paints": "PICTURE (channel range 167)",
+    "sameAsReference": false,
+    "meanDiffToReference": 49,
+    "model": "model diff mean 0.64 max 5.0",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.200301), r",
+    "bgColor": "oklab(0.2403 -0.06412 -0.123)"
+   }
+  ]
+ },
+ "lab-tclow-dct-d16": {
+  "errors": [],
+  "res": [
+   {
+    "label": "valid reference",
+    "value": "2922295748210745",
+    "paints": "PICTURE (channel range 146)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 0.80 max 3.7",
+    "bgImage": "radial-gradient(closest-side, oklab(0.384747 -0.0348439 0.04",
+    "bgColor": "oklab(0.504075 -0.01558 0.031975)"
+   },
+   {
+    "label": "valid all-max",
+    "value": "8766887244595199",
+    "paints": "PICTURE (channel range 183)",
+    "sameAsReference": false,
+    "meanDiffToReference": 76.91,
+    "model": "model diff mean 0.86 max 7.2",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.12398 0.264261), rgb",
+    "bgColor": "oklab(0.898108 0.120645 0.163909)"
+   },
+   {
+    "label": "(attribute absent)",
+    "value": null,
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "empty",
+    "value": "",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "one space",
+    "value": " ",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "zero",
+    "value": "0",
+    "paints": "PICTURE (channel range 136)",
+    "sameAsReference": false,
+    "meanDiffToReference": 63.78,
+    "model": "model diff mean 0.53 max 4.2",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.0764076 -0.182648),",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "leading zeros",
+    "value": "0002922295748210745",
+    "paints": "PICTURE (channel range 146)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.09,
+    "model": "model diff mean 0.80 max 3.5",
+    "bgImage": "radial-gradient(closest-side, oklab(0.384747 -0.0348439 0.04",
+    "bgColor": "oklab(0.504075 -0.01558 0.031975)"
+   },
+   {
+    "label": "leading +",
+    "value": "+2922295748210745",
+    "paints": "PICTURE (channel range 146)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.27,
+    "model": "model diff mean 0.80 max 3.6",
+    "bgImage": "radial-gradient(closest-side, oklab(0.384747 -0.0348439 0.04",
+    "bgColor": "oklab(0.504075 -0.01558 0.031975)"
+   },
+   {
+    "label": "spaces around",
+    "value": "  2922295748210745  ",
+    "paints": "PICTURE (channel range 146)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.36,
+    "model": "model diff mean 0.81 max 3.6",
+    "bgImage": "radial-gradient(closest-side, oklab(0.384747 -0.0348439 0.04",
+    "bgColor": "oklab(0.504075 -0.01558 0.031975)"
+   },
+   {
+    "label": "tab/newline around",
+    "value": "\t2922295748210745\n",
+    "paints": "PICTURE (channel range 146)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.3,
+    "model": "model diff mean 0.80 max 3.6",
+    "bgImage": "radial-gradient(closest-side, oklab(0.384747 -0.0348439 0.04",
+    "bgColor": "oklab(0.504075 -0.01558 0.031975)"
+   },
+   {
+    "label": "negative small",
+    "value": "-1",
+    "paints": "PICTURE (channel range 253)",
+    "sameAsReference": false,
+    "meanDiffToReference": 79.94,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.12398 0.264261), rgb",
+    "bgColor": "oklab(0.179316 0.120645 0.163909)"
+   },
+   {
+    "label": "negative",
+    "value": "-2922295748210745",
+    "paints": "PICTURE (channel range 15)",
+    "sameAsReference": false,
+    "meanDiffToReference": 94.04,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 0.0343895 -0.111414), ",
+    "bgColor": "oklab(0 0.031055 -0.026996)"
+   },
+   {
+    "label": "exponent 1e5",
+    "value": "1e5",
+    "paints": "PICTURE (channel range 147)",
+    "sameAsReference": false,
+    "meanDiffToReference": 63.86,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.0764076 -0.182648),",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "exponent 1e15",
+    "value": "1e15",
+    "paints": "PICTURE (channel range 119)",
+    "sameAsReference": false,
+    "meanDiffToReference": 41.64,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.230565 0.108357 -0.020",
+    "bgColor": "oklab(0.369602 0.120645 0.006592)"
+   },
+   {
+    "label": "exponent 1E15",
+    "value": "1E15",
+    "paints": "PICTURE (channel range 119)",
+    "sameAsReference": false,
+    "meanDiffToReference": 41.64,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.230565 0.108357 -0.020",
+    "bgColor": "oklab(0.369602 0.120645 0.006592)"
+   },
+   {
+    "label": "exponent 1.5e3",
+    "value": "1.5e3",
+    "paints": "PICTURE (channel range 142)",
+    "sameAsReference": false,
+    "meanDiffToReference": 64.06,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.0655194 -0.182648),",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "decimal point .7",
+    "value": "2922295748210745.7",
+    "paints": "PICTURE (channel range 167)",
+    "sameAsReference": false,
+    "meanDiffToReference": 4.21,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.353847 -0.0383991 0.04",
+    "bgColor": "oklab(0.504075 -0.01558 0.031975)"
+   },
+   {
+    "label": "decimal .5",
+    "value": ".5",
+    "paints": "PICTURE (channel range 155)",
+    "sameAsReference": false,
+    "meanDiffToReference": 63.13,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.0800105 -0.203117),",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "trailing dot",
+    "value": "2922295748210745.",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "two numbers",
+    "value": "12 34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "comma list",
+    "value": "12,34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text abc",
+    "value": "abc",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text red",
+    "value": "red",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text NaN",
+    "value": "NaN",
+    "paints": "PICTURE (channel range 141)",
+    "sameAsReference": false,
+    "meanDiffToReference": 63.64,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.182648), r",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "text infinity",
+    "value": "infinity",
+    "paints": "PICTURE (channel range 46)",
+    "sameAsReference": false,
+    "meanDiffToReference": 130.65,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.06412 -0.182648), r",
+    "bgColor": "oklab(1 -0.06412 -0.123)"
+   },
+   {
+    "label": "hex 0x1F",
+    "value": "0x1F",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "hash #123456",
+    "value": "#123456",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "fullwidth digits",
+    "value": "１２３４５",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "underscore 1_000",
+    "value": "1_000",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "unit 123px",
+    "value": "123px",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "percent 50%",
+    "value": "50%",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "calc(100 + 23)",
+    "value": "calc(100 + 23)",
+    "paints": "PICTURE (channel range 235)",
+    "sameAsReference": false,
+    "meanDiffToReference": 61.07,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.102807 -0.332625), ",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "var(--nope)",
+    "value": "var(--nope)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "semicolon 1;2",
+    "value": "1;2",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "close paren 1)",
+    "value": "1)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 144.35,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "cap (first out of range)",
+    "value": "8766887244595200",
+    "paints": "PICTURE (channel range 191)",
+    "sameAsReference": false,
+    "meanDiffToReference": 123.21,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.530242 -0.0764076 -0.1",
+    "bgColor": "oklab(0.9769 -0.06412 -0.123)"
+   },
+   {
+    "label": "cap + 1",
+    "value": "8766887244595201",
+    "paints": "PICTURE (channel range 250)",
+    "sameAsReference": false,
+    "meanDiffToReference": 125.49,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.176455 -0.0833839 -0.2",
+    "bgColor": "oklab(0.9769 -0.06412 -0.123)"
+   },
+   {
+    "label": "below min",
+    "value": "-2",
+    "paints": "PICTURE (channel range 252)",
+    "sameAsReference": false,
+    "meanDiffToReference": 79.74,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.121878 0.228888), rg",
+    "bgColor": "oklab(0.179316 0.120645 0.163909)"
+   },
+   {
+    "label": "2^53",
+    "value": "9007199254740992",
+    "paints": "PICTURE (channel range 110)",
+    "sameAsReference": false,
+    "meanDiffToReference": 137.36,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.996781 0.0187674 -0.06",
+    "bgColor": "oklab(0.9769 0.031055 -0.008799)"
+   },
+   {
+    "label": "2^53 + 1",
+    "value": "9007199254740993",
+    "paints": "PICTURE (channel range 110)",
+    "sameAsReference": false,
+    "meanDiffToReference": 137.36,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.996781 0.0187674 -0.06",
+    "bgColor": "oklab(0.9769 0.031055 -0.008799)"
+   },
+   {
+    "label": "17 digits",
+    "value": "12345678901234567",
+    "paints": "PICTURE (channel range 7)",
+    "sameAsReference": false,
+    "meanDiffToReference": 155.08,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.0169794 -0.0150408)",
+    "bgColor": "oklab(1 -0.01558 -0.008799)"
+   },
+   {
+    "label": "20 digits",
+    "value": "12345678901234567890",
+    "paints": "PICTURE (channel range 61)",
+    "sameAsReference": false,
+    "meanDiffToReference": 113.79,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.0187674 0.184581), r",
+    "bgColor": "oklab(1 0.031055 0.163909)"
+   },
+   {
+    "label": "40 digits",
+    "value": "9999999999999999999999999999999999999999",
+    "paints": "PICTURE (channel range 73)",
+    "sameAsReference": false,
+    "meanDiffToReference": 131.46,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.0764076 -0.182648),",
+    "bgColor": "oklab(1 -0.06412 -0.123)"
+   },
+   {
+    "label": "400 digits",
+    "value": "99999999999999999999…(400 chars)",
+    "paints": "PICTURE (channel range 73)",
+    "sameAsReference": false,
+    "meanDiffToReference": 131.46,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.0764076 -0.182648),",
+    "bgColor": "oklab(1 -0.06412 -0.123)"
+   },
+   {
+    "label": "1e400",
+    "value": "1e400",
+    "paints": "PICTURE (channel range 73)",
+    "sameAsReference": false,
+    "meanDiffToReference": 131.46,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 -0.0764076 -0.182648),",
+    "bgColor": "oklab(1 -0.06412 -0.123)"
+   },
+   {
+    "label": "-1e400",
+    "value": "-1e400",
+    "paints": "PICTURE (channel range 42)",
+    "sameAsReference": false,
+    "meanDiffToReference": 87.42,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.0764076 -0.182648),",
+    "bgColor": "oklab(0 -0.06412 -0.123)"
+   },
+   {
+    "label": "1e-400",
+    "value": "1e-400",
+    "paints": "PICTURE (channel range 136)",
+    "sameAsReference": false,
+    "meanDiffToReference": 63.78,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.0764076 -0.182648),",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "short: 5",
+    "value": "5",
+    "paints": "PICTURE (channel range 187)",
+    "sameAsReference": false,
+    "meanDiffToReference": 62.2,
+    "model": "model diff mean 0.66 max 4.5",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.0833839 -0.222282),",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "short: 12",
+    "value": "12",
+    "paints": "PICTURE (channel range 152)",
+    "sameAsReference": false,
+    "meanDiffToReference": 63.78,
+    "model": "model diff mean 0.53 max 3.9",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.0764076 -0.182648),",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "short: 123",
+    "value": "123",
+    "paints": "PICTURE (channel range 235)",
+    "sameAsReference": false,
+    "meanDiffToReference": 61.07,
+    "model": "model diff mean 0.98 max 7.5",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.102807 -0.332625), ",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "short: 1234",
+    "value": "1234",
+    "paints": "PICTURE (channel range 219)",
+    "sameAsReference": false,
+    "meanDiffToReference": 59.25,
+    "model": "model diff mean 0.83 max 7.3",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.0910872 -0.266045),",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   }
+  ]
+ },
+ "lab-critic-prog-p16-l15-f19": {
+  "errors": [],
+  "res": [
+   {
+    "label": "valid reference",
+    "value": "2892739651212345",
+    "paints": "PICTURE (channel range 75)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 0.59 max 3.9",
+    "bgImage": "radial-gradient(closest-side, oklab(0.316924 0.06566 0.07268",
+    "bgColor": "oklab(0.316722 0.06566 0.080148)"
+   },
+   {
+    "label": "valid all-max",
+    "value": "8678218953599999",
+    "paints": "PICTURE (channel range 182)",
+    "sameAsReference": false,
+    "meanDiffToReference": 81.14,
+    "model": "model diff mean 0.88 max 5.3",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.003055 -0.0326808),",
+    "bgColor": "oklab(0.542154 -0.003055 -0.008799)"
+   },
+   {
+    "label": "(attribute absent)",
+    "value": null,
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "empty",
+    "value": "",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "one space",
+    "value": " ",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "zero",
+    "value": "0",
+    "paints": "PICTURE (channel range 87)",
+    "sameAsReference": false,
+    "meanDiffToReference": 86.15,
+    "model": "model diff mean 0.79 max 3.5",
+    "bgImage": "radial-gradient(closest-side, oklab(0.626073 0.01032 -0.0008",
+    "bgColor": "oklab(0.590258 0.01032 0.006592)"
+   },
+   {
+    "label": "leading zeros",
+    "value": "0002892739651212345",
+    "paints": "PICTURE (channel range 75)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.06,
+    "model": "model diff mean 0.59 max 3.9",
+    "bgImage": "radial-gradient(closest-side, oklab(0.316924 0.06566 0.07268",
+    "bgColor": "oklab(0.316722 0.06566 0.080148)"
+   },
+   {
+    "label": "leading +",
+    "value": "+2892739651212345",
+    "paints": "PICTURE (channel range 75)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.19,
+    "model": "model diff mean 0.59 max 4.7",
+    "bgImage": "radial-gradient(closest-side, oklab(0.316924 0.06566 0.07268",
+    "bgColor": "oklab(0.316722 0.06566 0.080148)"
+   },
+   {
+    "label": "spaces around",
+    "value": "  2892739651212345  ",
+    "paints": "PICTURE (channel range 75)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.25,
+    "model": "model diff mean 0.59 max 4.7",
+    "bgImage": "radial-gradient(closest-side, oklab(0.316924 0.06566 0.07268",
+    "bgColor": "oklab(0.316722 0.06566 0.080148)"
+   },
+   {
+    "label": "tab/newline around",
+    "value": "\t2892739651212345\n",
+    "paints": "PICTURE (channel range 75)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.21,
+    "model": "model diff mean 0.59 max 4.7",
+    "bgImage": "radial-gradient(closest-side, oklab(0.316924 0.06566 0.07268",
+    "bgColor": "oklab(0.316722 0.06566 0.080148)"
+   },
+   {
+    "label": "negative small",
+    "value": "-1",
+    "paints": "PICTURE (channel range 182)",
+    "sameAsReference": false,
+    "meanDiffToReference": 81.14,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.003055 -0.0326808),",
+    "bgColor": "oklab(0.542154 -0.003055 -0.008799)"
+   },
+   {
+    "label": "negative",
+    "value": "-2892739651212345",
+    "paints": "PICTURE (channel range 136)",
+    "sameAsReference": false,
+    "meanDiffToReference": 54.91,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.033765 -0.0846788),",
+    "bgColor": "oklab(0.2537 -0.033765 -0.060797)"
+   },
+   {
+    "label": "exponent 1e5",
+    "value": "1e5",
+    "paints": "PICTURE (channel range 199)",
+    "sameAsReference": false,
+    "meanDiffToReference": 73.34,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.01032 0.0726873), rg",
+    "bgColor": "oklab(0.590258 0.01032 0.080148)"
+   },
+   {
+    "label": "exponent 1e15",
+    "value": "1e15",
+    "paints": "PICTURE (channel range 176)",
+    "sameAsReference": false,
+    "meanDiffToReference": 89.48,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.743369 0.01032 -0.0008",
+    "bgColor": "oklab(0.590258 0.01032 0.006592)"
+   },
+   {
+    "label": "exponent 1E15",
+    "value": "1E15",
+    "paints": "PICTURE (channel range 177)",
+    "sameAsReference": false,
+    "meanDiffToReference": 89.48,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.743369 0.01032 -0.0008",
+    "bgColor": "oklab(0.590258 0.01032 0.006592)"
+   },
+   {
+    "label": "exponent 1.5e3",
+    "value": "1.5e3",
+    "paints": "PICTURE (channel range 192)",
+    "sameAsReference": false,
+    "meanDiffToReference": 81.02,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.8189 -0.01558 0.072687",
+    "bgColor": "oklab(0.590258 -0.01558 0.080148)"
+   },
+   {
+    "label": "decimal point .7",
+    "value": "2892739651212345.7",
+    "paints": "PICTURE (channel range 77)",
+    "sameAsReference": false,
+    "meanDiffToReference": 11.62,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.369804 0.06566 0.07268",
+    "bgColor": "oklab(0.369602 0.06566 0.080148)"
+   },
+   {
+    "label": "decimal .5",
+    "value": ".5",
+    "paints": "PICTURE (channel range 87)",
+    "sameAsReference": false,
+    "meanDiffToReference": 91.38,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.644581 0.01032 -0.0008",
+    "bgColor": "oklab(0.608766 0.01032 0.006592)"
+   },
+   {
+    "label": "trailing dot",
+    "value": "2892739651212345.",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "two numbers",
+    "value": "12 34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "comma list",
+    "value": "12,34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text abc",
+    "value": "abc",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text red",
+    "value": "red",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text NaN",
+    "value": "NaN",
+    "paints": "PICTURE (channel range 116)",
+    "sameAsReference": false,
+    "meanDiffToReference": 69.8,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.162925), r",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "text infinity",
+    "value": "infinity",
+    "paints": "PICTURE (channel range 116)",
+    "sameAsReference": false,
+    "meanDiffToReference": 69.8,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.06412 -0.162925), r",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "hex 0x1F",
+    "value": "0x1F",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "hash #123456",
+    "value": "#123456",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "fullwidth digits",
+    "value": "１２３４５",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "underscore 1_000",
+    "value": "1_000",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "unit 123px",
+    "value": "123px",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "percent 50%",
+    "value": "50%",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "calc(100 + 23)",
+    "value": "calc(100 + 23)",
+    "paints": "PICTURE (channel range 92)",
+    "sameAsReference": false,
+    "meanDiffToReference": 127.91,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.810528 -0.06412 0.0245",
+    "bgColor": "oklab(0.774713 -0.06412 0.031975)"
+   },
+   {
+    "label": "var(--nope)",
+    "value": "var(--nope)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "semicolon 1;2",
+    "value": "1;2",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "close paren 1)",
+    "value": "1)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 148.89,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "cap (first out of range)",
+    "value": "8678218953600000",
+    "paints": "PICTURE (channel range 86)",
+    "sameAsReference": false,
+    "meanDiffToReference": 86.15,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.626073 0.01032 -0.0008",
+    "bgColor": "oklab(0.590258 0.01032 0.006592)"
+   },
+   {
+    "label": "cap + 1",
+    "value": "8678218953600001",
+    "paints": "PICTURE (channel range 87)",
+    "sameAsReference": false,
+    "meanDiffToReference": 97.69,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.666356 0.01032 -0.0008",
+    "bgColor": "oklab(0.630541 0.01032 0.006592)"
+   },
+   {
+    "label": "below min",
+    "value": "-2",
+    "paints": "PICTURE (channel range 170)",
+    "sameAsReference": false,
+    "meanDiffToReference": 73.16,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0 -0.003055 -0.0326808),",
+    "bgColor": "oklab(0.504075 -0.003055 -0.008799)"
+   },
+   {
+    "label": "2^53",
+    "value": "9007199254740992",
+    "paints": "PICTURE (channel range 247)",
+    "sameAsReference": false,
+    "meanDiffToReference": 110.88,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.406542 0.120645 -0.003",
+    "bgColor": "oklab(0.630541 0.120645 -0.026996)"
+   },
+   {
+    "label": "2^53 + 1",
+    "value": "9007199254740993",
+    "paints": "PICTURE (channel range 247)",
+    "sameAsReference": false,
+    "meanDiffToReference": 110.88,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.406542 0.120645 -0.003",
+    "bgColor": "oklab(0.630541 0.120645 -0.026996)"
+   },
+   {
+    "label": "17 digits",
+    "value": "12345678901234567",
+    "paints": "PICTURE (channel range 188)",
+    "sameAsReference": false,
+    "meanDiffToReference": 68.95,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.672623 0.01032 -0.0252",
+    "bgColor": "oklab(0.479575 0.01032 0.006592)"
+   },
+   {
+    "label": "20 digits",
+    "value": "12345678901234567890",
+    "paints": "PICTURE (channel range 250)",
+    "sameAsReference": false,
+    "meanDiffToReference": 127.69,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.036583 -0.06412 -0.024",
+    "bgColor": "oklab(0.727671 -0.06412 -0.123)"
+   },
+   {
+    "label": "40 digits",
+    "value": "9999999999999999999999999999999999999999",
+    "paints": "PICTURE (channel range 77)",
+    "sameAsReference": false,
+    "meanDiffToReference": 67.02,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.157204 -0.06412 -0.102",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "400 digits",
+    "value": "99999999999999999999…(400 chars)",
+    "paints": "PICTURE (channel range 77)",
+    "sameAsReference": false,
+    "meanDiffToReference": 67.02,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.157204 -0.06412 -0.102",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "1e400",
+    "value": "1e400",
+    "paints": "PICTURE (channel range 77)",
+    "sameAsReference": false,
+    "meanDiffToReference": 67.02,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.157204 -0.06412 -0.102",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "-1e400",
+    "value": "-1e400",
+    "paints": "PICTURE (channel range 157)",
+    "sameAsReference": false,
+    "meanDiffToReference": 71.24,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.454887 -0.06412 -0.139",
+    "bgColor": "oklab(0.2537 -0.06412 -0.123)"
+   },
+   {
+    "label": "1e-400",
+    "value": "1e-400",
+    "paints": "PICTURE (channel range 86)",
+    "sameAsReference": false,
+    "meanDiffToReference": 86.16,
+    "model": "",
+    "bgImage": "radial-gradient(closest-side, oklab(0.626073 0.01032 -0.0008",
+    "bgColor": "oklab(0.590258 0.01032 0.006592)"
+   },
+   {
+    "label": "short: 5",
+    "value": "5",
+    "paints": "PICTURE (channel range 74)",
+    "sameAsReference": false,
+    "meanDiffToReference": 34.7,
+    "model": "model diff mean 0.79 max 3.5",
+    "bgImage": "radial-gradient(closest-side, oklab(0.352537 0.01032 -0.0008",
+    "bgColor": "oklab(0.316722 0.01032 0.006592)"
+   },
+   {
+    "label": "short: 12",
+    "value": "12",
+    "paints": "PICTURE (channel range 89)",
+    "sameAsReference": false,
+    "meanDiffToReference": 117.1,
+    "model": "model diff mean 0.80 max 4.1",
+    "bgImage": "radial-gradient(closest-side, oklab(0.72459 0.031055 -0.0008",
+    "bgColor": "oklab(0.688775 0.031055 0.006592)"
+   },
+   {
+    "label": "short: 123",
+    "value": "123",
+    "paints": "PICTURE (channel range 92)",
+    "sameAsReference": false,
+    "meanDiffToReference": 127.9,
+    "model": "model diff mean 0.80 max 3.8",
+    "bgImage": "radial-gradient(closest-side, oklab(0.810528 -0.06412 0.0245",
+    "bgColor": "oklab(0.774713 -0.06412 0.031975)"
+   },
+   {
+    "label": "short: 1234",
+    "value": "1234",
+    "paints": "PICTURE (channel range 107)",
+    "sameAsReference": false,
+    "meanDiffToReference": 175.75,
+    "model": "model diff mean 0.61 max 4.2",
+    "bgImage": "radial-gradient(closest-side, oklab(1 0.120645 -0.0162597), ",
+    "bgColor": "oklab(0.898108 0.120645 -0.008799)"
+   }
+  ]
+ },
+ "lab-enc20-cast": {
+  "errors": [],
+  "res": [
+   {
+    "label": "valid reference",
+    "value": "123456",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 1.06 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "valid all-max",
+    "value": "524287",
+    "paints": "PICTURE (channel range 118)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.86,
+    "model": "model diff mean 0.59 max 3.3",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(204, 204, 204), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "(attribute absent)",
+    "value": null,
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "empty",
+    "value": "",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "one space",
+    "value": " ",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "zero",
+    "value": "0",
+    "paints": "PICTURE (channel range 138)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.37,
+    "model": "model diff mean 0.47 max 3.1",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "leading zeros",
+    "value": "000123456",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": true,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 1.06 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "leading +",
+    "value": "+123456",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.34,
+    "model": "model diff mean 1.07 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "spaces around",
+    "value": "  123456  ",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": true,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 1.06 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "tab/newline around",
+    "value": "\t123456\n",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": true,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 1.06 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "negative small",
+    "value": "-1",
+    "paints": "PICTURE (channel range 205)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.39,
+    "model": "model diff mean 0.77 max 3.5",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(102, 102, 102), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "negative",
+    "value": "-123456",
+    "paints": "PICTURE (channel range 152)",
+    "sameAsReference": false,
+    "meanDiffToReference": 68.23,
+    "model": "model diff mean 1.05 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(102, 102, 102), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1e5",
+    "value": "1e5",
+    "paints": "PICTURE (channel range 154)",
+    "sameAsReference": false,
+    "meanDiffToReference": 31.4,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1e15",
+    "value": "1e15",
+    "paints": "PICTURE (channel range 164)",
+    "sameAsReference": false,
+    "meanDiffToReference": 57.99,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(204, 204, 204), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1E15",
+    "value": "1E15",
+    "paints": "PICTURE (channel range 164)",
+    "sameAsReference": false,
+    "meanDiffToReference": 57.99,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(204, 204, 204), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1.5e3",
+    "value": "1.5e3",
+    "paints": "PICTURE (channel range 161)",
+    "sameAsReference": false,
+    "meanDiffToReference": 70.69,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "decimal point .7",
+    "value": "123456.7",
+    "paints": "PICTURE (channel range 147)",
+    "sameAsReference": false,
+    "meanDiffToReference": 8.95,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "decimal .5",
+    "value": ".5",
+    "paints": "PICTURE (channel range 124)",
+    "sameAsReference": false,
+    "meanDiffToReference": 90.97,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "trailing dot",
+    "value": "123456.",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "two numbers",
+    "value": "12 34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "comma list",
+    "value": "12,34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text abc",
+    "value": "abc",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text red",
+    "value": "red",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text NaN",
+    "value": "NaN",
+    "paints": "FLAT rgb(0,0,0)",
+    "sameAsReference": false,
+    "meanDiffToReference": 119.09,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(0, 0, 0), color(s",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text infinity",
+    "value": "infinity",
+    "paints": "FLAT rgb(0,0,0)",
+    "sameAsReference": false,
+    "meanDiffToReference": 119.09,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(0, 0, 0), color(s",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "hex 0x1F",
+    "value": "0x1F",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "hash #123456",
+    "value": "#123456",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "fullwidth digits",
+    "value": "１２３４５",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "underscore 1_000",
+    "value": "1_000",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "unit 123px",
+    "value": "123px",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "percent 50%",
+    "value": "50%",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "calc(100 + 23)",
+    "value": "calc(100 + 23)",
+    "paints": "PICTURE (channel range 144)",
+    "sameAsReference": false,
+    "meanDiffToReference": 96.94,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "var(--nope)",
+    "value": "var(--nope)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "semicolon 1;2",
+    "value": "1;2",
+    "paints": "PICTURE (channel range 111)",
+    "sameAsReference": false,
+    "meanDiffToReference": 90.95,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "close paren 1)",
+    "value": "1)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "cap (first out of range)",
+    "value": "524288",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.02,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(51, 51, 51), colo",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "cap + 1",
+    "value": "524289",
+    "paints": "PICTURE (channel range 51)",
+    "sameAsReference": false,
+    "meanDiffToReference": 105.22,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(51, 51, 51), colo",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "below min",
+    "value": "-524289",
+    "paints": "PICTURE (channel range 118)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.86,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(204, 204, 204), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "2^53",
+    "value": "9007199254740992",
+    "paints": "PICTURE (channel range 138)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.38,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "2^53 + 1",
+    "value": "9007199254740993",
+    "paints": "PICTURE (channel range 138)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.37,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "17 digits",
+    "value": "12345678901234567",
+    "paints": "PICTURE (channel range 179)",
+    "sameAsReference": false,
+    "meanDiffToReference": 62.37,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(51, 51, 51), colo",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "20 digits",
+    "value": "12345678901234567890",
+    "paints": "PICTURE (channel range 152)",
+    "sameAsReference": false,
+    "meanDiffToReference": 72.78,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(102, 102, 102), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "40 digits",
+    "value": "9999999999999999999999999999999999999999",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.03,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(51, 51, 51), colo",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "400 digits",
+    "value": "99999999999999999999…(400 chars)",
+    "paints": "PICTURE (channel range 69)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.03,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(51, 51, 51), colo",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "1e400",
+    "value": "1e400",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.03,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(51, 51, 51), colo",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "-1e400",
+    "value": "-1e400",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.03,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(51, 51, 51), colo",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "1e-400",
+    "value": "1e-400",
+    "paints": "PICTURE (channel range 138)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.37,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 5",
+    "value": "5",
+    "paints": "PICTURE (channel range 75)",
+    "sameAsReference": false,
+    "meanDiffToReference": 101.19,
+    "model": "model diff mean 0.42 max 2.5",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 12",
+    "value": "12",
+    "paints": "PICTURE (channel range 74)",
+    "sameAsReference": false,
+    "meanDiffToReference": 101.49,
+    "model": "model diff mean 0.39 max 2.4",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 123",
+    "value": "123",
+    "paints": "PICTURE (channel range 144)",
+    "sameAsReference": false,
+    "meanDiffToReference": 96.93,
+    "model": "model diff mean 0.62 max 3.0",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 1234",
+    "value": "1234",
+    "paints": "PICTURE (channel range 193)",
+    "sameAsReference": false,
+    "meanDiffToReference": 57.07,
+    "model": "model diff mean 0.82 max 4.5",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, rgb(153, 153, 153), c",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   }
+  ]
+ },
+ "lab-enc20-fn": {
+  "errors": [],
+  "res": [
+   {
+    "label": "valid reference",
+    "value": "123456",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 1.06 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "valid all-max",
+    "value": "524287",
+    "paints": "PICTURE (channel range 118)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.86,
+    "model": "model diff mean 0.59 max 3.3",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.8 0.8 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "(attribute absent)",
+    "value": null,
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "empty",
+    "value": "",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "one space",
+    "value": " ",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "zero",
+    "value": "0",
+    "paints": "PICTURE (channel range 138)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.37,
+    "model": "model diff mean 0.47 max 3.1",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "leading zeros",
+    "value": "000123456",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": true,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 1.06 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "leading +",
+    "value": "+123456",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.34,
+    "model": "model diff mean 1.07 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "spaces around",
+    "value": "  123456  ",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": true,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 1.06 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "tab/newline around",
+    "value": "\t123456\n",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": true,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 1.06 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "negative small",
+    "value": "-1",
+    "paints": "PICTURE (channel range 205)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.39,
+    "model": "model diff mean 0.77 max 3.5",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.4 0.4 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "negative",
+    "value": "-123456",
+    "paints": "PICTURE (channel range 152)",
+    "sameAsReference": false,
+    "meanDiffToReference": 68.23,
+    "model": "model diff mean 1.05 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.4 0.4 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1e5",
+    "value": "1e5",
+    "paints": "PICTURE (channel range 154)",
+    "sameAsReference": false,
+    "meanDiffToReference": 31.4,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1e15",
+    "value": "1e15",
+    "paints": "PICTURE (channel range 164)",
+    "sameAsReference": false,
+    "meanDiffToReference": 57.99,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.8 0.8 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1E15",
+    "value": "1E15",
+    "paints": "PICTURE (channel range 164)",
+    "sameAsReference": false,
+    "meanDiffToReference": 57.99,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.8 0.8 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1.5e3",
+    "value": "1.5e3",
+    "paints": "PICTURE (channel range 161)",
+    "sameAsReference": false,
+    "meanDiffToReference": 70.69,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "decimal point .7",
+    "value": "123456.7",
+    "paints": "PICTURE (channel range 147)",
+    "sameAsReference": false,
+    "meanDiffToReference": 8.95,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "decimal .5",
+    "value": ".5",
+    "paints": "PICTURE (channel range 124)",
+    "sameAsReference": false,
+    "meanDiffToReference": 90.97,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "trailing dot",
+    "value": "123456.",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "two numbers",
+    "value": "12 34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "comma list",
+    "value": "12,34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text abc",
+    "value": "abc",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text red",
+    "value": "red",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text NaN",
+    "value": "NaN",
+    "paints": "FLAT rgb(0,0,0)",
+    "sameAsReference": false,
+    "meanDiffToReference": 119.09,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0 0 0), co",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text infinity",
+    "value": "infinity",
+    "paints": "FLAT rgb(0,0,0)",
+    "sameAsReference": false,
+    "meanDiffToReference": 119.09,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0 0 0), co",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "hex 0x1F",
+    "value": "0x1F",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "hash #123456",
+    "value": "#123456",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "fullwidth digits",
+    "value": "１２３４５",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "underscore 1_000",
+    "value": "1_000",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "unit 123px",
+    "value": "123px",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "percent 50%",
+    "value": "50%",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "calc(100 + 23)",
+    "value": "calc(100 + 23)",
+    "paints": "PICTURE (channel range 144)",
+    "sameAsReference": false,
+    "meanDiffToReference": 96.94,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "var(--nope)",
+    "value": "var(--nope)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "semicolon 1;2",
+    "value": "1;2",
+    "paints": "PICTURE (channel range 111)",
+    "sameAsReference": false,
+    "meanDiffToReference": 90.95,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "close paren 1)",
+    "value": "1)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "cap (first out of range)",
+    "value": "524288",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.02,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "cap + 1",
+    "value": "524289",
+    "paints": "PICTURE (channel range 51)",
+    "sameAsReference": false,
+    "meanDiffToReference": 105.22,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "below min",
+    "value": "-524289",
+    "paints": "PICTURE (channel range 118)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.86,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.8 0.8 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "2^53",
+    "value": "9007199254740992",
+    "paints": "PICTURE (channel range 138)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.38,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "2^53 + 1",
+    "value": "9007199254740993",
+    "paints": "PICTURE (channel range 138)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.37,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "17 digits",
+    "value": "12345678901234567",
+    "paints": "PICTURE (channel range 179)",
+    "sameAsReference": false,
+    "meanDiffToReference": 62.37,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "20 digits",
+    "value": "12345678901234567890",
+    "paints": "PICTURE (channel range 152)",
+    "sameAsReference": false,
+    "meanDiffToReference": 72.78,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.4 0.4 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "40 digits",
+    "value": "9999999999999999999999999999999999999999",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.03,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "400 digits",
+    "value": "99999999999999999999…(400 chars)",
+    "paints": "PICTURE (channel range 69)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.03,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "1e400",
+    "value": "1e400",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.03,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "-1e400",
+    "value": "-1e400",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.03,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "1e-400",
+    "value": "1e-400",
+    "paints": "PICTURE (channel range 138)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.37,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 5",
+    "value": "5",
+    "paints": "PICTURE (channel range 75)",
+    "sameAsReference": false,
+    "meanDiffToReference": 101.19,
+    "model": "model diff mean 0.42 max 2.5",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 12",
+    "value": "12",
+    "paints": "PICTURE (channel range 74)",
+    "sameAsReference": false,
+    "meanDiffToReference": 101.49,
+    "model": "model diff mean 0.39 max 2.4",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 123",
+    "value": "123",
+    "paints": "PICTURE (channel range 144)",
+    "sameAsReference": false,
+    "meanDiffToReference": 96.93,
+    "model": "model diff mean 0.62 max 3.0",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 1234",
+    "value": "1234",
+    "paints": "PICTURE (channel range 193)",
+    "sameAsReference": false,
+    "meanDiffToReference": 57.07,
+    "model": "model diff mean 0.82 max 4.5",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   }
+  ]
+ },
+ "lab-enc20-attr": {
+  "errors": [],
+  "res": [
+   {
+    "label": "valid reference",
+    "value": "123456",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 1.06 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "valid all-max",
+    "value": "524287",
+    "paints": "PICTURE (channel range 118)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.86,
+    "model": "model diff mean 0.59 max 3.3",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.8 0.8 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "(attribute absent)",
+    "value": null,
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "empty",
+    "value": "",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "one space",
+    "value": " ",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "zero",
+    "value": "0",
+    "paints": "PICTURE (channel range 138)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.37,
+    "model": "model diff mean 0.47 max 3.1",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "leading zeros",
+    "value": "000123456",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": true,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 1.06 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "leading +",
+    "value": "+123456",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": false,
+    "meanDiffToReference": 0.34,
+    "model": "model diff mean 1.07 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "spaces around",
+    "value": "  123456  ",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": true,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 1.06 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "tab/newline around",
+    "value": "\t123456\n",
+    "paints": "PICTURE (channel range 149)",
+    "sameAsReference": true,
+    "meanDiffToReference": 0,
+    "model": "model diff mean 1.06 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "negative small",
+    "value": "-1",
+    "paints": "PICTURE (channel range 205)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.39,
+    "model": "model diff mean 0.77 max 3.5",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.4 0.4 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "negative",
+    "value": "-123456",
+    "paints": "PICTURE (channel range 152)",
+    "sameAsReference": false,
+    "meanDiffToReference": 68.23,
+    "model": "model diff mean 1.05 max 4.2",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.4 0.4 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1e5",
+    "value": "1e5",
+    "paints": "PICTURE (channel range 154)",
+    "sameAsReference": false,
+    "meanDiffToReference": 31.4,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1e15",
+    "value": "1e15",
+    "paints": "PICTURE (channel range 164)",
+    "sameAsReference": false,
+    "meanDiffToReference": 57.99,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.8 0.8 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1E15",
+    "value": "1E15",
+    "paints": "PICTURE (channel range 164)",
+    "sameAsReference": false,
+    "meanDiffToReference": 57.99,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.8 0.8 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "exponent 1.5e3",
+    "value": "1.5e3",
+    "paints": "PICTURE (channel range 161)",
+    "sameAsReference": false,
+    "meanDiffToReference": 70.69,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "decimal point .7",
+    "value": "123456.7",
+    "paints": "PICTURE (channel range 147)",
+    "sameAsReference": false,
+    "meanDiffToReference": 8.95,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "decimal .5",
+    "value": ".5",
+    "paints": "PICTURE (channel range 124)",
+    "sameAsReference": false,
+    "meanDiffToReference": 90.97,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "trailing dot",
+    "value": "123456.",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "two numbers",
+    "value": "12 34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "comma list",
+    "value": "12,34",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text abc",
+    "value": "abc",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text red",
+    "value": "red",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text NaN",
+    "value": "NaN",
+    "paints": "FLAT rgb(0,0,0)",
+    "sameAsReference": false,
+    "meanDiffToReference": 119.09,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0 0 0), co",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "text infinity",
+    "value": "infinity",
+    "paints": "FLAT rgb(0,0,0)",
+    "sameAsReference": false,
+    "meanDiffToReference": 119.09,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0 0 0), co",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "hex 0x1F",
+    "value": "0x1F",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "hash #123456",
+    "value": "#123456",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "fullwidth digits",
+    "value": "１２３４５",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "underscore 1_000",
+    "value": "1_000",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "unit 123px",
+    "value": "123px",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "percent 50%",
+    "value": "50%",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "calc(100 + 23)",
+    "value": "calc(100 + 23)",
+    "paints": "PICTURE (channel range 144)",
+    "sameAsReference": false,
+    "meanDiffToReference": 96.94,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "var(--nope)",
+    "value": "var(--nope)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "semicolon 1;2",
+    "value": "1;2",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "close paren 1)",
+    "value": "1)",
+    "paints": "NOTHING",
+    "sameAsReference": false,
+    "meanDiffToReference": 122.44,
+    "model": "",
+    "bgImage": "none",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "cap (first out of range)",
+    "value": "524288",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.02,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "cap + 1",
+    "value": "524289",
+    "paints": "PICTURE (channel range 51)",
+    "sameAsReference": false,
+    "meanDiffToReference": 105.22,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "below min",
+    "value": "-524289",
+    "paints": "PICTURE (channel range 118)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.86,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.8 0.8 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "2^53",
+    "value": "9007199254740992",
+    "paints": "PICTURE (channel range 138)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.38,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "2^53 + 1",
+    "value": "9007199254740993",
+    "paints": "PICTURE (channel range 138)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.37,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "17 digits",
+    "value": "12345678901234567",
+    "paints": "PICTURE (channel range 179)",
+    "sameAsReference": false,
+    "meanDiffToReference": 62.37,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "20 digits",
+    "value": "12345678901234567890",
+    "paints": "PICTURE (channel range 152)",
+    "sameAsReference": false,
+    "meanDiffToReference": 72.78,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.4 0.4 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "40 digits",
+    "value": "9999999999999999999999999999999999999999",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.03,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "400 digits",
+    "value": "99999999999999999999…(400 chars)",
+    "paints": "PICTURE (channel range 69)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.03,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "1e400",
+    "value": "1e400",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.03,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "-1e400",
+    "value": "-1e400",
+    "paints": "PICTURE (channel range 70)",
+    "sameAsReference": false,
+    "meanDiffToReference": 103.03,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.2 0.2 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "1e-400",
+    "value": "1e-400",
+    "paints": "PICTURE (channel range 138)",
+    "sameAsReference": false,
+    "meanDiffToReference": 88.37,
+    "model": "",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 5",
+    "value": "5",
+    "paints": "PICTURE (channel range 75)",
+    "sameAsReference": false,
+    "meanDiffToReference": 101.19,
+    "model": "model diff mean 0.42 max 2.5",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 12",
+    "value": "12",
+    "paints": "PICTURE (channel range 74)",
+    "sameAsReference": false,
+    "meanDiffToReference": 101.49,
+    "model": "model diff mean 0.39 max 2.4",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 123",
+    "value": "123",
+    "paints": "PICTURE (channel range 144)",
+    "sameAsReference": false,
+    "meanDiffToReference": 96.93,
+    "model": "model diff mean 0.62 max 3.0",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "label": "short: 1234",
+    "value": "1234",
+    "paints": "PICTURE (channel range 193)",
+    "sameAsReference": false,
+    "meanDiffToReference": 57.07,
+    "model": "model diff mean 0.82 max 4.5",
+    "bgImage": "radial-gradient(50% 75% at 16.67% 25%, color(srgb 0.6 0.6 0.",
+    "bgColor": "rgba(0, 0, 0, 0)"
+   }
+  ]
+ }
+}

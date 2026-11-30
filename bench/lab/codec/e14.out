@@ -1,0 +1,19 @@
+flat colour, unquantised LS (mean colour)  | dE 13.63 ssim 0.123 psnr 14.65 dEBlur 11.97
+flat colour, unquantised L1 (median-like)  | dE 13.33 ssim 0.123 psnr 14.47 dEBlur 11.81
+flat colour, shipped 8-bit base quantiser  | dE 14.95 ssim 0.122 psnr 13.73 dEBlur 13.50
+flat colour, 8 bits L3 a2 b3 sane ranges   | dE 13.81 ssim 0.123 psnr 14.21 dEBlur 12.33
+flat colour, 12 bits L5 a3 b4 sane ranges  | dE 13.46 ssim 0.123 psnr 14.45 dEBlur 11.92
+shipped quantiser tables (base L 2b, ab 3b+3b on ±0.35) + 3x2 L deltas 2b ±0.3, bilinear, joint | dE 11.30 ssim 0.256 psnr 15.58 dEBlur 9.65
+shipped quantiser tables (base L 2b, ab 3b+3b on ±0.35) + 3x2 L deltas 2b ±0.2, bilinear, joint | dE 11.19 ssim 0.238 psnr 15.64 dEBlur 9.47
+shipped quantiser tables (base L 2b, ab 3b+3b on ±0.35) + 3x2 L deltas 2b ±0.12, bilinear, joint | dE 11.81 ssim 0.218 psnr 15.31 dEBlur 10.09
+L = f(x) [3 nodes] + g(y) [2 nodes], flat ab (6 DOF) | dE 10.32 ssim 0.247 psnr 16.07 dEBlur 8.56
+Lab = f(x) + g(y) all channels (12 DOF)            | dE 10.02 ssim 0.247 psnr 16.20 dEBlur 8.24
+L = f(x) [4 nodes] + g(y) [3 nodes], flat ab (8 DOF) | dE 9.43 ssim 0.323 psnr 16.56 dEBlur 7.63
+Lab = f(x) + g(y) all channels (18 DOF)            | dE 9.03 ssim 0.322 psnr 16.76 dEBlur 7.21
+L = f(x) [6 nodes] + g(y) [4 nodes], flat ab (11 DOF) | dE 8.97 ssim 0.379 psnr 16.90 dEBlur 7.11
+Lab = f(x) + g(y) all channels (27 DOF)            | dE 8.50 ssim 0.380 psnr 17.15 dEBlur 6.61
+L = f(x) [8 nodes] + g(y) [6 nodes], flat ab (15 DOF) | dE 8.61 ssim 0.433 psnr 17.11 dEBlur 6.80
+Lab = f(x) + g(y) all channels (39 DOF)            | dE 8.06 ssim 0.433 psnr 17.41 dEBlur 6.23
+L = f(x) [12 nodes] + g(y) [8 nodes], flat ab (21 DOF) | dE 8.38 ssim 0.474 psnr 17.25 dEBlur 6.65
+Lab = f(x) + g(y) all channels (57 DOF)            | dE 7.79 ssim 0.472 psnr 17.56 dEBlur 6.05
+pcag-48: 0.97% of reconstructed pixels fall outside sRGB and are clipped

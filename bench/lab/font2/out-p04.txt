@@ -1,0 +1,30 @@
+== 1. hostile inherited styles (diff vs clean render)
+  inherited text styles: mean 0.00 max 0
+  writing-mode:vertical-rl: mean 151.81 max 230
+  dir=rtl: mean 0.00 max 0
+  text-orientation+rtl css: mean 0.00 max 0
+  zoom:1.5 ancestor (box 256px): mean 0.00 max 0
+  hostile + rtl + wrapper writing-mode reset: mean 0.00 max 0
+  (control) inherited text styles without all:initial: mean 41.09 max 171
+  text autosizing on + accessibility font scale 2 (mobile emulation): mean 0.00 max 0
+  minimum font size 24: mean 0.00 max 0
+  forced dark mode: mean 0.00 max 0
+  forced colors (high contrast): mean 0.00 max 0
+== 2. accessibility / find / selection
+  with content:attr()/"" (shipped): AX nodes containing payload: 0  | window.find(payload): false | selectAll text: "before after" | innerText: "before after" | picture.textContent: ""
+     AX tree (non-ignored): RootWebArea: | paragraph: | generic: | paragraph: | StaticText:before | image:two parrots | StaticText:after | InlineTextBox:before | InlineTextBox:after
+  control: without the empty alt: AX nodes containing payload: 1 StaticText | window.find(payload): false | selectAll text: "before after" | innerText: "before after" | picture.textContent: ""
+     AX tree (non-ignored): RootWebArea: | paragraph: | generic: | paragraph: | StaticText:before | generic: | image:two parrots | StaticText:after | InlineTextBox:before | StaticText:G,i@:qBC:~JH]' | InlineTextBox:G,i@:qB | InlineTextBox:C:~JH]' | InlineTextBox:CKwZ\PG | InlineTextBox:C^gCMP. | InlineTextBox:K%qCG1G | InlineTextBox::gag6?5 | InlineTextBox::^gRJ1: | InlineTextBox:after | InlineTextBox:G,i@:qB | InlineTextBox:C:~JH]' | InlineTextBox:CKwZ\PG | InlineTextBox:C^gCMP. | InlineTextBox:K%qCG1G | InlineTextBox::gag6?5 | InlineTextBox::^gRJ1:
+== 3. <picture> wrapper, image load
+  picture + img{display:block;width:100%;height:auto}: box before 384,256 after 384,255.8 | before vs bare placeholder: mean 0.00 max 0 | after vs plain <picture><img>: mean 0.00 max 0
+  picture + img{width:100%;height:auto} (inline img): box before 384,260 after 384,259.8 | before vs bare placeholder: mean 2.31 max 223 | after vs plain <picture><img>: mean 2.31 max 223
+  div wrapper: box before 384,256 after 384,255.8 | before vs bare placeholder: mean 0.00 max 0 | after vs plain <picture><img>: mean 0.00 max 0
+  a wrapper (link): box before 384,256 after 384,255.8 | before vs bare placeholder: mean 0.00 max 0 | after vs plain <picture><img>: mean 0.00 max 0
+  picture with <source>: box before 384,256 after 384,255.8 | before vs bare placeholder: mean 0.00 max 0 | after vs plain <picture><img>: mean 0.00 max 0
+  loading=lazy img: box before 384,256 after 384,255.8 | before vs bare placeholder: mean 0.00 max 0 | after vs plain <picture><img>: mean 0.00 max 0
+  transparent PNG: after vs plain: mean 115.65 max 230 (placeholder shows through transparent pixels, like any background-based LQIP)
+  broken image: after vs bare placeholder mean 0.27 max 171 (alt text / broken icon drawn over the placeholder)
+  shrink-to-fit wrapper (inline-block picture, img 300x200): box after 0,200 (inline-size containment collapses a content-sized wrapper)
+== 4. attribute round trip
+  quoted, all 90 chars: identical | unquoted, 87 chars (no ' = `): identical | reversed+doubled: identical | unquoted followed by "/>": "}~/"
+  all 8100 ordered pairs in one quoted attribute: identical

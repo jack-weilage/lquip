@@ -1,0 +1,3 @@
+s149-n12x8         opaque image, with vs without l: mean 0.00 max 0 | PNG alpha 1 third: mean 0.00 max 0 | alpha 0.5 third: mean 66.03 max 152 | alpha 0 third (placeholder shows): mean 138.87 max 191
+pcm170-n10x7-q4    opaque image, with vs without l: mean 0.00 max 0 | PNG alpha 1 third: mean 0.00 max 0 | alpha 0.5 third: mean 76.29 max 149 | alpha 0 third (placeholder shows): mean 152.87 max 164
+s149-n12x8-blobs   opaque image, with vs without l: mean 0.00 max 0 | PNG alpha 1 third: mean 0.00 max 0 | alpha 0.5 third: mean 65.20 max 92 | alpha 0 third (placeholder shows): mean 139.50 max 191

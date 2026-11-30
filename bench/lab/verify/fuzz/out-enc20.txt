@@ -1,0 +1,31 @@
+A. stage 1 against my brute force over 2^20 payloads
+  kodim05      brute 153187 stage1 153187 SAME | resample max diff 4.4e-16 | grid dE: stage1 8.045, default encoder 8.572 (payload 173604, rank 24), best of 2^20 7.823 (payload -179037) | 25.8 s
+  kodim19      brute 453156 stage1 453156 SAME | resample max diff 5.6e-16 | grid dE: stage1 9.603, default encoder 9.624 (payload 453149, rank 4), best of 2^20 9.500 (payload 173667) | 23.6 s
+  p-wide-3     brute 156835 stage1 156835 SAME | resample max diff 4.4e-16 | grid dE: stage1 8.399, default encoder 8.399 (payload 156835, rank 1), best of 2^20 8.399 (payload 156835) | 23.6 s
+  coco-000724  brute -416349 stage1 -416349 SAME | resample max diff 3.3e-16 | grid dE: stage1 12.990, default encoder 12.990 (payload -416349, rank 31), best of 2^20 12.067 (payload -420445) | 23.2 s
+  coco-001993  brute 481827 stage1 481827 SAME | resample max diff 4.4e-16 | grid dE: stage1 10.651, default encoder 10.651 (payload 481827, rank 2), best of 2^20 10.500 (payload 477731) | 23.2 s
+  coco-003845  brute -22938 stage1 -22938 SAME | resample max diff 5.6e-16 | grid dE: stage1 10.653, default encoder 10.653 (payload -22938, rank 3), best of 2^20 10.632 (payload 170598) | 23.9 s
+
+B. edge images
+  flat-black.png             png/srgb/uchar/3ch     raw 64x43x4 payload -524253 ok | source mean 0,0,0 render mean 7,7,7 (min 4,4,4 max 15,15,15) | grid dE 12.77 vs best possible 11.97 (rank 5)
+  flat-white.png             png/srgb/uchar/3ch     raw 64x43x4 payload 524259 ok | source mean 255,255,255 render mean 234,234,234 (min 211,211,211 max 243,243,243) | grid dE 6.30 vs best possible 6.30 (rank 1)
+  flat-grey.png              png/srgb/uchar/3ch     raw 64x43x4 payload 104867 ok | source mean 128,128,128 render mean 128,128,128 (min 106,106,106 max 151,151,151) | grid dE 2.96 vs best possible 2.96 (rank 1)
+  flat-red.png               png/srgb/uchar/3ch     raw 64x43x4 payload 109239 ok | source mean 255,0,0 render mean 241,56,56 (min 204,11,11 max 255,82,82) | grid dE 5.16 vs best possible 5.13 (rank 7)
+  flat-green.png             png/srgb/uchar/3ch     raw 64x43x4 payload 174789 ok | source mean 0,255,0 render mean 70,252,70 (min 28,249,28 max 99,253,99) | grid dE 3.45 vs best possible 3.45 (rank 1)
+  flat-blue.png              png/srgb/uchar/3ch     raw 64x43x4 payload -104872 ok | source mean 0,0,255 render mean 35,65,188 (min 0,34,170 max 54,82,219) | grid dE 12.35 vs best possible 12.34 (rank 2)
+  flat-cyan.png              png/srgb/uchar/3ch     raw 64x43x4 payload 174786 ok | source mean 0,255,255 render mean 70,250,255 (min 28,246,253 max 99,252,255) | grid dE 1.93 vs best possible 1.93 (rank 1)
+  flat-magenta.png           png/srgb/uchar/3ch     raw 64x43x4 payload 174777 ok | source mean 255,0,255 render mean 225,70,232 (min 217,28,226 max 230,99,237) | grid dE 7.59 vs best possible 7.59 (rank 1)
+  flat-yellow.png            png/srgb/uchar/3ch     raw 64x43x4 payload 174807 ok | source mean 255,255,0 render mean 203,221,70 (min 191,212,28 max 212,228,99) | grid dE 11.93 vs best possible 11.34 (rank 44)
+  1x1-orange.png             png/srgb/uchar/3ch     raw 1x1x4 payload 174838 ok | source mean 255,128,0 render mean 255,143,70 (min 253,117,28 max 255,161,99) | grid dE 3.99 vs best possible 3.99 (rank 1)
+  3000x10.png                png/srgb/uchar/3ch     raw 64x1x4 payload -124508 ok | source mean 123,111,78 render mean 115,102,66 (min 70,59,30 max 161,147,108) | grid dE 8.94 vs best possible 8.63 (rank 5)
+  10x3000.png                png/srgb/uchar/3ch     raw 1x64x4 payload -109148 ok | source mean 122,113,76 render mean 133,117,73 (min 110,93,47 max 158,141,93) | grid dE 4.89 vs best possible 4.09 (rank 3)
+  alpha-half.png             png/srgb/uchar/4ch     raw 64x43x4 payload 440863 ok | source mean 188,172,163 render mean 136,115,107 (min 74,41,30 max 201,192,188) | grid dE 10.31 vs best possible 10.31 (rank 1)
+  alpha-all-transparent.png  png/srgb/uchar/4ch     raw 64x43x4 payload -104861 ok | source mean 255,255,255 render mean 87,87,87 (min 59,59,59 max 105,105,105) | grid dE undefined vs best possible undefined (rank undefined)
+  alpha-gradient.png         png/srgb/uchar/4ch     raw 64x43x4 payload 178277 ok | source mean 188,177,165 render mean 141,114,80 (min 52,30,0 max 204,187,165) | grid dE 12.27 vs best possible 11.30 (rank 85)
+  rgb16.png                  png/rgb16/ushort/3ch   raw 64x43x4 payload -108380 ok | source mean 122,110,76 render mean 122,107,66 (min 61,52,27 max 164,149,110) | grid dE 12.03 vs best possible 11.62 (rank 6)
+  grey16.png                 png/grey16/ushort/1ch  raw 64x43x4 payload 174435 ok | source mean 113,113,113 render mean 112,112,112 (min 59,59,59 max 143,143,143) | grid dE 8.51 vs best possible 8.51 (rank 1)
+  grey.jpg                   jpeg/srgb/uchar/3ch    raw 64x43x4 payload 174435 ok | source mean 113,113,113 render mean 112,112,112 (min 59,59,59 max 143,143,143) | grid dE 8.46 vs best possible 8.46 (rank 1)
+  cmyk.jpg                   jpeg/cmyk/uchar/4ch    raw 64x43x4 payload 174180 ok | source mean 116,103,67 render mean 118,104,60 (min 44,34,0 max 154,141,98) | grid dE 12.71 vs best possible 12.46 (rank 6)
+  rgb-reference.jpg          jpeg/srgb/uchar/3ch    raw 64x43x4 payload -108380 ok | source mean 121,110,76 render mean 122,107,66 (min 61,52,26 max 164,149,110) | grid dE 12.02 vs best possible 11.62 (rank 6)
+  rotated-exif6.jpg          jpeg/srgb/uchar/3ch    raw 43x64x4 payload 170596 ok | source mean 121,110,76 render mean 124,109,59 (min 74,57,0 max 154,141,98) | grid dE 11.94 vs best possible 11.94 (rank 1)
+  p3.png                     png/srgb/uchar/3ch     raw 64x43x4 payload -108380 ok | source mean 121,109,76 render mean 122,107,66 (min 61,52,27 max 164,149,110) | grid dE 12.03 vs best possible 11.63 (rank 6)

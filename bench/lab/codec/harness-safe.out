@@ -1,0 +1,15 @@
+lab-codec-pcas-128-n12x8: dE 6.58  ssim 0.626  psnr 18.91  dEBlur 4.70 
+lab-codec-pcas-128: dE 6.49  ssim 0.631  psnr 19.06  dEBlur 4.56 
+lab-codec-pcas-20-n4x3: dE 10.16  ssim 0.293  psnr 16.18  dEBlur 8.47 
+lab-codec-pcas-20-n5x4: dE 9.98  ssim 0.325  psnr 16.37  dEBlur 8.21 
+lab-codec-pcas-20: dE 9.93  ssim 0.322  psnr 16.41  dEBlur 8.16 
+lab-codec-pcas-32-n6x4: dE 8.93  ssim 0.377  psnr 17.02  dEBlur 7.08 
+lab-codec-pcas-32: dE 8.83  ssim 0.397  psnr 17.12  dEBlur 6.99 
+lab-codec-pcas-48-n6x4: dE 8.32  ssim 0.413  psnr 17.38  dEBlur 6.44 
+lab-codec-pcas-48-n8x6: dE 8.13  ssim 0.449  psnr 17.57  dEBlur 6.24 
+lab-codec-pcas-48: dE 8.08  ssim 0.452  psnr 17.63  dEBlur 6.17 
+lab-codec-pcas-64-n8x6: dE 7.70  ssim 0.492  psnr 17.93  dEBlur 5.75 
+lab-codec-pcas-64: dE 7.57  ssim 0.506  psnr 18.05  dEBlur 5.64 
+lab-codec-pcas-96-n12x8: dE 7.00  ssim 0.582  psnr 18.54  dEBlur 5.07 
+lab-codec-pcas-96-n8x6: dE 7.12  ssim 0.555  psnr 18.36  dEBlur 5.16 
+lab-codec-pcas-96: dE 6.94  ssim 0.587  psnr 18.60  dEBlur 5.00 

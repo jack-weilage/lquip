@@ -1,0 +1,78 @@
+{
+ "small": [
+  {
+   "summary": "I looked at all 24 rows on the four sheets, then checked eight rows at 2x enlargement: hats, painted-face girl, town houses, parrots, stop sign, school photo, banana in a bag and bananas on a table. The columns split into three groups.\n\n1. G, J, A and K keep the colours of the source. G and J also keep where the main colour areas sit: the hats, the parrots, the apples, the stop sign and the girl's red jumper.\n2. F, D and C have a reasonable light/dark layout, but their colour drifts toward grey or brown and they show plaid-like or streaky texture.\n3. B, E and I are heavily desaturated: images come out as brown or grey slabs with horizontal banding.\n\nH keeps saturation but adds strong false colours: it makes two black-and-white photos brown or skin-toned, adds pink and cyan to a white sky, and puts rainbow tints on the lighthouse.\n\nG is clearly the most faithful, but at enlarged scale it shows mild blockiness and a few wrong local colours. J is the cleanest of the faithful columns, and K is a softer, lower-detail version of J.",
+   "ranking": [
+    "lab-font2-n24",
+    "lab-carriers-blob4x3",
+    "lab-font2-n14",
+    "oracle-grid-4x3",
+    "lab-colour-s103-blobs-w16",
+    "lab-chromahi-s103-n10x7-p4x3-w16",
+    "lab-tchigh-s103-n10x7",
+    "lab-newcss-fngrid-4x3",
+    "lab-colour-d16-w24",
+    "lab-tclow-dct-d16",
+    "lab-chroma-d16-cfl-w12"
+   ],
+   "nearTies": "J and A are close; A and K are close. F and D are nearly tied. H and I are similar in overall harm (H gets colours wrong, I loses them), as are E and B."
+  },
+  {
+   "summary": "I looked at all 24 rows on the four sheets. I then checked 10 rows enlarged 1.8x: hats, motocross, the Portland lighthouse, parrots, the stop sign, baseball, the woman with phone, the computer desk, the B&W man by the toilet, the banana close-up, the girl with face paint, the Pemaquid lighthouse, the man in a tie and the ribbon-cutting. The enlargements are JPEGs in /home/user/lquip/bench/lab/verify/judge-opus-blind2-small-2/, made by crop.ts in that directory.\n\nG is clearly the best. It is the only method that keeps the saturated colour of the subject: the hat colours, the red and green parrots, the girl's red sweater, the yellow bananas, the blue balloon and the white lighthouse. Its layout matches the photo closely. Its weakness is slightly blotchy, block-shaped shapes with harder edges than the others.\n\nA comes next. It is smooth and in the right place, with good colour on most photos, but on the hats it is somewhat muddy and grey.\n\nD and F form a middle pair. Their structure is good and their colour is moderate, but both show horizontal and vertical ripple bands.\n\nJ has good hue in most images (parrots, hats, the girl's red sweater), but it is soft, adds purple at the edges and puts colour into the B&W photos. K is very smooth and clean but holds little structure and little saturation.\n\nC has strong contrast but bleaches the colour toward grey or sepia and shows streaks. B, E and I are desaturated brown or olive with visible horizontal banding, and they lose the main colour areas (the parrots read as green-grey). H is the most colourful of the weak group but invents colour that is not there: the B&W photos turn pink, the sky becomes cyan and pink, and it adds rainbow hue shifts.",
+   "ranking": [
+    "lab-font2-n24",
+    "lab-font2-n14",
+    "lab-chromahi-s103-n10x7-p4x3-w16",
+    "lab-colour-s103-blobs-w16",
+    "lab-carriers-blob4x3",
+    "oracle-grid-4x3",
+    "lab-tchigh-s103-n10x7",
+    "lab-chroma-d16-cfl-w12",
+    "lab-tclow-dct-d16",
+    "lab-colour-d16-w24",
+    "lab-newcss-fngrid-4x3"
+   ],
+   "nearTies": "D and F (nearly identical in character); K and C (opposite failures: K too smooth, C grey with good structure); E and I; B close to E and I"
+  }
+ ],
+ "large": [
+  {
+   "summary": "Judged by eye from all 24 rows on the four sheets, with 2x enlargements of 7 rows: hats, motocross, parrots, lion, phone girl, apples and banana/donut. The enlargements are in /home/user/lquip/bench/lab/verify/judge-opus-blind2-large-1/. H is the best balance. Its hue and saturation are right, its light/dark layout is clear and it is mostly clean. L carries the most legible structure and the most saturated colour, but shows blocky hard edges, slight ringing and an occasional cast. J has very good colour, including the parrot yellow and red and the hat colours, but its shapes are softer. C has strong colour and structure but visible blocky patches. B and D get the layout right but are desaturated and drift brownish or grey. D also adds swirl/blob patterns. I has the most detail, but it is so blocky, high-contrast and speckled that it reads as a corrupted image rather than a preview. E and F are soft and slightly desaturated, with faint banding. A and M are very blurred blobs with roughly right colour. K is grey-washed. G is the clear worst: it gives wrong hues and rainbow/pastel casts, including a pink-brown cast on black-and-white photos.",
+   "ranking": [
+    "lab-chromahi-f265-n12x8-p5x4-w24",
+    "lab-priorart-ref-datauri-webp-16",
+    "oracle-grid-8x6",
+    "lab-font2-n48",
+    "lab-chromahi-f265-n12x8-p4x3-w16",
+    "lab-colour-s149-blobs-w16",
+    "lab-tchigh-f265-n12x8",
+    "lab-chromahi-s149-n12x8-p4x3-w16",
+    "lab-font2-n96",
+    "lab-colour-s149-blobs-w40",
+    "lab-colour-s149-cells-w40",
+    "lab-tchigh-s149-n12x8",
+    "lab-newcss-fngrid-6x4"
+   ],
+   "nearTies": "C and B (one is blocky, the other desaturated); E and F; D and I (both have good structure but colour or artefact problems); M and A (both over-blurred)."
+  },
+  {
+   "summary": "I judged all 24 rows on the four sheets by eye. I also checked 8 rows at 2x enlargement: motocross, girl with face paint, parrots, lioness, woman with phone, green apples, banana and donut, and bananas on a desk. The enlargements and the crop script are in /home/user/lquip/bench/lab/verify/judge-opus-blind2-large-2/.\n\nH is the best all-round placeholder. Its hue and saturation are right, it keeps the main light and dark masses, and it is smooth.\n\nL shows the most recognisable structure (parrots, banana, apples, lighthouse), but it has hard-edged rectangular blocks and horizontal streaks. On some rows the colour drifts: the lioness comes out grey and the bananas on the desk turn green.\n\nJ is the safest smooth option. Its colours are faithful, but its structure is softer than H.\n\nC and I keep detail and saturation, but they break into visible mosaic blocks. I is extreme: a pixelated, speckled tile that would be distracting on screen.\n\nB and D have good tonal structure but a desaturated olive or khaki cast. The red parrot turns brown and the bananas go yellow-brown. D also shows stripe and ringing patterns.\n\nE and F are similar: desaturated, with streaky separable-blur artefacts.\n\nA and M are very smooth but carry little structure. M keeps colour better than A.\n\nK is almost grey and loses most colour.\n\nG is a failure. It invents false rainbow colours: the black-and-white school photo comes out pink, the bridge rainbow, and the lioness blue-red.",
+   "ranking": [
+    "lab-chromahi-f265-n12x8-p5x4-w24",
+    "lab-priorart-ref-datauri-webp-16",
+    "oracle-grid-8x6",
+    "lab-font2-n48",
+    "lab-chromahi-f265-n12x8-p4x3-w16",
+    "lab-tchigh-f265-n12x8",
+    "lab-chromahi-s149-n12x8-p4x3-w16",
+    "lab-colour-s149-blobs-w16",
+    "lab-colour-s149-blobs-w40",
+    "lab-colour-s149-cells-w40",
+    "lab-tchigh-s149-n12x8",
+    "lab-font2-n96",
+    "lab-newcss-fngrid-6x4"
+   ],
+   "nearTies": "B/D; E/F; A/M/K; C close to B"
+  }
+ ]
+}

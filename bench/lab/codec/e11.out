@@ -1,0 +1,55 @@
+20b ideal continuous basis          | dE 10.21 ssim 0.331 psnr 16.29 dEBlur 8.46
+20b nodes L 3x2 ab 2x2 (14 node values × K=11) | point mismatch 11.20 | ls mismatch 10.92 | joint dE 10.77 ssim 0.257 psnr 15.90 dEBlur 9.02
+20b nodes L 3x2 ab 3x2 (18 node values × K=11) | point mismatch 11.20 | ls mismatch 10.92 | joint dE 10.77 ssim 0.257 psnr 15.91 dEBlur 9.02
+20b nodes L 4x3 ab 2x2 (20 node values × K=11) | point mismatch 10.59 | ls mismatch 10.48 | joint dE 10.38 ssim 0.292 psnr 16.13 dEBlur 8.61
+20b nodes L 4x3 ab 4x3 (36 node values × K=11) | point mismatch 10.57 | ls mismatch 10.47 | joint dE 10.36 ssim 0.292 psnr 16.15 dEBlur 8.60
+20b nodes L 5x4 ab 2x2 (28 node values × K=11) | point mismatch 10.32 | ls mismatch 10.28 | joint dE 10.24 ssim 0.321 psnr 16.21 dEBlur 8.48
+20b nodes L 5x4 ab 5x4 (60 node values × K=11) | point mismatch 10.30 | ls mismatch 10.26 | joint dE 10.22 ssim 0.321 psnr 16.23 dEBlur 8.46
+20b nodes L 6x4 ab 2x2 (32 node values × K=11) | point mismatch 10.31 | ls mismatch 10.27 | joint dE 10.23 ssim 0.324 psnr 16.23 dEBlur 8.48
+20b nodes L 6x4 ab 6x4 (72 node values × K=11) | point mismatch 10.29 | ls mismatch 10.26 | joint dE 10.22 ssim 0.324 psnr 16.25 dEBlur 8.47
+20b nodes L 8x6 ab 2x2 (56 node values × K=11) | point mismatch 10.20 | ls mismatch 10.22 | joint dE 10.22 ssim 0.331 psnr 16.30 dEBlur 8.47
+20b nodes L 8x6 ab 8x6 (144 node values × K=11) | point mismatch 10.18 | ls mismatch 10.20 | joint dE 10.21 ssim 0.330 psnr 16.30 dEBlur 8.47
+20b nodes L 12x8 ab 2x2 (104 node values × K=11) | point mismatch 10.20 | ls mismatch 10.22 | joint dE 10.22 ssim 0.333 psnr 16.26 dEBlur 8.47
+20b nodes L 12x8 ab 12x8 (288 node values × K=11) | point mismatch 10.18 | ls mismatch 10.21 | joint dE 10.21 ssim 0.333 psnr 16.27 dEBlur 8.47
+48b ideal continuous basis          | dE 8.43 ssim 0.460 psnr 17.46 dEBlur 6.54
+48b nodes L 3x2 ab 2x2 (14 node values × K=23) | point mismatch 10.70 | ls mismatch 10.23 | joint dE 9.97 ssim 0.269 psnr 16.32 dEBlur 8.19
+48b nodes L 3x2 ab 3x2 (18 node values × K=23) | point mismatch 10.70 | ls mismatch 10.23 | joint dE 9.97 ssim 0.269 psnr 16.32 dEBlur 8.19
+48b nodes L 3x2 ab 3x2 (18 node values × K=23) | point mismatch 10.70 | ls mismatch 10.23 | joint dE 9.97 ssim 0.269 psnr 16.32 dEBlur 8.19
+48b nodes L 4x3 ab 2x2 (20 node values × K=23) | point mismatch 9.43 | ls mismatch 9.24 | joint dE 8.97 ssim 0.367 psnr 16.99 dEBlur 7.10
+48b nodes L 4x3 ab 3x2 (24 node values × K=23) | point mismatch 9.43 | ls mismatch 9.23 | joint dE 8.97 ssim 0.367 psnr 16.99 dEBlur 7.10
+48b nodes L 4x3 ab 4x3 (36 node values × K=23) | point mismatch 9.42 | ls mismatch 9.22 | joint dE 8.97 ssim 0.368 psnr 17.02 dEBlur 7.08
+48b nodes L 5x4 ab 2x2 (28 node values × K=23) | point mismatch 8.94 | ls mismatch 8.74 | joint dE 8.57 ssim 0.431 psnr 17.30 dEBlur 6.65
+48b nodes L 5x4 ab 3x2 (32 node values × K=23) | point mismatch 8.93 | ls mismatch 8.74 | joint dE 8.57 ssim 0.431 psnr 17.31 dEBlur 6.65
+48b nodes L 5x4 ab 5x4 (60 node values × K=23) | point mismatch 8.92 | ls mismatch 8.72 | joint dE 8.55 ssim 0.433 psnr 17.33 dEBlur 6.62
+48b nodes L 6x4 ab 2x2 (32 node values × K=23) | point mismatch 8.89 | ls mismatch 8.73 | joint dE 8.57 ssim 0.425 psnr 17.34 dEBlur 6.64
+48b nodes L 6x4 ab 3x2 (36 node values × K=23) | point mismatch 8.89 | ls mismatch 8.73 | joint dE 8.56 ssim 0.426 psnr 17.35 dEBlur 6.64
+48b nodes L 6x4 ab 6x4 (72 node values × K=23) | point mismatch 8.88 | ls mismatch 8.71 | joint dE 8.55 ssim 0.426 psnr 17.37 dEBlur 6.62
+48b nodes L 8x6 ab 2x2 (56 node values × K=23) | point mismatch 8.54 | ls mismatch 8.51 | joint dE 8.45 ssim 0.459 psnr 17.44 dEBlur 6.56
+48b nodes L 8x6 ab 3x2 (60 node values × K=23) | point mismatch 8.53 | ls mismatch 8.51 | joint dE 8.45 ssim 0.458 psnr 17.45 dEBlur 6.54
+48b nodes L 8x6 ab 8x6 (144 node values × K=23) | point mismatch 8.52 | ls mismatch 8.49 | joint dE 8.45 ssim 0.459 psnr 17.47 dEBlur 6.53
+48b nodes L 12x8 ab 2x2 (104 node values × K=23) | point mismatch 8.45 | ls mismatch 8.45 | joint dE 8.45 ssim 0.461 psnr 17.46 dEBlur 6.56
+48b nodes L 12x8 ab 3x2 (108 node values × K=23) | point mismatch 8.45 | ls mismatch 8.45 | joint dE 8.44 ssim 0.461 psnr 17.45 dEBlur 6.56
+48b nodes L 12x8 ab 12x8 (288 node values × K=23) | point mismatch 8.43 | ls mismatch 8.44 | joint dE 8.43 ssim 0.460 psnr 17.47 dEBlur 6.54
+96b ideal continuous basis          | dE 7.11 ssim 0.585 psnr 18.53 dEBlur 5.16
+96b nodes L 3x2 ab 2x2 (14 node values × K=43) | point mismatch 10.61 | ls mismatch 9.93 | joint dE 9.65 ssim 0.272 psnr 16.50 dEBlur 7.81
+96b nodes L 3x2 ab 3x2 (18 node values × K=43) | point mismatch 10.61 | ls mismatch 9.93 | joint dE 9.64 ssim 0.272 psnr 16.51 dEBlur 7.81
+96b nodes L 3x2 ab 3x2 (18 node values × K=43) | point mismatch 10.61 | ls mismatch 9.93 | joint dE 9.64 ssim 0.272 psnr 16.51 dEBlur 7.81
+96b nodes L 4x3 ab 2x2 (20 node values × K=43) | point mismatch 9.16 | ls mismatch 8.71 | joint dE 8.45 ssim 0.385 psnr 17.32 dEBlur 6.52
+96b nodes L 4x3 ab 3x2 (24 node values × K=43) | point mismatch 9.15 | ls mismatch 8.71 | joint dE 8.44 ssim 0.385 psnr 17.32 dEBlur 6.51
+96b nodes L 4x3 ab 4x3 (36 node values × K=43) | point mismatch 9.14 | ls mismatch 8.69 | joint dE 8.43 ssim 0.385 psnr 17.34 dEBlur 6.50
+96b nodes L 5x4 ab 2x2 (28 node values × K=43) | point mismatch 8.34 | ls mismatch 8.03 | joint dE 7.76 ssim 0.479 psnr 17.82 dEBlur 5.83
+96b nodes L 5x4 ab 3x2 (32 node values × K=43) | point mismatch 8.34 | ls mismatch 8.03 | joint dE 7.76 ssim 0.479 psnr 17.83 dEBlur 5.82
+96b nodes L 5x4 ab 5x4 (60 node values × K=43) | point mismatch 8.31 | ls mismatch 8.00 | joint dE 7.74 ssim 0.479 psnr 17.84 dEBlur 5.80
+96b nodes L 6x4 ab 2x2 (32 node values × K=43) | point mismatch 8.18 | ls mismatch 7.92 | joint dE 7.66 ssim 0.491 psnr 17.88 dEBlur 5.71
+96b nodes L 6x4 ab 3x2 (36 node values × K=43) | point mismatch 8.18 | ls mismatch 7.92 | joint dE 7.66 ssim 0.490 psnr 17.89 dEBlur 5.71
+96b nodes L 6x4 ab 6x4 (72 node values × K=43) | point mismatch 8.15 | ls mismatch 7.89 | joint dE 7.64 ssim 0.491 psnr 17.92 dEBlur 5.69
+96b nodes L 8x6 ab 2x2 (56 node values × K=43) | point mismatch 7.49 | ls mismatch 7.37 | joint dE 7.22 ssim 0.556 psnr 18.34 dEBlur 5.27
+96b nodes L 8x6 ab 3x2 (60 node values × K=43) | point mismatch 7.48 | ls mismatch 7.37 | joint dE 7.22 ssim 0.558 psnr 18.35 dEBlur 5.27
+96b nodes L 8x6 ab 8x6 (144 node values × K=43) | point mismatch 7.45 | ls mismatch 7.35 | joint dE 7.20 ssim 0.556 psnr 18.39 dEBlur 5.24
+96b nodes L 12x8 ab 2x2 (104 node values × K=43) | point mismatch 7.21 | ls mismatch 7.16 | joint dE 7.13 ssim 0.584 psnr 18.46 dEBlur 5.24
+96b nodes L 12x8 ab 3x2 (108 node values × K=43) | point mismatch 7.21 | ls mismatch 7.16 | joint dE 7.13 ssim 0.583 psnr 18.47 dEBlur 5.23
+96b nodes L 12x8 ab 12x8 (288 node values × K=43) | point mismatch 7.17 | ls mismatch 7.14 | joint dE 7.11 ssim 0.585 psnr 18.50 dEBlur 5.20
+
+real	0m53.615s
+user	0m53.224s
+sys	0m1.820s

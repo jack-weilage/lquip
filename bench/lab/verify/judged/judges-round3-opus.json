@@ -1,0 +1,58 @@
+{
+ "all": [
+  {
+   "summary": "I looked at all 24 rows on the four sheets. I then checked 8 rows at 2x scale: hats, parrots, rafting, onion, bedroom, bus, business people and snow. The JPEG enlargements and crop.ts are in /home/user/lquip/bench/lab/verify/judge-opus-blind3-1/. E is the best column. It keeps saturated object colours (yellow-green hat, yellow and red parrots, purple onion, yellow raft) and also keeps the main layout. B and C come next. B is the most detailed but has some blotchy blobs. C is cleaner than B but its object colours are slightly less saturated. H and D keep the structure well, but their object colours are washed out. J, G, K and I keep the overall structure, but their colours fade by degrees toward olive or grey and they show streaks. I is the worst of these, with grey-pink streaking. F has strong colour but invents blocks and false hues, such as a yellow window in the bedroom, blue noise in the field and a blue-grey bus. A and L are smooth but too blurry to show much structure.",
+   "ranking": [
+    "lab-colour-f265-blobs-w24",
+    "lab-chromahi-f265-n12x8-p5x4-w24",
+    "lab-colour-f199-blobs",
+    "lab-colour-s149-blobs-w16",
+    "lab-colour-s129-blobs",
+    "lab-colour-s103-blobs-w16",
+    "lab-colour-s96-n6x5-blobs",
+    "lab-tchigh-s103-n10x7",
+    "lab-font2-n24",
+    "lab-carriers-blob4x3",
+    "oracle-grid-4x3",
+    "lab-tclow-dct-d16"
+   ],
+   "nearTies": "E and B are close: B keeps more detail but is blotchier, and E has better colour. B and C are close: C is cleaner, B is more vivid. H and D are close: H has more structure, D is cleaner. K, F and A are close: each fails differently (cast and streaks, blocky false colour, and blur, respectively). L and I are both poor: L is featureless and I is grey and streaky."
+  },
+  {
+   "summary": "I looked at all 24 rows on the four sheets and enlarged 12 row-halves (source plus A-F, source plus G-L) for 8 rows. The enlargements are in /home/user/lquip/bench/lab/verify/judge-opus-blind3-2/ and the cropping script is crop.ts in the same folder. The rows enlarged were hats, girl and parrots (corpus-1), raft and onion (corpus-2), bus and paddleboard (holdout-1), and marsh, skateboard and handshake (holdout-2).\n\nThe columns fall into three groups.\n- **Best (E, C, B, H, D):** colours stay saturated and the layout matches the source closely. E is the best of these: it keeps the yellow-green hat, the yellow and red parrots and the purple onion, and its ringing is the faintest.\n- **Middle (J, A, G, L):** J and G are softer and somewhat greyed. A and L are very smooth, with the right overall colours but little structure.\n- **Clear failures (F, K, I):** F has vivid, well-placed colours but leaves chroma blotches and blocks that are not in the source, which is fatal on the grey sea and the cloudy marsh. K and I wash colour out to a beige or grey cast, and I adds horizontal streaks.",
+   "ranking": [
+    "lab-colour-f265-blobs-w24",
+    "lab-colour-f199-blobs",
+    "lab-chromahi-f265-n12x8-p5x4-w24",
+    "lab-colour-s149-blobs-w16",
+    "lab-colour-s129-blobs",
+    "lab-colour-s103-blobs-w16",
+    "lab-carriers-blob4x3",
+    "lab-colour-s96-n6x5-blobs",
+    "oracle-grid-4x3",
+    "lab-font2-n24",
+    "lab-tchigh-s103-n10x7",
+    "lab-tclow-dct-d16"
+   ],
+   "nearTies": "I could not cleanly separate these groups:\n- **C, B and H:** B is sharper but blockier, while C and H are smoother but ring more.\n- **D and H:** both are close in quality.\n- **A, G and L:** each fails differently. A and L lack structure; G lacks saturation.\n- **F and K:** F has colour artefacts, K has colour loss. Either could rank second to last; I is clearly last."
+  },
+  {
+   "summary": "Judged by eye across all 24 rows, with 2x nearest-neighbour enlargements of 8 rows saved in /home/user/lquip/bench/lab/verify/judge-opus-blind3-3/ (hats, parrots, onion, portrait, bedroom, bus, snow, handshake). E is the most faithful: saturated, correct hues (yellow and red hats, purple onion, red and blue parrots), good light and dark layout, and clean. B and C come next. B is the sharpest and most saturated but has occasional blotchy blobs, such as a bright cyan disc in the snow sky. C is very close to E but slightly muted. H and D are smooth with good layout but lose some saturation (onion goes brown, hats go orange-brown). J and G are softer still, with a greyer cast. K and I show horizontal and vertical streak or banding patterns and a strong desaturation or grey and pink cast; I is the worst for this. L and A are very low-detail smooth gradients that get the broad colour areas right but carry almost no structure. A also muddies several images, and its patches are rather blocky. F has plenty of structure but is blocky, with wrong hues and speckle: the bus comes out cyan and grey, the field gets red and blue speckle, the surf gets yellow, and the lighthouse is garbled.",
+   "ranking": [
+    "lab-colour-f265-blobs-w24",
+    "lab-chromahi-f265-n12x8-p5x4-w24",
+    "lab-colour-f199-blobs",
+    "lab-colour-s149-blobs-w16",
+    "lab-colour-s129-blobs",
+    "lab-colour-s103-blobs-w16",
+    "lab-colour-s96-n6x5-blobs",
+    "lab-tchigh-s103-n10x7",
+    "oracle-grid-4x3",
+    "lab-carriers-blob4x3",
+    "lab-font2-n24",
+    "lab-tclow-dct-d16"
+   ],
+   "nearTies": "B and C are nearly tied: B is crisper and more saturated but blotchier, while C is cleaner but more muted. H, D and J are close together. L and A are close (L is slightly cleaner, with better colour). F and I are close at the bottom: F fails with blocks and wrong hues, I with a grey cast and banding."
+  }
+ ]
+}

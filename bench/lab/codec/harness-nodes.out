@@ -1,0 +1,9 @@
+lab-codec-pcag-128-n12x8: dE 6.59  ssim 0.627  psnr 18.92  dEBlur 4.70 
+lab-codec-pcag-20-n4x3: dE 10.13  ssim 0.307  psnr 16.29  dEBlur 8.35 
+lab-codec-pcag-20-n5x4: dE 9.93  ssim 0.334  psnr 16.43  dEBlur 8.15 
+lab-codec-pcag-32-n6x4: dE 9.04  ssim 0.387  psnr 16.98  dEBlur 7.19 
+lab-codec-pcag-48-n6x4: dE 8.46  ssim 0.417  psnr 17.35  dEBlur 6.56 
+lab-codec-pcag-48-n8x6: dE 8.27  ssim 0.457  psnr 17.52  dEBlur 6.36 
+lab-codec-pcag-64-n8x6: dE 7.75  ssim 0.494  psnr 17.94  dEBlur 5.78 
+lab-codec-pcag-96-n12x8: dE 7.02  ssim 0.582  psnr 18.53  dEBlur 5.08 
+lab-codec-pcag-96-n8x6: dE 7.14  ssim 0.555  psnr 18.37  dEBlur 5.17 

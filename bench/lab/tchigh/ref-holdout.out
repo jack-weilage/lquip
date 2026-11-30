@@ -1,0 +1,5 @@
+lab-priorart-lumagrid-6x4-84b: dE 10.25  ssim 0.397  psnr 15.81  dEBlur 7.52  | 42.3 B/img (max 43) | css 5573B raw / 610B br | 50 images
+lab-priorart-lumagrid-8x6-180b: dE 8.39  ssim 0.565  psnr 17.11  dEBlur 5.60  | 81.6 B/img (max 83) | css 42391B raw / 2524B br | 50 images
+lab-priorart-lumagrid-12x8-227b: dE 7.72  ssim 0.668  psnr 17.75  dEBlur 5.29  | 100.5 B/img (max 102) | css 83822B raw / 4381B br | 50 images
+lab-tclow-dct-d16: dE 10.39  ssim 0.384  psnr 15.86  dEBlur 7.71  | 19.9 B/img (max 20) | css 5910B raw / 1290B br | 50 images
+lab-wildcards-fontvq-3x2-n48: dE 6.97  ssim 0.720  psnr 18.21  dEBlur 4.67  | 57.6 B/img (max 64) | css 9839B raw / 3918B br | 50 images

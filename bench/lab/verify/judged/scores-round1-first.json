@@ -1,0 +1,488 @@
+[
+ {
+  "id": "lab-tclow-dct-d10",
+  "tier": "low",
+  "label": "A",
+  "judges": 2,
+  "score": 4.2,
+  "scores": [
+   4.4,
+   4
+  ],
+  "colour": 4.0,
+  "structure": 3.5,
+  "cleanliness": 6.75,
+  "artefacts": [
+   "Soft horizontal bands only; hue collapsed to one muted olive/brown average per image (desaturation), faint horizontal streaking, slight ripple at left edge on the face-paint girl. No blocks or speckle.",
+   "Soft horizontal banding; colour collapses to one averaged muddy tone (brown, olive, mauve) with only a vertical gradient. Saturated subjects vanish (parrots, bus, hats all brown or mauve). Faint grid on the pug. Slight olive tint on the black-and-white burger. Occasionally keeps two colour zones well (tennis: yellow top, blue floor; sea lighthouse: blue-grey over green)."
+  ]
+ },
+ {
+  "id": "lab-font2-n12",
+  "tier": "low",
+  "label": "B",
+  "judges": 2,
+  "score": 6.15,
+  "scores": [
+   6.3,
+   6
+  ],
+  "colour": 5.5,
+  "structure": 7.75,
+  "cleanliness": 6.25,
+  "artefacts": [
+   "Good 2-D light/dark layout, but colour is patchy: grey cast where chroma is missing (sunset left half is neutral grey/black, sky white instead of warm), hue shift blue to teal on the ski-jump sky, yellowish tint on the food bowl with no red or green, faint orange/blue colour blotches on the dark lion. Soft blob edges, mildly blocky.",
+   "Good light/dark layout and subject blobs, but chroma is patchy and often washed to grey. Sunset sky becomes grey/white with a dark grey blob; food bowl goes grey plus yellow with the purple and red lost; houses and motocross take a cold grey cast. Blue sky shifts to cyan/teal. Stray colour patches (orange in the lighthouse sky, yellow stripe above the bear, blue tint on the black-and-white burger). Mildly blocky rectangular blobs (pug)."
+  ]
+ },
+ {
+  "id": "lab-critic-prog-p16-l15-f19",
+  "tier": "low",
+  "label": "C",
+  "judges": 2,
+  "score": 4.4,
+  "scores": [
+   4.8,
+   4
+  ],
+  "colour": 4.0,
+  "structure": 4.5,
+  "cleanliness": 5.0,
+  "artefacts": [
+   "Band-like with more luminance detail than A; same muted single-hue colour. Horizontal streaks and scalloped ripples (clear on the girl's left edge and food bowl), faint vertical seam down the centre on lighthouse and kitchen.",
+   "Same averaged muddy palette as A but with extra detail rendered as horizontal streaks and blocky or grid texture (child, bowl, wine shop, surfer). No local saturated colour (parrots, bus, hats). Good on pug (tan, dark face, lavender), sunset, blue sky and burger."
+  ]
+ },
+ {
+  "id": "lab-priorart-lumagrid-4x3-attr",
+  "tier": "low",
+  "label": "D",
+  "judges": 2,
+  "score": 3.65,
+  "scores": [
+   3.8,
+   3.5
+  ],
+  "colour": 3.25,
+  "structure": 4.0,
+  "cleanliness": 5.0,
+  "artefacts": [
+   "Near-grey desaturation with a brown/mauve tint, blotchy cloud-like blobs and diagonal smears that do not match the scene, bright halo blob on the bus, dark corner blob on the ski-jump sky.",
+   "Desaturated towards grey or mauve; blobby and swirled diagonal shapes that do not match the source (bus, tennis group). Scalloped blobs on the sea lighthouse, visible cross-hatch grid on the river, vertical stripes on bowl and surfer. Neutral and clean on the black-and-white burger, good on blue sky and pug."
+  ]
+ },
+ {
+  "id": "lab-tclow-dct-d16",
+  "tier": "low",
+  "label": "E",
+  "judges": 2,
+  "score": 4.85,
+  "scores": [
+   5.2,
+   4.5
+  ],
+  "colour": 5.25,
+  "structure": 5.25,
+  "cleanliness": 4.25,
+  "artefacts": [
+   "More colour than A/C (teal sky on hats, red on girl and cake, warm sunset) but distracting patterning: horizontal streaks, ripples, mirrored/symmetric cross and pylon-like ghosts (holdout-1 skier, corpus-1 buildings, holdout-2 ski jump), plaid mottling on the food bowl and bus.",
+   "More local colour than A, C or I (green behind the bear, blue lighthouse skies, red and dark on the cake table) but strong horizontal streaks and smears. A dark cross-shaped streak appears on the plain snow of the red skier; white streaks on parrots; pink smear on the child; a vertical light streak in the blue sky. Saturated subjects still averaged away (bus mauve, parrots olive)."
+  ]
+ },
+ {
+  "id": "lab-tclow-sep-d6",
+  "tier": "low",
+  "label": "F",
+  "judges": 2,
+  "score": 3.05,
+  "scores": [
+   3.6,
+   2.5
+  ],
+  "colour": 3.25,
+  "structure": 2.5,
+  "cleanliness": 4.0,
+  "artefacts": [
+   "Almost pure horizontal banding plus a faint plaid/grid overlay (obvious on food bowl and girl), stray coloured corners (green patch top-right of sunset, purple bottom-left), oversaturated cyan band at the bottom of the ski jump, pinkish cast on the food bowl.",
+   "Hard horizontal bands and a visible plaid grid (food bowl, surfer, pug, child). Colour casts: purple-grey on motocross, a green patch in the sunset sky, olive tint on the black-and-white burger. Almost no subject structure; mostly stacked stripes."
+  ]
+ },
+ {
+  "id": "lab-enc20-cast",
+  "tier": "low",
+  "label": "G",
+  "judges": 2,
+  "score": 1.75,
+  "scores": [
+   2,
+   1.5
+  ],
+  "colour": 1.75,
+  "structure": 2.25,
+  "cleanliness": 4.0,
+  "artefacts": [
+   "Strong global casts: khaki/yellow on hats, river, parrots, kitchen; pink on bus; plain grey on buildings, lighthouses, dog, surfer; periwinkle on snow tent. Left-right mirrored vertical blobs unrelated to the scene.",
+   "Symmetric two-lobe blob pattern unrelated to the content. Strong casts: yellow or mustard (hats, river, parrots, wine shop), pink (bus), periwinkle (snow mountain, blue sky); fully grey elsewhere (houses, sea lighthouse, pug, tennis). Too dark on the snow skier."
+  ]
+ },
+ {
+  "id": "lab-font2-n14",
+  "tier": "low",
+  "label": "H",
+  "judges": 2,
+  "score": 7.0,
+  "scores": [
+   7.5,
+   6.5
+  ],
+  "colour": 7.0,
+  "structure": 8.25,
+  "cleanliness": 6.0,
+  "artefacts": [
+   "Most complete: local colours present and in place (hats yellow/orange/blue, parrots, red bus, red jumper on mint, cake). Weak points: ski-jump sky shifted to teal, sunset sky bleached to white-grey with a black left mass, food bowl yellow-grey with no red/green; busiest of all columns with slightly blocky patches and firmer edges than the band methods.",
+   "Most detail and the punchiest colour (hats, child, bus, parrots, tennis are closest to the source), but blocky, patchy chroma with over-saturated blotches: yellow and pink on the river, an orange blob and green streak on the sea lighthouse, a yellow-green patch on the lioness. Blue shifts to cyan (blue-sky skier, snow mountain). Sunset sky goes white/grey with a black blob. Food bowl loses red and purple to grey plus yellow. Blue tint on the black-and-white burger."
+  ]
+ },
+ {
+  "id": "lab-tclow-dct-d8",
+  "tier": "low",
+  "label": "I",
+  "judges": 2,
+  "score": 3.9,
+  "scores": [
+   4.3,
+   3.5
+  ],
+  "colour": 3.75,
+  "structure": 3.25,
+  "cleanliness": 7.0,
+  "artefacts": [
+   "Practically the same look as A: smooth horizontal bands, muted single-hue colour. Pinkish cast in the sunset sky, ski jump reduced to nearly flat blue, slight ripple on the girl.",
+   "Smoothest of the banded group but nearly flat: one muddy average colour with a vertical gradient and faint bands. No local colour at all (tennis loses the blue floor, bear loses the green, bus is mauve). Olive tint on the black-and-white burger. Clean on blue sky and snow."
+  ]
+ },
+ {
+  "id": "oracle-grid-4x3",
+  "tier": "low",
+  "label": "J",
+  "judges": 2,
+  "score": 7.15,
+  "scores": [
+   6.8,
+   7.5
+  ],
+  "colour": 8.0,
+  "structure": 6.25,
+  "cleanliness": 6.75,
+  "artefacts": [
+   "Truest hues of the set (blue ski-jump sky, warm sunset, mint and red on the girl, green and red on the food bowl, red figure on the skier), but colour sits in visible rectangular patches: plaid/grid on food bowl, bus, parrots and playroom. Luminance layout softer than B/H; bus red drifts toward magenta; green slightly oversaturated on hats.",
+   "Smooth with correct regional hues and saturation and no cast. Structure is softer than H or B (lighthouse tower and bus shape are missing). Bus red drifts to magenta/crimson on an olive-grey ground. Food bowl is a messy cross of olive, red and pink patches. Small odd teal patch on the cake table. Slightly grey on the surfer."
+  ]
+ },
+ {
+  "id": "lab-font2-n6",
+  "tier": "low",
+  "label": "K",
+  "judges": 2,
+  "score": 5.4,
+  "scores": [
+   5.3,
+   5.5
+  ],
+  "colour": 4.75,
+  "structure": 6.25,
+  "cleanliness": 7.25,
+  "artefacts": [
+   "Smooth and clean with decent light/dark layout, but colour is very coarse and often falls to neutral grey: bear rendered grey/black instead of tan, girl grey-beige with no red, food bowl grey, sunset left half grey. Hue errors: teal ski-jump sky, salmon-pink riverbed. Soft vertical boundary on the girl.",
+   "Smooth, with large simple colour zones; colour is either right (parrots, cake table, sea lighthouse, bus) or dropped entirely to grey (child portrait, food bowl, bear, wine shop, left of the sunset). Blue shifts to teal (blue-sky skier, snow mountain). Salmon cast on the river bed. Vertical bias in zones. Blue and warm tints on the black-and-white burger."
+  ]
+ },
+ {
+  "id": "baseline",
+  "tier": "low",
+  "label": "L",
+  "judges": 2,
+  "score": 1.15,
+  "scores": [
+   1.3,
+   1
+  ],
+  "colour": 1.25,
+  "structure": 1.5,
+  "cleanliness": 5.0,
+  "artefacts": [
+   "Mostly a single grey radial blob with vignette; where colour exists it is a wrong global cast (mustard on river, parrots, playroom; purple on girl and food bowl; periwinkle on lighthouse). No scene layout to speak of.",
+   "Mostly neutral grey vignettes with a light blob often in the wrong place (motocross, cake table). Otherwise a single wrong hue over the whole frame: mustard (river, parrots, living room), purple (child), periwinkle (sea lighthouse, blue sky). Too dark on the snow skier. Only the food bowl and sunset are roughly plausible."
+  ]
+ },
+ {
+  "id": "lab-font2-n96",
+  "tier": "high",
+  "label": "A",
+  "judges": 2,
+  "score": 4.65,
+  "scores": [
+   4.5,
+   4.8
+  ],
+  "colour": 6.5,
+  "structure": 7.25,
+  "cleanliness": 3.0,
+  "artefacts": [
+   "Strong blockiness (bear looks like a mosaic, plate ring becomes an octagon), regular grid of dark blobs in flat blue sky with hue shifted towards cyan, multicoloured chroma noise (orange/purple/blue patches on the pug hood, yellow patches on plate and girl background), light-blue tint and pale blobs in snow, sunset sky turned grey-white, dark plate background black instead of purple.",
+   "Strong blockiness / rectangular patches everywhere; grid of dark polka dots in flat blue sky and pale spots in snow; chroma speckle (orange/green blotches on lioness, orange/blue on pug, purple on sunset figure); blue sky shifted to cyan/teal; warm sunset sky bleached to white; yellow hat split into green+yellow blocks. Colours otherwise saturated and present (red bus, red jacket, parrots)."
+  ]
+ },
+ {
+  "id": "lab-priorart-lumagrid-6x4-84b",
+  "tier": "high",
+  "label": "B",
+  "judges": 2,
+  "score": 1.75,
+  "scores": [
+   2,
+   1.5
+  ],
+  "colour": 2.0,
+  "structure": 2.25,
+  "cleanliness": 6.0,
+  "artefacts": [
+   "Near-total desaturation / grey cast (hats, lighthouses, tennis group all grey; parrots brown), swirly smoke-like blobs that do not match the layout, pink-brown cast on bus and buffet table, cyan band at the bottom of the blue-sky image. Smooth, but the structure is mostly wrong.",
+   "Near-total loss of structure and colour: grey or grey-brown cast on everything, faint curved swirl/streak lines, subject reduced to one vague blob. Blue sky goes indigo with cyan-tinted snow. No speckle, but nothing to match the image either."
+  ]
+ },
+ {
+  "id": "lab-font2-n48",
+  "tier": "high",
+  "label": "C",
+  "judges": 2,
+  "score": 5.3,
+  "scores": [
+   5.5,
+   5.1
+  ],
+  "colour": 6.75,
+  "structure": 7.0,
+  "cleanliness": 4.25,
+  "artefacts": [
+   "Milder blockiness than A but still visible soft blocks, same grid of dark blobs in flat blue sky with cyan hue shift, chroma noise on low-saturation subjects (pug hood orange/purple, yellow patches on plate), blue tint in snow and on the B/W photo, grey-white sunset sky, oversaturated cyan in the snow panorama.",
+   "Same character as A, slightly softer: blocky patches, dark-spot grid in blue sky, pale spot grid in snow, cyan-shifted sky, bleached sunset sky with purple/orange blotches, orange/green chroma blotches on lioness and pug, vertical bar fragments. Bus broken into two horizontal red bars. Yellow hat smeared into green."
+  ]
+ },
+ {
+  "id": "lab-tchigh-s149-n12x8",
+  "tier": "high",
+  "label": "D",
+  "judges": 2,
+  "score": 4.7,
+  "scores": [
+   5,
+   4.4
+  ],
+  "colour": 3.75,
+  "structure": 5.5,
+  "cleanliness": 7.25,
+  "artefacts": [
+   "Smooth and clean, but saturated colours are lost: bus is pink-grey, hats beige, parrots olive/grey, sweater brown, bear head pale green, plate has no green/red. Pinkish cast on bus/pug/room, olive vertical bands at the left edge of the plate, faint horizontal/vertical streaking.",
+   "Smooth and fairly clean but heavily desaturated chroma: saturated objects disappear (hats, red parrot -> olive/grey, bus -> mauve-brown, skier grey, red sweater -> brown, plate food colourless). Mild vertical/horizontal streaking and a blurred rectangular outline on the lioness; faint horizontal streak in blue sky."
+  ]
+ },
+ {
+  "id": "lab-tchigh-pcm170-n10x7-q4",
+  "tier": "high",
+  "label": "E",
+  "judges": 2,
+  "score": 3.7,
+  "scores": [
+   4,
+   3.4
+  ],
+  "colour": 3.75,
+  "structure": 6.0,
+  "cleanliness": 3.75,
+  "artefacts": [
+   "Same colour loss as D plus polka-dot / mottled speckle in flat areas (snow around the skier, lighthouse sky, blue sky has diagonal checker texture), pink cast on bus and pug, background of girl portrait turns pink-cream instead of mint.",
+   "Weak chroma like D, plus a distracting diamond/checker lattice in flat regions (blue sky in both the lighthouse and aerial-ski rows, snow around the skier, the lioness). Ringing blobs around edges. Saturated objects lost (bus mauve, parrots olive, hats pale)."
+  ]
+ },
+ {
+  "id": "lab-priorart-lumagrid-8x6-180b",
+  "tier": "high",
+  "label": "F",
+  "judges": 2,
+  "score": 4.8,
+  "scores": [
+   4.5,
+   5.1
+  ],
+  "colour": 4.5,
+  "structure": 5.5,
+  "cleanliness": 6.25,
+  "artefacts": [
+   "Oblique ripple / smeared diagonal streaks, a row of small bright dots along the top edge of the sunset image, repeated arc pattern across the motocross image; coarse chroma only (parrots are green on the left, brown on the right with no red or yellow), bus pink-grey, pink lower-left on the girl portrait.",
+   "Smooth, soft, mostly clean; keeps a little more chroma than its siblings (green vs reddish-brown parrots, teal background on the girl, blue ground in kids row, red tablecloth) but still loses saturated objects (bus mauve, hats, skier grey, plate food). Diagonal streaks and thin curved arc lines (lighthouse right side, parrots), a row of faint dots along the top edge of the sunset image, pale wedge bottom-right of the aerial sky."
+  ]
+ },
+ {
+  "id": "lab-tchigh-f265-n12x8",
+  "tier": "high",
+  "label": "G",
+  "judges": 2,
+  "score": 4.85,
+  "scores": [
+   4.8,
+   4.9
+  ],
+  "colour": 4.5,
+  "structure": 6.75,
+  "cleanliness": 5.25,
+  "artefacts": [
+   "More luminance detail than F with diagonal mottling in flat regions (blue sky, snow), dark blotches, same coarse-chroma colour loss (bus pink-grey, parrots green/brown, plate pink-brown), pink cast on pug and lower-left of girl portrait.",
+   "More luminance detail than F with similar partial chroma (parrots green/brown, teal girl background). Detail comes with blob/ringing texture: boxy ringing rectangle on the lioness, round dark spots on the black-and-white food, mild lattice in blue sky, diagonal streaks on the girl. Saturated reds still lost (bus, jacket, sweater brownish)."
+  ]
+ },
+ {
+  "id": "lab-priorart-lumagrid-5x4-51b",
+  "tier": "high",
+  "label": "H",
+  "judges": 2,
+  "score": 2.25,
+  "scores": [
+   2.5,
+   2
+  ],
+  "colour": 3.0,
+  "structure": 2.25,
+  "cleanliness": 6.0,
+  "artefacts": [
+   "Very low detail with swirly, off-layout blobs and curved arcs; slightly more colour than B (tan hats, blue-grey sea) but still strongly desaturated, pink-brown cast on bus, buffet table and plate; cyan band at bottom of blue-sky image.",
+   "Like B with a slight tint: olive/tan/brown wash, almost no structure, faint concentric swirl lines. Subjects absent (skier nearly invisible, plate gone, hats gone). Blue sky goes indigo with cyan snow."
+  ]
+ },
+ {
+  "id": "lab-font2-n24",
+  "tier": "high",
+  "label": "I",
+  "judges": 2,
+  "score": 5.9,
+  "scores": [
+   6,
+   5.8
+  ],
+  "colour": 6.25,
+  "structure": 6.25,
+  "cleanliness": 6.75,
+  "artefacts": [
+   "Smooth and colourful but with local hue errors: blue sky shifted to cyan/teal with dark blotches, blue patch on the B/W photo, green-yellow patch on the lioness head, yellow patch on the lighthouse fence and on the plate, sunset sky grey-white instead of warm, snow tinted light blue, pug hood oversaturated orange-brown, bus split into two red blobs by a dark band; soft horizontal smearing.",
+   "Smooth with only mild blockiness and good saturation where it works (parrots, girl's red sweater, bear), but hues drift: blue sky -> cyan/teal, warm sunset sky -> grey-white, yellow hat -> green and orange hat -> red, mint background -> grey-white, orange+green blotch on the lioness, over-saturated orange blob on the pug, cyan patches in the snowy mountains. Small saturated objects dropped (skier's jacket fully grey); bus red survives only as two patches."
+  ]
+ },
+ {
+  "id": "lab-priorart-ref-datauri-webp-16",
+  "tier": "high",
+  "label": "J",
+  "judges": 2,
+  "score": 6.6,
+  "scores": [
+   6.5,
+   6.7
+  ],
+  "colour": 7.0,
+  "structure": 8.25,
+  "cleanliness": 5.25,
+  "artefacts": [
+   "Best structure of all columns, mostly correct colour, but faint grid lines and hard rectangular edges (very visible on the surfer and B/W bun), horizontal line banding on the lioness, purple/lilac casts (portrait lighthouse sky, pug bottom, snow panorama), red shifted towards magenta/pink (bus, skier jacket), a hard white blob at the edge of the girl portrait, pink dots on the plate.",
+   "Most spatial detail of all (bear's eyes and nose, plate rim, trees and jumper against a clean correct-blue sky) and usually the right colours (yellow/orange hats, yellow+blue+red parrots, warm sunset, green/red food). Problems: hard-edged horizontal and vertical bars, rectangular grid lines on the lioness, vertical colour bars under the parrots and hats, a white notch on the girl, box outline on the surfer; hue shifts on some images (red bus -> pink, red ski jacket -> magenta with a mint cast to its right, lighthouse scene turned grey-green with red roofs lost, purple cast in portrait lighthouse sky and snowy mountains)."
+  ]
+ },
+ {
+  "id": "oracle-grid-8x6",
+  "tier": "high",
+  "label": "K",
+  "judges": 2,
+  "score": 8.25,
+  "scores": [
+   8,
+   8.5
+  ],
+  "colour": 8.75,
+  "structure": 6.5,
+  "cleanliness": 8.75,
+  "artefacts": [
+   "Cleanest colour-correct column: smooth gradients, right hue and saturation on almost every row, neutral on the B/W photo. Weaknesses: lowest detail of the colour group (lioness and surfer are just soft smudges, plate ring partly lost), slight overall softening/desaturation, an olive vertical bar over the girl's face, faint vertical band edges, bus red leaning slightly magenta, small blue-purple dot on the pug.",
+   "Very smooth, essentially artefact-free, with the correct hue and saturation on every row: yellow/orange/pink hats, yellow/blue/green/red parrots, red bus and jacket, mint background, green and red on the plate, deep blue sky, warm sunset, tan lioness. Cost is low spatial detail: shapes are soft blobs, plate rim and b/w food layout are vague, faint dark band at the right edge of the girl, bus slightly crimson, skier's body shape approximate."
+  ]
+ },
+ {
+  "id": "lab-priorart-lumagrid-12x8-227b",
+  "tier": "high",
+  "label": "L",
+  "judges": 2,
+  "score": 3.25,
+  "scores": [
+   3.5,
+   3
+  ],
+  "colour": 4.0,
+  "structure": 6.5,
+  "cleanliness": 2.25,
+  "artefacts": [
+   "Most distracting artefacts in the luma family: scalloped row of dark blobs across the top of the lighthouse sky, honeycomb/diagonal checker pattern in blue sky, speckled mottle in snow, harsh over-contrasted blotches, row of dots at the top of the sunset; plus the family's colour loss (bus pink-grey, hats tan/black, parrots olive/brown) and pink cast.",
+   "Noisiest column. High luminance detail rendered as woven/checkerboard texture and speckle; a row of dark scalloped blobs along the top edge (lighthouse sky, lioness); crosshatch in blue sky and snow; mottled faces. Some partial chroma (green/brown parrots, blue ground, orange-brown tint on hats) but saturated reds lost (bus, jacket)."
+  ]
+ },
+ {
+  "id": "lab-tchigh-f199-n12x8",
+  "tier": "high",
+  "label": "M",
+  "judges": 2,
+  "score": 4.8,
+  "scores": [
+   5,
+   4.6
+  ],
+  "colour": 4.0,
+  "structure": 6.5,
+  "cleanliness": 6.0,
+  "artefacts": [
+   "Good light/dark layout with moderate detail and only mild blotchiness; colour of saturated objects lost (bus pink-grey, hats beige, sweater brown with a yellow cast in the lower-left of the girl portrait, bear head pale green, plate pink-brown), pinkish cast on pug and bus, slight vertical streaking.",
+   "Moderate detail with vertical streaking and mild horizontal line ringing (lioness, bus); partial chroma (parrots green vs mauve). A wrong yellow-tan cast where the girl's red sweater should be; kids' blue ground goes grey; bus, hats, skier colourless."
+  ]
+ },
+ {
+  "id": "lab-tchigh-s103-n10x7",
+  "tier": "high",
+  "label": "N",
+  "judges": 2,
+  "score": 4.5,
+  "scores": [
+   4.8,
+   4.2
+  ],
+  "colour": 3.75,
+  "structure": 4.75,
+  "cleanliness": 7.75,
+  "artefacts": [
+   "Smoothest of the luma family, almost no texture of its own, but vague (lighthouse on rocks nearly disappears, lioness is a faint glow) with horizontal smearing; same colour loss (bus pink-grey, hats beige, parrots olive, plate pink), girl portrait background pink-cream instead of mint.",
+   "Smoothest and least detailed of the luma-led family: clean, soft horizontal streaks only, but subjects barely register (lioness almost blank) and chroma is very weak: parrots olive-yellow with no red or green separation, girl's background pinkish-beige instead of mint, kids' blue ground grey, bus mauve-brown."
+  ]
+ },
+ {
+  "id": "lab-tchigh-s149-n12x8-blobs",
+  "tier": "high",
+  "label": "O",
+  "judges": 2,
+  "score": 4.2,
+  "scores": [
+   4.5,
+   3.9
+  ],
+  "colour": 3.75,
+  "structure": 5.5,
+  "cleanliness": 5.25,
+  "artefacts": [
+   "Horizontal banding / ladder-like stripes (lioness, parrots, motocross, girl portrait background), a row of small dots along the top of the sunset image, slight vertical seam on the surfer; family colour loss (bus pink-grey, hats beige, parrots olive/grey, plate tan/pink).",
+   "Like N with a little more detail, paid for with horizontal ripple banding: scalloped horizontal ripples down the left side of the girl, stacked horizontal lines on the lioness and parrots, banding on the bus. Weak chroma: saturated objects lost, greyish casts on kids' ground."
+  ]
+ }
+]

@@ -1,0 +1,2 @@
+3x2 N24 s0.5: start corpus dE 6.800
+iter 1: train dE (before update) 6.161  corpus dE (after update) 6.801

@@ -1,0 +1,140 @@
+[
+ {
+  "ids": [
+   "lab-tclow-sep-d6"
+  ],
+  "sets": {
+   "corpus": {
+    "images": 48,
+    "mismatches": []
+   },
+   "holdout": {
+    "images": 50,
+    "mismatches": []
+   }
+  },
+  "msMedianSubset": 11.606418000000076,
+  "msMinSubset": 7.116275999999743,
+  "msMaxSubset": 26.784828999999945,
+  "msMeanSubset": 13.485236208333353,
+  "msMedianAll98": 10.845261499999879,
+  "nondeterministic": 0,
+  "refShippedMsMedian": 13.133241499999713
+ },
+ {
+  "ids": [
+   "lab-tclow-dct-d8"
+  ],
+  "sets": {
+   "corpus": {
+    "images": 48,
+    "mismatches": []
+   },
+   "holdout": {
+    "images": 50,
+    "mismatches": []
+   }
+  },
+  "msMedianSubset": 16.980077999999594,
+  "msMinSubset": 10.693846000000121,
+  "msMaxSubset": 33.48944700000084,
+  "msMeanSubset": 16.88093779166665,
+  "msMedianAll98": 15.599272500000097,
+  "nondeterministic": 0,
+  "refShippedMsMedian": 12.480849999999919
+ },
+ {
+  "ids": [
+   "lab-tclow-dct-d10"
+  ],
+  "sets": {
+   "corpus": {
+    "images": 48,
+    "mismatches": []
+   },
+   "holdout": {
+    "images": 50,
+    "mismatches": []
+   }
+  },
+  "msMedianSubset": 19.737646999999924,
+  "msMinSubset": 12.980279999999766,
+  "msMaxSubset": 38.321139000001494,
+  "msMeanSubset": 20.420629500000057,
+  "msMedianAll98": 20.002615499999592,
+  "nondeterministic": 0,
+  "refShippedMsMedian": 15.872854499999448
+ },
+ {
+  "ids": [
+   "lab-tclow-dct-d16"
+  ],
+  "sets": {
+   "corpus": {
+    "images": 48,
+    "mismatches": []
+   },
+   "holdout": {
+    "images": 50,
+    "mismatches": []
+   }
+  },
+  "msMedianSubset": 42.57702900000004,
+  "msMinSubset": 23.8587639999987,
+  "msMaxSubset": 91.0565630000001,
+  "msMeanSubset": 45.17797279166658,
+  "msMedianAll98": 36.984575500000574,
+  "nondeterministic": 0,
+  "refShippedMsMedian": 14.466863500001637
+ },
+ {
+  "ids": [
+   "lab-critic-prog-p16-l15-f19"
+  ],
+  "sets": {
+   "corpus": {
+    "images": 48,
+    "mismatches": []
+   },
+   "holdout": {
+    "images": 50,
+    "mismatches": []
+   }
+  },
+  "msMedianSubset": 340.06993899999725,
+  "msMinSubset": 229.71755499999927,
+  "msMaxSubset": 692.7468870000012,
+  "msMeanSubset": 368.31209999999965,
+  "msMedianAll98": 347.83926149999934,
+  "nondeterministic": 0,
+  "refShippedMsMedian": 15.946761499995773
+ },
+ {
+  "ids": [
+   "lab-enc20-cast",
+   "lab-enc20-fn",
+   "lab-enc20-attr"
+  ],
+  "sets": {
+   "corpus": {
+    "images": 48,
+    "mismatches": []
+   },
+   "holdout": {
+    "images": 50,
+    "mismatches": []
+   }
+  },
+  "msMedianSubset": 4.574720500000694,
+  "msMinSubset": 3.1910579999967013,
+  "msMaxSubset": 10.318421999996644,
+  "msMeanSubset": 5.186031416666689,
+  "msMedianAll98": 4.927180999991833,
+  "nondeterministic": 0,
+  "refShippedMsMedian": 21.309830000005604
+ },
+ {
+  "prepareImageMs": 12.548878999994486,
+  "smallMs": 5.6282609999980195
+ }
+]

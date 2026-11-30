@@ -1,0 +1,120 @@
+
+### corpus: methods between 9 and 110 wire bytes (brotli-11), sorted by br11; * = on the dE/br11 frontier of all methods, + = of bare-<img> methods only
+| method | el | dE | ssim | raw | br11 | br5 | gz9 | css br |
+|---|---|---|---|---|---|---|---|---|
+| carriers-lin3 | img | 10.19 | 0.269 | 25.0 | 9.4 | 10.3 | 11.3 | 51 |
+| priorart-lumagrid-4x3-attr | img | 9.13 | 0.340 | 19.5 | 9.7 | 10.4 | 12.4 | 473 |
+| carriers-lindec4 | img | 9.82 | 0.297 | 20.4 | 10.2 | 11.0 | 12.9 | 200 |
+| tclow-dct-d16 * | img | 8.05 | 0.447 | 21.0 | 10.3 | 11.5 | 13.7 | 1290 |
+| critic-prog-p16-l00 * | img | 8.03 | 0.454 | 20.5 | 10.3 | 11.2 | 13.2 | 1332 |
+| font2-n12 | wrap | 8.19 | 0.438 | 14.8 | 11.0 | 11.9 | 12.9 | 1923 |
+| carriers-lin4 | img | 9.82 | 0.297 | 30.0 | 11.3 | 13.0 | 13.8 | 51 |
+| carriers-lin6 | img | 9.36 | 0.342 | 40.0 | 15.5 | 18.0 | 18.4 | 51 |
+| font2-n14 * | wrap | 7.46 | 0.522 | 20.1 | 15.8 | 16.8 | 18.0 | 1923 |
+| carriers-polar6 | img | 9.72 | 0.288 | 44.0 | 16.4 | 18.6 | 19.7 | 115 |
+| priorart-lumagrid-6x4-84b + | img | 7.99 | 0.457 | 43.8 | 16.5 | 18.3 | 22.2 | 610 |
+| tchigh-s96-n8x6 * | img | 6.99 | 0.563 | 35.0 | 17.3 | 20.1 | 24.0 | 1925 |
+| carriers-cross33 | img | 9.82 | 0.286 | 53.1 | 17.7 | 20.6 | 22.8 | 54 |
+| tchigh-s103-n10x7 * | img | 6.85 | 0.585 | 36.9 | 18.1 | 21.1 | 25.3 | 2094 |
+| tchigh-s103-n8x6 | img | 6.91 | 0.571 | 36.9 | 18.1 | 21.3 | 25.2 | 1972 |
+| tchigh-s103-n8x6-blobs | img | 7.02 | 0.561 | 37.0 | 18.4 | 21.5 | 25.1 | 1796 |
+| priorart-lumagrid-8x6-107b | img | 7.55 | 0.574 | 55.3 | 21.0 | 24.1 | 28.8 | 959 |
+| tchigh-s129-n12x8 * | img | 6.50 | 0.630 | 46.0 | 22.4 | 26.6 | 31.7 | 2524 |
+| tchigh-pcm126-n8x6-q4 | img | 7.03 | 0.596 | 50.8 | 22.5 | 26.3 | 31.1 | 872 |
+| tchigh-s129-n9x6 | img | 6.58 | 0.608 | 45.9 | 22.5 | 26.8 | 31.5 | 2245 |
+| tchigh-s129-n10x7-poly | img | 6.54 | 0.619 | 46.0 | 22.6 | 26.5 | 31.9 | 2603 |
+| tchigh-s129-n10x7 | img | 6.57 | 0.619 | 46.0 | 22.7 | 26.5 | 31.6 | 2393 |
+| tchigh-s129-n10x7-cols | img | 6.57 | 0.619 | 46.0 | 22.7 | 26.5 | 31.6 | 2428 |
+| wildcards-fontvq-3x2-n24 | wrap | 6.81 | 0.623 | 29.1 | 23.3 | 24.5 | 25.9 | 3978 |
+| font2-n24 | wrap | 6.65 | 0.614 | 29.1 | 23.7 | 24.3 | 26.0 | 1923 |
+| tchigh-s149-n10x7 * | img | 6.35 | 0.643 | 52.0 | 24.9 | 30.2 | 35.9 | 2527 |
+| tchigh-s149-n12x8 * | img | 6.28 | 0.647 | 52.0 | 25.0 | 30.4 | 35.8 | 2719 |
+| tchigh-s149-n12x8-blobs | img | 6.29 | 0.648 | 52.0 | 25.2 | 30.3 | 35.9 | 2644 |
+| carriers-blob4x3 | img | 8.62 | 0.368 | 54.3 | 26.0 | 31.6 | 37.2 | 363 |
+| tchigh-pcm170-n10x7-q4 | img | 6.56 | 0.654 | 64.6 | 28.8 | 34.7 | 40.6 | 914 |
+| tchigh-f199-n10x7 * | img | 6.01 | 0.679 | 72.8 | 32.1 | 39.9 | 46.9 | 2802 |
+| tchigh-f199-n12x8 * | img | 5.91 | 0.692 | 72.8 | 32.4 | 40.1 | 46.8 | 3140 |
+| priorart-lumagrid-8x6-180b | img | 6.48 | 0.618 | 83.0 | 32.9 | 38.7 | 44.7 | 2524 |
+| tchigh-pcm211-n10x7-q6 | img | 6.16 | 0.684 | 78.3 | 34.8 | 42.3 | 49.1 | 914 |
+| tchigh-pcm222-n12x8-q4 | img | 6.21 | 0.699 | 82.3 | 36.3 | 44.0 | 50.6 | 979 |
+| priorart-lumagrid-12x8-227b | img | 6.31 | 0.684 | 101.7 | 40.1 | 48.4 | 54.7 | 4381 |
+| tchigh-f265-n12x8 * | img | 5.60 | 0.731 | 93.7 | 41.3 | 52.1 | 59.5 | 3502 |
+| tchigh-f265-n10x7 | img | 5.80 | 0.698 | 93.8 | 41.6 | 51.9 | 60.0 | 2924 |
+| newcss-fngrid-6x4 | img | 7.97 | 0.483 | 100.4 | 43.3 | 51.5 | 58.0 | 264 |
+| font2-n48 * | wrap | 5.50 | 0.749 | 56.7 | 46.0 | 47.3 | 50.0 | 1923 |
+| tchigh-f318-n12x8 * | img | 5.47 | 0.740 | 110.8 | 49.4 | 61.9 | 70.4 | 3627 |
+| priorart-ref-datauri-webp-8 | img | 7.37 | 0.511 | 162.1 | 49.7 | 50.1 | 54.9 | - |
+| priorart-ref-datauri-webp-16 * | img | 5.07 | 0.767 | 198.1 | 79.1 | 81.4 | 86.8 | - |
+| font2-n96 * | wrap | 4.49 | 0.852 | 106.8 | 82.6 | 88.2 | 89.6 | 1923 |
+
+corpus dE/br11 frontier, all:      tclow-sep-d6 9.92@4.7 | font2-n4 9.62@5.5 | critic-prog-p16-l40-f19 9.26@6.1 | critic-prog-p16-l30-f19 8.91@7.0 | critic-prog-p16-l20-f19 8.65@7.2 | critic-prog-p16-l15-f19 8.48@7.7 | critic-prog-p16-l10-f19 8.25@8.9 | tclow-dct-d16 8.05@10.3 | critic-prog-p16-l00 8.03@10.3 | font2-n14 7.46@15.8 | tchigh-s96-n8x6 6.99@17.3 | tchigh-s103-n10x7 6.85@18.1 | tchigh-s129-n12x8 6.50@22.4 | tchigh-s149-n10x7 6.35@24.9 | tchigh-s149-n12x8 6.28@25.0 | tchigh-f199-n10x7 6.01@32.1 | tchigh-f199-n12x8 5.91@32.4 | tchigh-f265-n12x8 5.60@41.3 | font2-n48 5.50@46.0 | tchigh-f318-n12x8 5.47@49.4 | priorart-ref-datauri-webp-16 5.07@79.1 | font2-n96 4.49@82.6 | font2-n192 3.55@149.7
+corpus dE/br11 frontier, bare img: tclow-sep-d6 9.92@4.7 | critic-prog-p16-l40-f19 9.26@6.1 | critic-prog-p16-l30-f19 8.91@7.0 | critic-prog-p16-l20-f19 8.65@7.2 | critic-prog-p16-l15-f19 8.48@7.7 | critic-prog-p16-l10-f19 8.25@8.9 | tclow-dct-d16 8.05@10.3 | critic-prog-p16-l00 8.03@10.3 | priorart-lumagrid-6x4-84b 7.99@16.5 | tchigh-s96-n8x6 6.99@17.3 | tchigh-s103-n10x7 6.85@18.1 | tchigh-s129-n12x8 6.50@22.4 | tchigh-s149-n10x7 6.35@24.9 | tchigh-s149-n12x8 6.28@25.0 | tchigh-f199-n10x7 6.01@32.1 | tchigh-f199-n12x8 5.91@32.4 | tchigh-f265-n12x8 5.60@41.3 | tchigh-f318-n12x8 5.47@49.4 | priorart-ref-datauri-webp-16 5.07@79.1
+
+corpus dE/br5 frontier, all:      tclow-sep-d6 9.92@5.0 | critic-prog-p16-l40-f19 9.26@6.3 | critic-prog-p16-l30-f19 8.91@7.0 | critic-prog-p16-l20-f19 8.65@7.7 | critic-prog-p16-l15-f19 8.48@8.3 | critic-prog-p16-l10-f19 8.25@9.4 | critic-prog-p16-l00 8.03@11.2 | font2-n14 7.46@16.8 | tchigh-s96-n8x6 6.99@20.1 | tchigh-s103-n10x7 6.85@21.1 | font2-n24 6.65@24.3 | tchigh-s129-n10x7 6.57@26.5 | tchigh-s129-n10x7-poly 6.54@26.5 | tchigh-s129-n12x8 6.50@26.6 | tchigh-s149-n10x7 6.35@30.2 | tchigh-s149-n12x8-blobs 6.29@30.3 | tchigh-s149-n12x8 6.28@30.4 | tchigh-f199-n10x7 6.01@39.9 | tchigh-f199-n12x8 5.91@40.1 | font2-n48 5.50@47.3 | tchigh-f318-n12x8 5.47@61.9 | priorart-ref-datauri-webp-16 5.07@81.4 | font2-n96 4.49@88.2 | font2-n192 3.55@157.2
+corpus dE/br5 frontier, bare img: tclow-sep-d6 9.92@5.0 | critic-prog-p16-l40-f19 9.26@6.3 | critic-prog-p16-l30-f19 8.91@7.0 | critic-prog-p16-l20-f19 8.65@7.7 | critic-prog-p16-l15-f19 8.48@8.3 | critic-prog-p16-l10-f19 8.25@9.4 | critic-prog-p16-l00 8.03@11.2 | priorart-lumagrid-6x4-84b 7.99@18.3 | tchigh-s96-n8x6 6.99@20.1 | tchigh-s103-n10x7 6.85@21.1 | tchigh-s129-n10x7 6.57@26.5 | tchigh-s129-n10x7-poly 6.54@26.5 | tchigh-s129-n12x8 6.50@26.6 | tchigh-s149-n10x7 6.35@30.2 | tchigh-s149-n12x8-blobs 6.29@30.3 | tchigh-s149-n12x8 6.28@30.4 | tchigh-f199-n10x7 6.01@39.9 | tchigh-f199-n12x8 5.91@40.1 | tchigh-f265-n10x7 5.80@51.9 | tchigh-f265-n12x8 5.60@52.1 | tchigh-f318-n12x8 5.47@61.9 | priorart-ref-datauri-webp-16 5.07@81.4
+
+corpus dE/gz9 frontier, all:      enc20-attr 10.89@5.7 | tclow-sep-d6 9.92@6.1 | critic-prog-p16-l40-f19 9.26@6.7 | critic-prog-p16-l30-f19 8.91@7.5 | critic-prog-p16-l20-f19 8.65@8.5 | critic-prog-p16-l15-f19 8.48@9.1 | critic-prog-p16-l10-f19 8.25@10.4 | font2-n12 8.19@12.9 | critic-prog-p16-l00 8.03@13.2 | font2-n14 7.46@18.0 | tchigh-s96-n8x6 6.99@24.0 | tchigh-s103-n8x6 6.91@25.2 | tchigh-s103-n10x7 6.85@25.3 | wildcards-fontvq-3x2-n24 6.81@25.9 | font2-n24 6.65@26.0 | tchigh-s129-n9x6 6.58@31.5 | tchigh-s129-n10x7 6.57@31.6 | tchigh-s129-n12x8 6.50@31.7 | tchigh-s149-n12x8 6.28@35.8 | tchigh-f199-n12x8 5.91@46.8 | font2-n48 5.50@50.0 | tchigh-f318-n12x8 5.47@70.4 | priorart-ref-datauri-webp-16 5.07@86.8 | font2-n96 4.49@89.6 | font2-n192 3.55@159.2
+corpus dE/gz9 frontier, bare img: enc20-attr 10.89@5.7 | tclow-sep-d6 9.92@6.1 | critic-prog-p16-l40-f19 9.26@6.7 | critic-prog-p16-l30-f19 8.91@7.5 | critic-prog-p16-l20-f19 8.65@8.5 | critic-prog-p16-l15-f19 8.48@9.1 | critic-prog-p16-l10-f19 8.25@10.4 | critic-prog-p16-l00 8.03@13.2 | priorart-lumagrid-6x4-84b 7.99@22.2 | tchigh-s96-n8x6 6.99@24.0 | tchigh-s103-n8x6 6.91@25.2 | tchigh-s103-n10x7 6.85@25.3 | tchigh-s129-n9x6 6.58@31.5 | tchigh-s129-n10x7 6.57@31.6 | tchigh-s129-n12x8 6.50@31.7 | tchigh-s149-n12x8 6.28@35.8 | tchigh-f199-n12x8 5.91@46.8 | tchigh-f265-n12x8 5.60@59.5 | tchigh-f318-n12x8 5.47@70.4 | priorart-ref-datauri-webp-16 5.07@86.8
+
+corpus dE/raw frontier, all:      font2-n4 9.62@9.1 | font2-n6 9.29@10.4 | critic-prog-p16-l40-f19 9.26@12.1 | critic-prog-p16-l30-f19 8.91@13.1 | critic-prog-p16-l20-f19 8.65@14.2 | font2-n12 8.19@14.8 | font2-n14 7.46@20.1 | font2-n24 6.65@29.1 | tchigh-s129-n9x6 6.58@45.9 | tchigh-s129-n10x7-poly 6.54@46.0 | tchigh-s129-n12x8 6.50@46.0 | tchigh-s149-n12x8 6.28@52.0 | font2-n48 5.50@56.7 | font2-n96 4.49@106.8 | font2-n192 3.55@200.4
+corpus dE/raw frontier, bare img: tclow-sep-d6 9.92@11.0 | critic-prog-p16-l40-f19 9.26@12.1 | critic-prog-p16-l30-f19 8.91@13.1 | critic-prog-p16-l20-f19 8.65@14.2 | critic-prog-p16-l15-f19 8.48@15.2 | critic-prog-p16-l10-f19 8.25@17.0 | critic-prog-p16-l00 8.03@20.5 | tchigh-s96-n8x6 6.99@35.0 | tchigh-s103-n10x7 6.85@36.9 | tchigh-s129-n9x6 6.58@45.9 | tchigh-s129-n10x7-poly 6.54@46.0 | tchigh-s129-n12x8 6.50@46.0 | tchigh-s149-n12x8 6.28@52.0 | tchigh-f199-n12x8 5.91@72.8 | tchigh-f265-n12x8 5.60@93.7 | tchigh-f318-n12x8 5.47@110.8 | priorart-ref-datauri-webp-16 5.07@198.1
+
+corpus ssim/br11 frontier, all:      tclow-sep-d6 0.303@4.7 | font2-n4 0.312@5.5 | critic-prog-p16-l40-f19 0.342@6.1 | font2-n6 0.344@7.0 | critic-prog-p16-l30-f19 0.368@7.0 | critic-prog-p16-l20-f19 0.387@7.2 | critic-prog-p16-l15-f19 0.400@7.7 | critic-prog-p16-l10-f19 0.429@8.9 | tclow-dct-d16 0.447@10.3 | critic-prog-p16-l00 0.454@10.3 | font2-n14 0.522@15.8 | tchigh-s96-n8x6 0.563@17.3 | tchigh-s103-n10x7 0.585@18.1 | tchigh-s129-n12x8 0.630@22.4 | tchigh-s149-n10x7 0.643@24.9 | tchigh-s149-n12x8 0.647@25.0 | tchigh-s149-n12x8-blobs 0.648@25.2 | tchigh-pcm170-n10x7-q4 0.654@28.8 | tchigh-f199-n10x7 0.679@32.1 | tchigh-f199-n12x8 0.692@32.4 | tchigh-pcm222-n12x8-q4 0.699@36.3 | tchigh-f265-n12x8 0.731@41.3 | font2-n48 0.749@46.0 | priorart-ref-datauri-webp-16 0.767@79.1 | font2-n96 0.852@82.6 | font2-n192 0.919@149.7
+corpus ssim/br11 frontier, bare img: tclow-sep-d6 0.303@4.7 | critic-prog-p16-l40-f19 0.342@6.1 | critic-prog-p16-l30-f19 0.368@7.0 | critic-prog-p16-l20-f19 0.387@7.2 | critic-prog-p16-l15-f19 0.400@7.7 | critic-prog-p16-l10-f19 0.429@8.9 | tclow-dct-d16 0.447@10.3 | critic-prog-p16-l00 0.454@10.3 | priorart-lumagrid-6x4-84b 0.457@16.5 | tchigh-s96-n8x6 0.563@17.3 | tchigh-s103-n10x7 0.585@18.1 | tchigh-s129-n12x8 0.630@22.4 | tchigh-s149-n10x7 0.643@24.9 | tchigh-s149-n12x8 0.647@25.0 | tchigh-s149-n12x8-blobs 0.648@25.2 | tchigh-pcm170-n10x7-q4 0.654@28.8 | tchigh-f199-n10x7 0.679@32.1 | tchigh-f199-n12x8 0.692@32.4 | tchigh-pcm222-n12x8-q4 0.699@36.3 | tchigh-f265-n12x8 0.731@41.3 | tchigh-f318-n12x8 0.740@49.4 | priorart-ref-datauri-webp-16 0.767@79.1
+
+### holdout: methods between 9 and 110 wire bytes (brotli-11), sorted by br11; * = on the dE/br11 frontier of all methods, + = of bare-<img> methods only
+| method | el | dE | ssim | raw | br11 | br5 | gz9 | css br |
+|---|---|---|---|---|---|---|---|---|
+| critic-prog-p16-l15-f19 * | img | 10.63 | 0.360 | 17.6 | 9.2 | 9.7 | 11.8 | 1332 |
+| priorart-lumagrid-4x3-attr | img | 11.68 | 0.265 | 19.5 | 9.7 | 10.4 | 12.7 | 473 |
+| critic-prog-p16-l10-f19 * | img | 10.45 | 0.376 | 19.0 | 9.8 | 10.5 | 12.9 | 1332 |
+| critic-prog-p16-l00 * | img | 10.34 | 0.388 | 20.7 | 10.3 | 11.4 | 14.0 | 1332 |
+| tclow-dct-d16 | img | 10.39 | 0.384 | 20.9 | 10.7 | 11.4 | 14.1 | 1290 |
+| carriers-lin4 | img | 12.52 | 0.223 | 29.8 | 11.4 | 12.8 | 14.4 | 51 |
+| font2-n12 * | wrap | 10.22 | 0.396 | 16.2 | 13.4 | 13.8 | 14.2 | 1923 |
+| priorart-lumagrid-6x4-84b + | img | 10.25 | 0.397 | 43.3 | 16.4 | 18.3 | 22.2 | 610 |
+| tchigh-s96-n8x6 * | img | 9.05 | 0.507 | 34.9 | 16.8 | 20.0 | 24.0 | 1925 |
+| tchigh-s103-n8x6 * | img | 8.96 | 0.514 | 36.9 | 17.7 | 21.2 | 25.6 | 1972 |
+| tchigh-s103-n8x6-blobs | img | 9.03 | 0.500 | 36.9 | 17.9 | 21.0 | 25.4 | 1796 |
+| tchigh-s103-n10x7 * | img | 8.79 | 0.531 | 36.9 | 17.9 | 20.9 | 25.6 | 2094 |
+| font2-n14 | wrap | 9.40 | 0.479 | 21.5 | 18.0 | 18.4 | 19.1 | 1923 |
+| priorart-lumagrid-8x6-107b | img | 9.30 | 0.537 | 55.1 | 21.2 | 24.2 | 28.5 | 959 |
+| tchigh-pcm126-n8x6-q4 | img | 8.87 | 0.551 | 50.6 | 21.9 | 25.8 | 30.7 | 872 |
+| tchigh-s129-n12x8 * | img | 8.31 | 0.584 | 45.9 | 22.1 | 26.7 | 31.6 | 2524 |
+| tchigh-s129-n9x6 | img | 8.57 | 0.550 | 45.9 | 22.2 | 26.4 | 31.5 | 2245 |
+| tchigh-s129-n10x7 | img | 8.42 | 0.574 | 45.9 | 22.2 | 26.5 | 31.8 | 2393 |
+| tchigh-s149-n12x8-blobs * | img | 8.10 | 0.599 | 51.9 | 24.6 | 30.1 | 36.0 | 2644 |
+| wildcards-fontvq-3x2-n24 | wrap | 8.59 | 0.571 | 30.1 | 24.7 | 26.1 | 27.0 | 3968 |
+| font2-n24 | wrap | 8.47 | 0.565 | 30.1 | 24.8 | 25.8 | 27.0 | 1923 |
+| tchigh-s149-n10x7 | img | 8.13 | 0.596 | 51.9 | 24.8 | 30.4 | 35.6 | 2527 |
+| tchigh-s149-n12x8 * | img | 8.03 | 0.606 | 51.9 | 25.0 | 30.1 | 35.9 | 2719 |
+| carriers-blob4x3 | img | 11.41 | 0.288 | 54.1 | 25.7 | 31.2 | 36.7 | 363 |
+| tchigh-pcm170-n10x7-q4 | img | 8.14 | 0.626 | 64.4 | 28.4 | 34.6 | 40.6 | 914 |
+| tchigh-f199-n10x7 * | img | 7.78 | 0.632 | 72.6 | 31.8 | 39.6 | 46.2 | 2802 |
+| tchigh-f199-n12x8 * | img | 7.56 | 0.660 | 72.9 | 32.0 | 39.3 | 46.0 | 3140 |
+| priorart-lumagrid-8x6-180b | img | 8.39 | 0.565 | 82.6 | 32.5 | 38.2 | 44.4 | 2524 |
+| tchigh-pcm211-n10x7-q6 | img | 7.77 | 0.648 | 78.1 | 33.7 | 42.0 | 48.5 | 914 |
+| tchigh-pcm222-n12x8-q4 | img | 7.60 | 0.678 | 82.1 | 35.8 | 43.7 | 50.0 | 979 |
+| priorart-lumagrid-12x8-227b | img | 7.72 | 0.668 | 101.5 | 39.3 | 48.0 | 54.6 | 4381 |
+| tchigh-f265-n12x8 * | img | 7.18 | 0.690 | 93.7 | 40.9 | 51.6 | 58.8 | 3502 |
+| tchigh-f265-n10x7 | img | 7.52 | 0.654 | 93.6 | 41.4 | 52.0 | 59.2 | 2924 |
+| font2-n48 * | wrap | 6.80 | 0.721 | 58.6 | 47.4 | 48.9 | 51.3 | 1923 |
+| tchigh-f318-n12x8 + | img | 7.03 | 0.704 | 110.7 | 48.7 | 61.6 | 69.3 | 3627 |
+| priorart-ref-datauri-webp-8 | img | 9.16 | 0.492 | 168.2 | 55.0 | 56.2 | 60.5 | - |
+| font2-n96 * | wrap | 5.49 | 0.824 | 107.9 | 84.1 | 88.2 | 89.7 | 1923 |
+| priorart-ref-datauri-webp-16 + | img | 6.23 | 0.762 | 211.0 | 90.0 | 92.5 | 98.6 | - |
+
+holdout dE/br11 frontier, all:      enc20-attr 13.72@4.9 | tclow-sep-d6 12.83@5.0 | tclow-dct-d8 12.04@6.0 | critic-prog-p16-l40-f19 11.98@6.3 | tclow-dct-d10 11.48@7.2 | tclow-dct-d12 11.08@8.4 | critic-prog-p16-l20-f19 10.81@8.5 | critic-prog-p16-l15-f19 10.63@9.2 | critic-prog-p16-l10-f19 10.45@9.8 | critic-prog-p16-l00 10.34@10.3 | font2-n12 10.22@13.4 | tchigh-s96-n8x6 9.05@16.8 | tchigh-s103-n8x6 8.96@17.7 | tchigh-s103-n10x7 8.79@17.9 | tchigh-s129-n12x8 8.31@22.1 | tchigh-s149-n12x8-blobs 8.10@24.6 | tchigh-s149-n12x8 8.03@25.0 | tchigh-f199-n10x7 7.78@31.8 | tchigh-f199-n12x8 7.56@32.0 | tchigh-f265-n12x8 7.18@40.9 | font2-n48 6.80@47.4 | font2-n96 5.49@84.1 | font2-n192 4.23@151.2
+holdout dE/br11 frontier, bare img: enc20-attr 13.72@4.9 | tclow-sep-d6 12.83@5.0 | tclow-dct-d8 12.04@6.0 | critic-prog-p16-l40-f19 11.98@6.3 | tclow-dct-d10 11.48@7.2 | tclow-dct-d12 11.08@8.4 | critic-prog-p16-l20-f19 10.81@8.5 | critic-prog-p16-l15-f19 10.63@9.2 | critic-prog-p16-l10-f19 10.45@9.8 | critic-prog-p16-l00 10.34@10.3 | priorart-lumagrid-6x4-84b 10.25@16.4 | tchigh-s96-n8x6 9.05@16.8 | tchigh-s103-n8x6 8.96@17.7 | tchigh-s103-n10x7 8.79@17.9 | tchigh-s129-n12x8 8.31@22.1 | tchigh-s149-n12x8-blobs 8.10@24.6 | tchigh-s149-n12x8 8.03@25.0 | tchigh-f199-n10x7 7.78@31.8 | tchigh-f199-n12x8 7.56@32.0 | tchigh-f265-n12x8 7.18@40.9 | tchigh-f318-n12x8 7.03@48.7 | priorart-ref-datauri-webp-16 6.23@90.0
+
+holdout dE/br5 frontier, all:      tclow-sep-d6 12.83@5.1 | tclow-dct-d8 12.04@6.3 | critic-prog-p16-l40-f19 11.98@6.4 | critic-prog-p16-l30-f19 11.54@7.3 | tclow-dct-d10 11.48@7.6 | tclow-dct-d12 11.08@8.9 | critic-prog-p16-l20-f19 10.81@9.1 | critic-prog-p16-l15-f19 10.63@9.7 | critic-prog-p16-l10-f19 10.45@10.5 | tclow-dct-d16 10.39@11.4 | critic-prog-p16-l00 10.34@11.4 | font2-n12 10.22@13.8 | font2-n14 9.40@18.4 | tchigh-s96-n8x6 9.05@20.0 | tchigh-s103-n10x7 8.79@20.9 | font2-n24 8.47@25.8 | tchigh-s129-n10x7 8.42@26.5 | tchigh-s129-n12x8 8.31@26.7 | tchigh-s149-n12x8-blobs 8.10@30.1 | tchigh-s149-n12x8 8.03@30.1 | tchigh-f199-n12x8 7.56@39.3 | font2-n48 6.80@48.9 | font2-n96 5.49@88.2 | font2-n192 4.23@157.5
+holdout dE/br5 frontier, bare img: tclow-sep-d6 12.83@5.1 | tclow-dct-d8 12.04@6.3 | critic-prog-p16-l40-f19 11.98@6.4 | critic-prog-p16-l30-f19 11.54@7.3 | tclow-dct-d10 11.48@7.6 | tclow-dct-d12 11.08@8.9 | critic-prog-p16-l20-f19 10.81@9.1 | critic-prog-p16-l15-f19 10.63@9.7 | critic-prog-p16-l10-f19 10.45@10.5 | tclow-dct-d16 10.39@11.4 | critic-prog-p16-l00 10.34@11.4 | priorart-lumagrid-6x4-84b 10.25@18.3 | tchigh-s96-n8x6 9.05@20.0 | tchigh-s103-n10x7 8.79@20.9 | tchigh-s129-n9x6 8.57@26.4 | tchigh-s129-n10x7 8.42@26.5 | tchigh-s129-n12x8 8.31@26.7 | tchigh-s149-n12x8-blobs 8.10@30.1 | tchigh-s149-n12x8 8.03@30.1 | tchigh-f199-n12x8 7.56@39.3 | tchigh-f265-n12x8 7.18@51.6 | tchigh-f318-n12x8 7.03@61.6 | priorart-ref-datauri-webp-16 6.23@92.5
+
+holdout dE/gz9 frontier, all:      enc20-attr 13.72@6.2 | tclow-sep-d6 12.83@6.6 | font2-n4 12.24@7.3 | critic-prog-p16-l40-f19 11.98@7.7 | critic-prog-p16-l30-f19 11.54@8.9 | tclow-dct-d10 11.48@9.6 | critic-prog-p16-l20-f19 10.81@10.9 | critic-prog-p16-l15-f19 10.63@11.8 | critic-prog-p16-l10-f19 10.45@12.9 | critic-prog-p16-l00 10.34@14.0 | font2-n12 10.22@14.2 | font2-n14 9.40@19.1 | tchigh-s96-n8x6 9.05@24.0 | tchigh-s103-n8x6-blobs 9.03@25.4 | tchigh-s103-n10x7 8.79@25.6 | font2-n24 8.47@27.0 | tchigh-s129-n12x8 8.31@31.6 | tchigh-s149-n10x7 8.13@35.6 | tchigh-s149-n12x8 8.03@35.9 | tchigh-f199-n12x8 7.56@46.0 | font2-n48 6.80@51.3 | font2-n96 5.49@89.7 | font2-n192 4.23@160.9
+holdout dE/gz9 frontier, bare img: enc20-attr 13.72@6.2 | tclow-sep-d6 12.83@6.6 | critic-prog-p16-l40-f19 11.98@7.7 | critic-prog-p16-l30-f19 11.54@8.9 | tclow-dct-d10 11.48@9.6 | critic-prog-p16-l20-f19 10.81@10.9 | critic-prog-p16-l15-f19 10.63@11.8 | critic-prog-p16-l10-f19 10.45@12.9 | critic-prog-p16-l00 10.34@14.0 | priorart-lumagrid-6x4-84b 10.25@22.2 | tchigh-s96-n8x6 9.05@24.0 | tchigh-s103-n8x6-blobs 9.03@25.4 | tchigh-s103-n10x7 8.79@25.6 | tchigh-s129-n9x6 8.57@31.5 | tchigh-s129-n12x8 8.31@31.6 | tchigh-s149-n10x7 8.13@35.6 | tchigh-s149-n12x8 8.03@35.9 | tchigh-f199-n12x8 7.56@46.0 | tchigh-f265-n12x8 7.18@58.8 | tchigh-f318-n12x8 7.03@69.3 | priorart-ref-datauri-webp-16 6.23@98.6
+
+holdout dE/raw frontier, all:      font2-n4 12.24@9.5 | font2-n6 11.60@11.6 | critic-prog-p16-l30-f19 11.54@13.7 | tclow-dct-d10 11.48@14.9 | font2-n12 10.22@16.2 | font2-n14 9.40@21.5 | font2-n24 8.47@30.1 | tchigh-s129-n12x8 8.31@45.9 | tchigh-s149-n12x8 8.03@51.9 | font2-n48 6.80@58.6 | font2-n96 5.49@107.9 | font2-n192 4.23@202.3
+holdout dE/raw frontier, bare img: tclow-sep-d6 12.83@11.0 | critic-prog-p16-l40-f19 11.98@12.5 | critic-prog-p16-l30-f19 11.54@13.7 | tclow-dct-d10 11.48@14.9 | critic-prog-p16-l20-f19 10.81@16.6 | critic-prog-p16-l15-f19 10.63@17.6 | critic-prog-p16-l10-f19 10.45@19.0 | critic-prog-p16-l00 10.34@20.7 | tchigh-s96-n8x6 9.05@34.9 | tchigh-s103-n10x7 8.79@36.9 | tchigh-s129-n12x8 8.31@45.9 | tchigh-s149-n12x8 8.03@51.9 | tchigh-f199-n10x7 7.78@72.6 | tchigh-f199-n12x8 7.56@72.9 | tchigh-f265-n10x7 7.52@93.6 | tchigh-f265-n12x8 7.18@93.7 | tchigh-f318-n12x8 7.03@110.7 | priorart-ref-datauri-webp-16 6.23@211.0
+
+holdout ssim/br11 frontier, all:      enc20-attr 0.192@4.9 | tclow-sep-d6 0.220@5.0 | tclow-dct-d8 0.262@6.0 | critic-prog-p16-l40-f19 0.270@6.3 | tclow-dct-d10 0.294@7.2 | critic-prog-p16-l30-f19 0.298@7.4 | tclow-dct-d12 0.330@8.4 | critic-prog-p16-l20-f19 0.349@8.5 | critic-prog-p16-l15-f19 0.360@9.2 | critic-prog-p16-l10-f19 0.376@9.8 | critic-prog-p16-l00 0.388@10.3 | font2-n12 0.396@13.4 | priorart-lumagrid-6x4-84b 0.397@16.4 | tchigh-s96-n8x6 0.507@16.8 | tchigh-s103-n8x6 0.514@17.7 | tchigh-s103-n10x7 0.531@17.9 | priorart-lumagrid-8x6-107b 0.537@21.2 | tchigh-pcm126-n8x6-q4 0.551@21.9 | tchigh-s129-n12x8 0.584@22.1 | tchigh-s149-n12x8-blobs 0.599@24.6 | tchigh-s149-n12x8 0.606@25.0 | tchigh-pcm170-n10x7-q4 0.626@28.4 | tchigh-f199-n10x7 0.632@31.8 | tchigh-f199-n12x8 0.660@32.0 | tchigh-pcm222-n12x8-q4 0.678@35.8 | tchigh-f265-n12x8 0.690@40.9 | font2-n48 0.721@47.4 | font2-n96 0.824@84.1 | font2-n192 0.906@151.2
+holdout ssim/br11 frontier, bare img: enc20-attr 0.192@4.9 | tclow-sep-d6 0.220@5.0 | tclow-dct-d8 0.262@6.0 | critic-prog-p16-l40-f19 0.270@6.3 | tclow-dct-d10 0.294@7.2 | critic-prog-p16-l30-f19 0.298@7.4 | tclow-dct-d12 0.330@8.4 | critic-prog-p16-l20-f19 0.349@8.5 | critic-prog-p16-l15-f19 0.360@9.2 | critic-prog-p16-l10-f19 0.376@9.8 | critic-prog-p16-l00 0.388@10.3 | priorart-lumagrid-6x4-84b 0.397@16.4 | tchigh-s96-n8x6 0.507@16.8 | tchigh-s103-n8x6 0.514@17.7 | tchigh-s103-n10x7 0.531@17.9 | priorart-lumagrid-8x6-107b 0.537@21.2 | tchigh-pcm126-n8x6-q4 0.551@21.9 | tchigh-s129-n12x8 0.584@22.1 | tchigh-s149-n12x8-blobs 0.599@24.6 | tchigh-s149-n12x8 0.606@25.0 | tchigh-pcm170-n10x7-q4 0.626@28.4 | tchigh-f199-n10x7 0.632@31.8 | tchigh-f199-n12x8 0.660@32.0 | tchigh-pcm222-n12x8-q4 0.678@35.8 | tchigh-f265-n12x8 0.690@40.9 | tchigh-f318-n12x8 0.704@48.7 | priorart-ref-datauri-webp-16 0.762@90.0

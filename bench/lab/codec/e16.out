@@ -1,0 +1,14 @@
+20 bits           binary used 20.00b K=11 | dE 10.03 ssim 0.340 psnr 16.43 dEBlur 8.26 | levels L16 L8 L4 L4 L4 L2 L2 b4 L2 L2 a2
+20 bits           mixed  used 19.98b K=10 | dE 10.00 ssim 0.327 psnr 16.41 dEBlur 8.22 | levels L12 L8 L5 L5 L4 L3 L3 b3 L2 a2
+6 decimal digits  binary used 19.00b K=10 | dE 10.08 ssim 0.328 psnr 16.38 dEBlur 8.32 | levels L16 L8 L4 L4 L4 L2 L2 b4 L2 a2
+6 decimal digits  mixed  used 19.79b K=10 | dE 10.04 ssim 0.323 psnr 16.40 dEBlur 8.26 | levels L12 L7 L5 L5 L4 L3 L3 b3 L2 a2
+7 decimal digits  binary used 23.00b K=11 | dE 9.73 ssim 0.352 psnr 16.60 dEBlur 7.92 | levels L16 L8 L8 L4 L4 L4 L4 b4 L2 L2 a2
+7 decimal digits  mixed  used 23.11b K=11 | dE 9.66 ssim 0.349 psnr 16.61 dEBlur 7.86 | levels L14 L8 L5 L6 L5 L3 L3 b5 L2 L2 a3
+32 bits           binary used 32.00b K=16 | dE 9.05 ssim 0.394 psnr 17.04 dEBlur 7.16 | levels L16 L8 L8 L8 L8 L4 L4 b4 L4 L2 L2 L2 L2 L2 a4 b2
+32 bits           mixed  used 31.81b K=16 | dE 9.05 ssim 0.402 psnr 17.03 dEBlur 7.21 | levels L16 L12 L7 L6 L6 L4 L3 b5 L3 L3 L2 L3 L2 L2 a3 b2
+10 decimal digits binary used 33.00b K=16 | dE 8.95 ssim 0.396 psnr 17.10 dEBlur 7.05 | levels L16 L8 L8 L8 L8 L4 L4 b8 L4 L2 L2 L2 L2 L2 a4 b2
+10 decimal digits mixed  used 33.20b K=16 | dE 9.01 ssim 0.403 psnr 17.06 dEBlur 7.19 | levels L16 L12 L7 L7 L6 L4 L3 b5 L3 L3 L3 L3 L3 L2 a3 b2
+48 bits           binary used 48.00b K=23 | dE 8.34 ssim 0.462 psnr 17.56 dEBlur 6.44 | levels L16 L16 L8 L8 L8 L8 L4 b8 L4 L4 L4 L4 L4 L4 a4 L2 L2 L2 L2 L2 L2 b4 L2
+48 bits           mixed  used 47.82b K=21 | dE 8.21 ssim 0.470 psnr 17.67 dEBlur 6.29 | levels L24 L16 L10 L10 L8 L6 L6 b6 L5 L4 L4 L4 L3 L3 a6 L3 L3 L2 L2 L2 b3
+64 bits           binary used 64.00b K=30 | dE 7.77 ssim 0.509 psnr 18.02 dEBlur 5.83 | levels L32 L16 L16 L16 L16 L8 L8 b8 L8 L4 L4 L4 L4 L4 a8 L4 L4 L2 L2 L2 L2 L2 b4 L2 L2 L2 L2 L2 L2 b2
+64 bits           mixed  used 63.83b K=28 | dE 7.74 ssim 0.512 psnr 18.03 dEBlur 5.80 | levels L24 L16 L12 L12 L10 L7 L7 b10 L6 L6 L5 L4 L5 L5 a8 L3 L3 L3 L3 L3 L3 L3 b4 L3 L2 L2 L2 L2

@@ -1,0 +1,24 @@
+dct 16b cd1    | dE 10.74 ssim 0.303 psnr 15.92 dEBlur 9.01 | K=8 L[4322211] a[] b[1]
+pca 16b cd1    | dE 10.66 ssim 0.319 psnr 16.04 dEBlur 8.91 | K=8 L[4322211] a[] b[1]
+dct 20b cd1    | dE 10.44 ssim 0.330 psnr 16.17 dEBlur 8.67 | K=10 L[432232111] a[] b[1]
+pca 20b cd1    | dE 10.34 ssim 0.341 psnr 16.24 dEBlur 8.57 | K=10 L[432222211] a[] b[1]
+dct 24b cd1    | dE 10.03 ssim 0.353 psnr 16.42 dEBlur 8.24 | K=11 L[4333322111] a[] b[1]
+pca 24b cd1    | dE 9.86 ssim 0.357 psnr 16.52 dEBlur 8.06 | K=11 L[4333222111] a[] b[2]
+dct 32b cd1    | dE 9.39 ssim 0.390 psnr 16.85 dEBlur 7.54 | K=15 L[4333322221112] a[1] b[2]
+pca 32b cd1    | dE 9.22 ssim 0.400 psnr 16.94 dEBlur 7.34 | K=15 L[4433322221111] a[1] b[2]
+dct 40b cd1    | dE 8.90 ssim 0.421 psnr 17.12 dEBlur 7.03 | K=18 L[4433322222222111] a[2] b[2]
+pca 40b cd1    | dE 8.78 ssim 0.434 psnr 17.20 dEBlur 6.91 | K=18 L[4433322222222111] a[2] b[2]
+dct 48b cd1    | dE 8.64 ssim 0.441 psnr 17.32 dEBlur 6.77 | K=22 L[5433332222222221111] a[2] b[21]
+pca 48b cd1    | dE 8.48 ssim 0.463 psnr 17.43 dEBlur 6.58 | K=24 L[543333222222211111111] a[2] b[21]
+dct 64b cd1    | dE 8.04 ssim 0.492 psnr 17.79 dEBlur 6.13 | K=29 L[54434333322222212221111111] a[2] b[31]
+pca 64b cd1    | dE 7.91 ssim 0.513 psnr 17.90 dEBlur 6.00 | K=29 L[54444333322222212112111111] a[2] b[31]
+dct 80b cd1    | dE 7.67 ssim 0.531 psnr 18.11 dEBlur 5.71 | K=33 L[554443333333222222222222211111] a[2] b[31]
+pca 80b cd1    | dE 7.44 ssim 0.560 psnr 18.27 dEBlur 5.53 | K=35 L[54444333333322222222221111111111] a[3] b[32]
+dct 96b cd1    | dE 7.22 ssim 0.568 psnr 18.48 dEBlur 5.25 | K=43 L[6544433333333222222222222221111111111111] a[3] b[32]
+pca 96b cd1    | dE 7.15 ssim 0.600 psnr 18.55 dEBlur 5.23 | K=43 L[6444433333333222222222222222111111111111] a[3] b[32]
+dct 128b cd1    | dE 6.79 ssim 0.621 psnr 18.84 dEBlur 4.83 | K=58 L[65444443333333332322222222222222222222111111111111111] a[31] b[321]
+pca 128b cd1    | dE 6.69 ssim 0.634 psnr 18.90 dEBlur 4.75 | K=53 L[655444433333333332332223222222222222212111111111] a[31] b[421]
+
+real	0m21.735s
+user	0m23.070s
+sys	0m3.962s

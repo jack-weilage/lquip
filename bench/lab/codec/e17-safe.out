@@ -1,0 +1,9 @@
+pcas-20 nodes L 4x3 ab 1x1 | ideal 9.92 | per-aspect matrix, transposed nodes for portrait 10.13 | per-aspect, stretched 10.16 | ONE fixed matrix, stretched: dE 10.16 ssim 0.293 psnr 16.18 dEBlur 8.47
+pcas-20 nodes L 5x4 ab 1x1 | ideal 9.92 | per-aspect matrix, transposed nodes for portrait 9.99 | per-aspect, stretched 9.97 | ONE fixed matrix, stretched: dE 9.97 ssim 0.325 psnr 16.37 dEBlur 8.21
+pcas-32 nodes L 6x4 ab 2x2 | ideal 8.83 | per-aspect matrix, transposed nodes for portrait 8.92 | per-aspect, stretched 8.93 | ONE fixed matrix, stretched: dE 8.93 ssim 0.377 psnr 17.02 dEBlur 7.08
+pcas-48 nodes L 6x4 ab 2x2 | ideal 8.08 | per-aspect matrix, transposed nodes for portrait 8.29 | per-aspect, stretched 8.32 | ONE fixed matrix, stretched: dE 8.32 ssim 0.413 psnr 17.38 dEBlur 6.43
+pcas-48 nodes L 8x6 ab 2x2 | ideal 8.08 | per-aspect matrix, transposed nodes for portrait 8.13 | per-aspect, stretched 8.13 | ONE fixed matrix, stretched: dE 8.13 ssim 0.450 psnr 17.57 dEBlur 6.23
+pcas-64 nodes L 8x6 ab 2x2 | ideal 7.57 | per-aspect matrix, transposed nodes for portrait 7.68 | per-aspect, stretched 7.70 | ONE fixed matrix, stretched: dE 7.70 ssim 0.493 psnr 17.93 dEBlur 5.74
+pcas-96 nodes L 8x6 ab 2x2 | ideal 6.94 | per-aspect matrix, transposed nodes for portrait 7.12 | per-aspect, stretched 7.13 | ONE fixed matrix, stretched: dE 7.12 ssim 0.555 psnr 18.36 dEBlur 5.15
+pcas-96 nodes L 12x8 ab 2x2 | ideal 6.94 | per-aspect matrix, transposed nodes for portrait 6.99 | per-aspect, stretched 7.00 | ONE fixed matrix, stretched: dE 7.00 ssim 0.583 psnr 18.55 dEBlur 5.06
+pcas-128 nodes L 12x8 ab 3x2 | ideal 6.49 | per-aspect matrix, transposed nodes for portrait 6.57 | per-aspect, stretched 6.58 | ONE fixed matrix, stretched: dE 6.58 ssim 0.626 psnr 18.92 dEBlur 4.68

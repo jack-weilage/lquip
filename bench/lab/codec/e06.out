@@ -1,0 +1,41 @@
+L4+abDC            K=6 | dE 10.37 ssim 0.281 psnr 16.40 dEBlur 8.53
+L4+abDC+CfL        K=8 | dE 10.20 ssim 0.281 psnr 16.52 dEBlur 8.34
+L6+abDC          K=8 | dE 9.52 ssim 0.335 psnr 16.92 dEBlur 7.55
+L4+abDC+a1+b1      K=8 | dE 10.22 ssim 0.281 psnr 16.48 dEBlur 8.37
+L4+abDC+b1+b2      K=8 | dE 10.27 ssim 0.281 psnr 16.49 dEBlur 8.42
+L4+abDC+a1+b1+CfL  K=10 | dE 10.12 ssim 0.281 psnr 16.57 dEBlur 8.26
+L6+abDC            K=8 | dE 9.52 ssim 0.335 psnr 16.92 dEBlur 7.55
+L6+abDC+CfL        K=10 | dE 9.36 ssim 0.334 psnr 17.02 dEBlur 7.38
+L8+abDC          K=10 | dE 9.01 ssim 0.358 psnr 17.22 dEBlur 6.99
+L6+abDC+a1+b1      K=10 | dE 9.36 ssim 0.335 psnr 17.01 dEBlur 7.37
+L6+abDC+b1+b2      K=10 | dE 9.41 ssim 0.335 psnr 17.02 dEBlur 7.43
+L6+abDC+a1+b1+CfL  K=12 | dE 9.26 ssim 0.335 psnr 17.09 dEBlur 7.26
+L9+abDC            K=11 | dE 8.89 ssim 0.378 psnr 17.33 dEBlur 6.87
+L9+abDC+CfL        K=13 | dE 8.71 ssim 0.377 psnr 17.48 dEBlur 6.66
+L11+abDC          K=13 | dE 8.55 ssim 0.420 psnr 17.61 dEBlur 6.49
+L9+abDC+a1+b1      K=13 | dE 8.73 ssim 0.378 psnr 17.44 dEBlur 6.69
+L9+abDC+b1+b2      K=13 | dE 8.78 ssim 0.378 psnr 17.44 dEBlur 6.75
+L9+abDC+a1+b1+CfL  K=15 | dE 8.59 ssim 0.377 psnr 17.55 dEBlur 6.53
+L13+abDC            K=15 | dE 8.29 ssim 0.444 psnr 17.81 dEBlur 6.19
+L13+abDC+CfL        K=17 | dE 8.10 ssim 0.442 psnr 17.98 dEBlur 5.97
+L15+abDC          K=17 | dE 8.12 ssim 0.474 psnr 17.97 dEBlur 6.02
+L13+abDC+a1+b1      K=17 | dE 8.13 ssim 0.444 psnr 17.93 dEBlur 6.00
+L13+abDC+b1+b2      K=17 | dE 8.18 ssim 0.444 psnr 17.93 dEBlur 6.06
+L13+abDC+a1+b1+CfL  K=19 | dE 7.97 ssim 0.442 psnr 18.07 dEBlur 5.83
+L20+abDC            K=22 | dE 7.67 ssim 0.529 psnr 18.33 dEBlur 5.52
+L20+abDC+CfL        K=24 | dE 7.46 ssim 0.526 psnr 18.53 dEBlur 5.28
+L22+abDC          K=24 | dE 7.56 ssim 0.541 psnr 18.43 dEBlur 5.42
+L20+abDC+a1+b1      K=24 | dE 7.51 ssim 0.529 psnr 18.46 dEBlur 5.34
+L20+abDC+b1+b2      K=24 | dE 7.55 ssim 0.529 psnr 18.46 dEBlur 5.39
+L20+abDC+a1+b1+CfL  K=26 | dE 7.32 ssim 0.525 psnr 18.64 dEBlur 5.13
+L30+abDC            K=32 | dE 7.07 ssim 0.607 psnr 18.84 dEBlur 4.93
+L30+abDC+CfL        K=34 | dE 6.84 ssim 0.604 psnr 19.08 dEBlur 4.67
+L32+abDC          K=34 | dE 6.96 ssim 0.620 psnr 18.91 dEBlur 4.82
+L30+abDC+a1+b1      K=34 | dE 6.90 ssim 0.608 psnr 18.99 dEBlur 4.74
+L30+abDC+b1+b2      K=34 | dE 6.95 ssim 0.607 psnr 18.99 dEBlur 4.79
+L30+abDC+a1+b1+CfL  K=36 | dE 6.69 ssim 0.604 psnr 19.21 dEBlur 4.51
+alpha sd (a,b): 0.123 0.211 range a -0.29 0.55 range b -0.20 1.27
+
+real	0m39.085s
+user	0m40.821s
+sys	0m5.365s

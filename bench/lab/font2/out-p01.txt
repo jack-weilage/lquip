@@ -1,0 +1,21 @@
+ttf full (os2 v3, name full, post, long loca, per-glyph hmtx, 5 cmap segs) | ttf-base64 | font 6508 B | css 8838 raw / 3609 br | status loaded | cells ok 540/540 maxdiff 0 
+ttf full (os2 v3, name full, post, long loca, per-glyph hmtx, 5 cmap segs) | woff2-base64 | font 3192 B | css 4416 raw / 3313 br | status loaded | cells ok 540/540 maxdiff 0 
+ttf full (os2 v3, name full, post, long loca, per-glyph hmtx, 5 cmap segs) | ttf-percent | font 6508 B | css 17585 raw / 3643 br | status loaded | cells ok 540/540 maxdiff 0 
+full + short loca | ttf-base64 | font 6312 B | css 8574 raw / 3605 br | status loaded | cells ok 540/540 maxdiff 0 
+full + short loca | woff2-base64 | font 3124 B | css 4328 raw / 3247 br | status loaded | cells ok 540/540 maxdiff 0 
+full + short loca | ttf-percent | font 6312 B | css 16817 raw / 3664 br | status loaded | cells ok 540/540 maxdiff 0 
+full + uniform hmtx | ttf-base64 | font 6316 B | css 8582 raw / 3610 br | status loaded | cells ok 540/540 maxdiff 0 
+full + uniform hmtx | woff2-base64 | font 3212 B | css 4444 raw / 3334 br | status loaded | cells ok 540/540 maxdiff 0 
+full + uniform hmtx | ttf-percent | font 6316 B | css 17021 raw / 3634 br | status loaded | cells ok 540/540 maxdiff 0 
+full + os2 v0 | ttf-base64 | font 6492 B | css 8814 raw / 3574 br | status loaded | cells ok 540/540 maxdiff 0 
+full + os2 v0 | woff2-base64 | font 3056 B | css 4236 raw / 3179 br | status loaded | cells ok 540/540 maxdiff 0 
+full + os2 v0 | ttf-percent | font 6492 B | css 17557 raw / 3640 br | status loaded | cells ok 540/540 maxdiff 0 
+full + empty name | ttf-base64 | font 6380 B | css 8666 raw / 3597 br | status loaded | cells ok 540/540 maxdiff 0 
+full + empty name | woff2-base64 | font 3124 B | css 4328 raw / 3241 br | status loaded | cells ok 540/540 maxdiff 0 
+full + empty name | ttf-percent | font 6380 B | css 17265 raw / 3589 br | status loaded | cells ok 540/540 maxdiff 0 
+full + 1 cmap seg | ttf-base64 | font 6508 B | css 8838 raw / 3618 br | status loaded | cells ok 540/540 maxdiff 0 
+full + 1 cmap seg | woff2-base64 | font 3184 B | css 4408 raw / 3300 br | status loaded | cells ok 540/540 maxdiff 0 
+full + 1 cmap seg | ttf-percent | font 6508 B | css 17581 raw / 3631 br | status loaded | cells ok 540/540 maxdiff 0 
+compact (all of the above) | ttf-base64 | font 5960 B | css 8106 raw / 3485 br | status loaded | cells ok 540/540 maxdiff 0 
+compact (all of the above) | woff2-base64 | font 3064 B | css 4248 raw / 3172 br | status loaded | cells ok 540/540 maxdiff 0 
+compact (all of the above) | ttf-percent | font 5960 B | css 15825 raw / 3482 br | status loaded | cells ok 540/540 maxdiff 0 

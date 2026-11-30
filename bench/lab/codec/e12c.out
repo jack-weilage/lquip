@@ -1,0 +1,6 @@
+pca 20b corpus portraits | landscape basis stretched dE 8.43 ssim 0.341 psnr 17.83 dEBlur 6.88 | portrait basis dE 8.56 ssim 0.314 psnr 17.81 dEBlur 7.05
+pca 48b corpus portraits | landscape basis stretched dE 7.05 ssim 0.455 psnr 19.06 dEBlur 5.40 | portrait basis dE 6.94 ssim 0.456 psnr 19.15 dEBlur 5.26
+pca 96b corpus portraits | landscape basis stretched dE 6.07 ssim 0.589 psnr 20.03 dEBlur 4.42 | portrait basis dE 6.13 ssim 0.558 psnr 19.97 dEBlur 4.38
+dct 20b corpus portraits | landscape basis stretched dE 8.79 ssim 0.304 psnr 17.58 dEBlur 7.31 | portrait basis dE 8.68 ssim 0.309 psnr 17.73 dEBlur 7.13
+dct 48b corpus portraits | landscape basis stretched dE 7.16 ssim 0.424 psnr 18.94 dEBlur 5.49 | portrait basis dE 7.16 ssim 0.425 psnr 18.89 dEBlur 5.55
+dct 96b corpus portraits | landscape basis stretched dE 6.18 ssim 0.556 psnr 20.04 dEBlur 4.42 | portrait basis dE 6.14 ssim 0.528 psnr 19.94 dEBlur 4.34

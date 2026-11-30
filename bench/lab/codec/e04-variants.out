@@ -1,0 +1,94 @@
+dct 20b round  | dE 10.57 ssim 0.328 psnr 16.28 dEBlur 8.71
+dct 20b cd2    | dE 10.57 ssim 0.328 psnr 16.28 dEBlur 8.71
+dct 20b uniform r=1.8 cd1 | dE 10.51 ssim 0.328 psnr 16.16 dEBlur 8.73 | K=10 L[433222111] a[] b[1]
+dct 20b uniform r=2.2 cd1 | dE 10.57 ssim 0.319 psnr 16.09 dEBlur 8.82 | K=9 L[43322221] a[] b[1]
+dct 20b uniform r=2.6 cd1 | dE 10.70 ssim 0.315 psnr 16.03 dEBlur 8.99 | K=8 L[4333222] a[] b[1]
+dct 20b chromaW=0.5 cd1 | dE 10.63 ssim 0.330 psnr 15.96 dEBlur 8.92 | K=9 L[432232211] a[] b[]
+dct 20b chromaW=2 cd1 | dE 10.29 ssim 0.318 psnr 16.18 dEBlur 8.55 | K=10 L[43222211] a[1] b[2]
+dct 20b chromaW=4 cd1 | dE 10.25 ssim 0.303 psnr 16.18 dEBlur 8.50 | K=10 L[4322211] a[2] b[21]
+dct 20b chromaW=8 cd1 | dE 10.41 ssim 0.294 psnr 16.12 dEBlur 8.65 | K=9 L[332221] a[2] b[32]
+pca 20b round  | dE 10.48 ssim 0.337 psnr 16.32 dEBlur 8.66
+pca 20b cd2    | dE 10.48 ssim 0.337 psnr 16.32 dEBlur 8.66
+pca 20b uniform r=1.8 cd1 | dE 10.44 ssim 0.337 psnr 16.21 dEBlur 8.66 | K=10 L[433222111] a[] b[1]
+pca 20b uniform r=2.2 cd1 | dE 10.51 ssim 0.344 psnr 16.10 dEBlur 8.81 | K=10 L[433222111] a[] b[1]
+pca 20b uniform r=2.6 cd1 | dE 10.64 ssim 0.333 psnr 15.99 dEBlur 8.97 | K=9 L[43322221] a[] b[1]
+pca 20b chromaW=0.5 cd1 | dE 10.47 ssim 0.344 psnr 16.07 dEBlur 8.72 | K=9 L[433222211] a[] b[]
+pca 20b chromaW=2 cd1 | dE 10.21 ssim 0.331 psnr 16.29 dEBlur 8.46 | K=11 L[432221111] a[1] b[2]
+pca 20b chromaW=4 cd1 | dE 10.17 ssim 0.315 psnr 16.28 dEBlur 8.39 | K=10 L[4322211] a[2] b[21]
+pca 20b chromaW=8 cd1 | dE 10.16 ssim 0.312 psnr 16.25 dEBlur 8.41 | K=9 L[432221] a[2] b[31]
+dct 32b round  | dE 9.56 ssim 0.390 psnr 16.95 dEBlur 7.61
+dct 32b cd2    | dE 9.56 ssim 0.390 psnr 16.95 dEBlur 7.61
+dct 32b uniform r=1.8 cd1 | dE 9.54 ssim 0.382 psnr 16.76 dEBlur 7.68 | K=15 L[4433322221111] a[1] b[2]
+dct 32b uniform r=2.2 cd1 | dE 9.61 ssim 0.386 psnr 16.67 dEBlur 7.81 | K=14 L[5433322221111] a[] b[2]
+dct 32b uniform r=2.6 cd1 | dE 9.75 ssim 0.370 psnr 16.62 dEBlur 7.97 | K=12 L[54333222222] a[] b[2]
+dct 32b chromaW=0.5 cd1 | dE 9.59 ssim 0.400 psnr 16.76 dEBlur 7.75 | K=15 L[43333222211221] a[] b[1]
+dct 32b chromaW=2 cd1 | dE 9.20 ssim 0.383 psnr 16.92 dEBlur 7.33 | K=16 L[4333322211111] a[2] b[21]
+dct 32b chromaW=4 cd1 | dE 9.27 ssim 0.362 psnr 16.91 dEBlur 7.44 | K=15 L[433332211111] a[2] b[32]
+dct 32b chromaW=8 cd1 | dE 9.30 ssim 0.341 psnr 16.82 dEBlur 7.45 | K=14 L[433332211] a[31] b[321]
+pca 32b round  | dE 9.36 ssim 0.402 psnr 17.03 dEBlur 7.42
+pca 32b cd2    | dE 9.36 ssim 0.402 psnr 17.03 dEBlur 7.42
+pca 32b uniform r=1.8 cd1 | dE 9.45 ssim 0.399 psnr 16.78 dEBlur 7.59 | K=16 L[44333222111111] a[1] b[2]
+pca 32b uniform r=2.2 cd1 | dE 9.52 ssim 0.402 psnr 16.77 dEBlur 7.68 | K=14 L[5433322221111] a[] b[2]
+pca 32b uniform r=2.6 cd1 | dE 9.61 ssim 0.396 psnr 16.71 dEBlur 7.81 | K=13 L[543332222211] a[] b[2]
+pca 32b chromaW=0.5 cd1 | dE 9.42 ssim 0.419 psnr 16.80 dEBlur 7.60 | K=15 L[44333222212111] a[] b[1]
+pca 32b chromaW=2 cd1 | dE 9.09 ssim 0.396 psnr 17.00 dEBlur 7.19 | K=16 L[4333322211111] a[2] b[21]
+pca 32b chromaW=4 cd1 | dE 9.09 ssim 0.392 psnr 17.00 dEBlur 7.20 | K=16 L[4333322111111] a[2] b[31]
+pca 32b chromaW=8 cd1 | dE 9.25 ssim 0.357 psnr 16.84 dEBlur 7.42 | K=15 L[4333222111] a[31] b[321]
+dct 48b round  | dE 8.84 ssim 0.444 psnr 17.48 dEBlur 6.86
+dct 48b cd2    | dE 8.84 ssim 0.444 psnr 17.48 dEBlur 6.86
+dct 48b uniform r=1.8 cd1 | dE 8.81 ssim 0.433 psnr 17.25 dEBlur 6.92 | K=21 L[544443222222211111] a[2] b[21]
+dct 48b uniform r=2.2 cd1 | dE 8.86 ssim 0.440 psnr 17.15 dEBlur 7.01 | K=20 L[544343222222222111] a[2] b[2]
+dct 48b uniform r=2.6 cd1 | dE 8.87 ssim 0.431 psnr 17.24 dEBlur 6.99 | K=18 L[5443433222222221] a[2] b[3]
+dct 48b chromaW=0.5 cd1 | dE 8.92 ssim 0.453 psnr 17.19 dEBlur 7.08 | K=23 L[5433332222222221111111] a[] b[2]
+dct 48b chromaW=2 cd1 | dE 8.47 ssim 0.430 psnr 17.41 dEBlur 6.59 | K=21 L[543333222222211111] a[3] b[32]
+dct 48b chromaW=4 cd1 | dE 8.51 ssim 0.423 psnr 17.39 dEBlur 6.61 | K=21 L[5433332222222111] a[31] b[321]
+dct 48b chromaW=8 cd1 | dE 8.65 ssim 0.402 psnr 17.28 dEBlur 6.76 | K=21 L[43333222221221] a[32] b[43211]
+pca 48b round  | dE 8.70 ssim 0.466 psnr 17.59 dEBlur 6.70
+pca 48b cd2    | dE 8.70 ssim 0.466 psnr 17.59 dEBlur 6.70
+pca 48b uniform r=1.8 cd1 | dE 8.70 ssim 0.463 psnr 17.32 dEBlur 6.82 | K=23 L[544333222222211111111] a[2] b[2]
+pca 48b uniform r=2.2 cd1 | dE 8.74 ssim 0.461 psnr 17.27 dEBlur 6.90 | K=22 L[54433332222221111111] a[2] b[2]
+pca 48b uniform r=2.6 cd1 | dE 8.73 ssim 0.452 psnr 17.35 dEBlur 6.90 | K=19 L[54433332222222211] a[2] b[3]
+pca 48b chromaW=0.5 cd1 | dE 8.76 ssim 0.478 psnr 17.27 dEBlur 6.92 | K=23 L[5433333222222211111111] a[] b[2]
+pca 48b chromaW=2 cd1 | dE 8.43 ssim 0.460 psnr 17.46 dEBlur 6.54 | K=23 L[44333322222221111111] a[2] b[32]
+pca 48b chromaW=4 cd1 | dE 8.35 ssim 0.447 psnr 17.47 dEBlur 6.46 | K=22 L[44333322222221111] a[31] b[321]
+pca 48b chromaW=8 cd1 | dE 8.45 ssim 0.420 psnr 17.37 dEBlur 6.56 | K=21 L[44333222222111] a[32] b[43211]
+dct 64b round  | dE 8.25 ssim 0.493 psnr 17.94 dEBlur 6.22
+dct 64b cd2    | dE 8.25 ssim 0.493 psnr 17.94 dEBlur 6.22
+dct 64b uniform r=1.8 cd1 | dE 8.27 ssim 0.486 psnr 17.63 dEBlur 6.35 | K=29 L[54444333322222222111111111] a[2] b[31]
+dct 64b uniform r=2.2 cd1 | dE 8.31 ssim 0.487 psnr 17.63 dEBlur 6.46 | K=28 L[5444433322222222222111111] a[2] b[31]
+dct 64b uniform r=2.6 cd1 | dE 8.38 ssim 0.468 psnr 17.57 dEBlur 6.53 | K=25 L[6544433332222222221111] a[2] b[32]
+dct 64b chromaW=0.5 cd1 | dE 8.32 ssim 0.500 psnr 17.63 dEBlur 6.45 | K=28 L[54444333322222222221112111] a[1] b[2]
+dct 64b chromaW=2 cd1 | dE 7.92 ssim 0.487 psnr 17.83 dEBlur 6.03 | K=29 L[54434333222222212211111111] a[3] b[32]
+dct 64b chromaW=4 cd1 | dE 8.03 ssim 0.470 psnr 17.75 dEBlur 6.12 | K=30 L[544333322222222111111111] a[32] b[4311]
+dct 64b chromaW=8 cd1 | dE 8.13 ssim 0.447 psnr 17.65 dEBlur 6.22 | K=27 L[54333322222222211111] a[42] b[53222]
+pca 64b round  | dE 8.11 ssim 0.521 psnr 18.06 dEBlur 6.10
+pca 64b cd2    | dE 8.11 ssim 0.521 psnr 18.06 dEBlur 6.10
+pca 64b uniform r=1.8 cd1 | dE 8.17 ssim 0.512 psnr 17.76 dEBlur 6.26 | K=30 L[544443333222222211111111111] a[2] b[31]
+pca 64b uniform r=2.2 cd1 | dE 8.17 ssim 0.514 psnr 17.77 dEBlur 6.30 | K=28 L[5544433322222222211211111] a[2] b[31]
+pca 64b uniform r=2.6 cd1 | dE 8.29 ssim 0.496 psnr 17.66 dEBlur 6.46 | K=25 L[6544433332222222212111] a[2] b[32]
+pca 64b chromaW=0.5 cd1 | dE 8.14 ssim 0.526 psnr 17.76 dEBlur 6.25 | K=29 L[544443333222222221221111111] a[1] b[2]
+pca 64b chromaW=2 cd1 | dE 7.82 ssim 0.510 psnr 17.95 dEBlur 5.90 | K=30 L[54444333222222211111111111] a[3] b[321]
+pca 64b chromaW=4 cd1 | dE 7.86 ssim 0.495 psnr 17.82 dEBlur 5.95 | K=28 L[54443332222222211111111] a[32] b[432]
+pca 64b chromaW=8 cd1 | dE 7.97 ssim 0.470 psnr 17.74 dEBlur 6.05 | K=29 L[543333322222211111111] a[421] b[43222]
+dct 96b round  | dE 7.41 ssim 0.570 psnr 18.59 dEBlur 5.33
+dct 96b cd2    | dE 7.41 ssim 0.570 psnr 18.59 dEBlur 5.33
+dct 96b uniform r=1.8 cd1 | dE 7.51 ssim 0.561 psnr 18.27 dEBlur 5.56 | K=42 L[555454333333322222222222221111111111111] a[3] b[32]
+dct 96b uniform r=2.2 cd1 | dE 7.52 ssim 0.563 psnr 18.27 dEBlur 5.61 | K=41 L[65445433333332222222222222211111111111] a[3] b[32]
+dct 96b uniform r=2.6 cd1 | dE 7.62 ssim 0.546 psnr 18.14 dEBlur 5.75 | K=34 L[6554544333333332222222222222221] a[3] b[32]
+dct 96b chromaW=0.5 cd1 | dE 7.36 ssim 0.575 psnr 18.42 dEBlur 5.40 | K=44 L[65444333333332222222222222221111111111111] a[2] b[31]
+dct 96b chromaW=2 cd1 | dE 7.24 ssim 0.563 psnr 18.44 dEBlur 5.27 | K=43 L[55444333333332222222222222211111111111] a[31] b[331]
+dct 96b chromaW=4 cd1 | dE 7.23 ssim 0.533 psnr 18.36 dEBlur 5.26 | K=37 L[554443333333322222222222221111] a[42] b[53222]
+dct 96b chromaW=8 cd1 | dE 7.28 ssim 0.530 psnr 18.35 dEBlur 5.31 | K=37 L[554443333333222222222221211111] a[43] b[53332]
+pca 96b round  | dE 7.31 ssim 0.599 psnr 18.68 dEBlur 5.27
+pca 96b cd2    | dE 7.31 ssim 0.599 psnr 18.68 dEBlur 5.27
+pca 96b uniform r=1.8 cd1 | dE 7.41 ssim 0.583 psnr 18.37 dEBlur 5.43 | K=41 L[65545443333332222222222221111111111111] a[3] b[32]
+pca 96b uniform r=2.2 cd1 | dE 7.40 ssim 0.590 psnr 18.41 dEBlur 5.50 | K=42 L[655444333333322222222222221111111111111] a[3] b[32]
+pca 96b uniform r=2.6 cd1 | dE 7.49 ssim 0.587 psnr 18.33 dEBlur 5.61 | K=37 L[6554443333333322222222222222221111] a[3] b[32]
+pca 96b chromaW=0.5 cd1 | dE 7.28 ssim 0.599 psnr 18.47 dEBlur 5.36 | K=43 L[6544433333333222222222222222211111111111] a[2] b[31]
+pca 96b chromaW=2 cd1 | dE 7.11 ssim 0.585 psnr 18.53 dEBlur 5.16 | K=43 L[64444333333332222222222221111111111111] a[32] b[431]
+pca 96b chromaW=4 cd1 | dE 7.14 ssim 0.568 psnr 18.55 dEBlur 5.18 | K=41 L[544443333333322222222221111111111] a[421] b[53222]
+pca 96b chromaW=8 cd1 | dE 7.25 ssim 0.536 psnr 18.39 dEBlur 5.28 | K=40 L[5444433332322222222221111111] a[43221] b[5333221]
+
+real	0m45.823s
+user	0m44.174s
+sys	0m2.643s

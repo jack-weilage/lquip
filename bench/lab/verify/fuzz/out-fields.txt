@@ -1,0 +1,88 @@
+
+lab-tclow-sep-d6: 967827 payloads (EXHAUSTIVE over the encoder range), 967680 in the encoder range [0, 967679] -> 0 decode wrongly; JS model unpack wrong on 0; 40.9 s
+   class "2^53+1": 1/1 wrong (0 in range), e.g. 9007199254740993 [gain: got 0 want 1]
+   class "2^53+3": 1/1 wrong (0 in range), e.g. 9007199254740995 [gain: got 0 want 3; L0,3: got 1 want 0]
+   class "2^54-1": 1/1 wrong (0 in range), e.g. 18014398509481983 [gain: got 0 want 3; L0,3: got 0 want 1; L1,0: got 2 want 1]
+   class "2^54+1": 1/1 wrong (0 in range), e.g. 18014398509481985 [gain: got 0 want 1]
+   class "10^16-1": 1/1 wrong (0 in range), e.g. 9999999999999999 [gain: got 0 want 3; L0,3: got 0 want 1; L1,0: got 2 want 1]
+   class "10^16+1": 1/1 wrong (0 in range), e.g. 10000000000000001 [gain: got 0 want 1]
+   class "10^17-1": 1/1 wrong (0 in range), e.g. 99999999999999999 [gain: got 0 want 3; L0,3: got 0 want 1; L1,0: got 2 want 1; +1 more]
+   class "10^17": 1/1 wrong (0 in range), e.g. 100000000000000000 [L2,0: got 0 want 2]
+   class "10^17+1": 1/1 wrong (0 in range), e.g. 100000000000000001 [gain: got 0 want 1; L2,0: got 0 want 2]
+
+lab-tclow-dct-d8: 921519 payloads, 921399 in the encoder range [0, 97320959] -> 0 decode wrongly; JS model unpack wrong on 0; 49.1 s
+   class "2^53+1": 1/1 wrong (0 in range), e.g. 9007199254740993 [gain: got 0 want 1]
+   class "2^53+3": 1/1 wrong (0 in range), e.g. 9007199254740995 [gain: got 0 want 3; L1,1: got 1 want 0]
+   class "2^54-1": 1/1 wrong (0 in range), e.g. 18014398509481983 [gain: got 0 want 3; L1,1: got 0 want 1; L2,1: got 0 want 1; +3 more]
+   class "2^54+1": 1/1 wrong (0 in range), e.g. 18014398509481985 [gain: got 0 want 1]
+   class "10^16-1": 1/1 wrong (0 in range), e.g. 9999999999999999 [gain: got 0 want 3; L1,1: got 0 want 1; L2,1: got 0 want 1; +3 more]
+   class "10^16+1": 1/1 wrong (0 in range), e.g. 10000000000000001 [gain: got 0 want 1]
+   class "10^17-1": 1/1 wrong (0 in range), e.g. 99999999999999999 [gain: got 0 want 3; L1,1: got 0 want 1; L2,1: got 0 want 1; +3 more]
+   class "10^17+1": 1/1 wrong (0 in range), e.g. 100000000000000001 [gain: got 0 want 1]
+
+lab-tclow-dct-d10: 1215715 payloads, 1215622 in the encoder range [0, 9953279999] -> 0 decode wrongly; JS model unpack wrong on 0; 81.8 s
+   class "2^53+1": 1/1 wrong (0 in range), e.g. 9007199254740993 [gain: got 0 want 1]
+   class "2^53+3": 1/1 wrong (0 in range), e.g. 9007199254740995 [gain: got 0 want 3; L2,1: got 1 want 0]
+   class "2^54-1": 1/1 wrong (0 in range), e.g. 18014398509481983 [gain: got 0 want 3; L2,1: got 0 want 1; L1,2: got 0 want 1; +3 more]
+   class "2^54+1": 1/1 wrong (0 in range), e.g. 18014398509481985 [gain: got 0 want 1]
+   class "10^16-1": 1/1 wrong (0 in range), e.g. 9999999999999999 [gain: got 0 want 3; L2,1: got 0 want 1; L1,2: got 0 want 1; +3 more]
+   class "10^16+1": 1/1 wrong (0 in range), e.g. 10000000000000001 [gain: got 0 want 1]
+   class "10^17-1": 1/1 wrong (0 in range), e.g. 99999999999999999 [gain: got 0 want 3; L2,1: got 0 want 1; L1,2: got 0 want 1; +3 more]
+   class "10^17+1": 1/1 wrong (0 in range), e.g. 100000000000000001 [gain: got 0 want 1]
+
+lab-tclow-dct-d16: 2115748 payloads, 2115730 in the encoder range [0, 8766887244595199] -> 0 decode wrongly; JS model unpack wrong on 0; 205.2 s
+   class "2^53+1": 1/1 wrong (0 in range), e.g. 9007199254740993 [gain: got 0 want 1]
+   class "2^53+3": 1/1 wrong (0 in range), e.g. 9007199254740995 [gain: got 0 want 3; L2,3: got 1 want 0]
+   class "2^54-1": 1/1 wrong (0 in range), e.g. 18014398509481983 [gain: got 0 want 3; L2,3: got 0 want 1; L4,1: got 0 want 1; +6 more]
+   class "2^54+1": 1/1 wrong (0 in range), e.g. 18014398509481985 [gain: got 0 want 1]
+   class "10^16-1": 1/1 wrong (0 in range), e.g. 9999999999999999 [gain: got 0 want 3; L2,3: got 0 want 1; L4,1: got 0 want 1; +6 more]
+   class "10^16+1": 1/1 wrong (0 in range), e.g. 10000000000000001 [gain: got 0 want 1]
+   class "10^17-1": 1/1 wrong (0 in range), e.g. 99999999999999999 [gain: got 0 want 3; L2,3: got 0 want 1; L4,1: got 0 want 1; +6 more]
+   class "10^17+1": 1/1 wrong (0 in range), e.g. 100000000000000001 [gain: got 0 want 1]
+
+lab-critic-prog-p16-l15-f19: 1919216 payloads, 1919198 in the encoder range [0, 8678218953599999] -> 0 decode wrongly; JS model unpack wrong on 0; 213.0 s
+   class "2^53-2": 1/1 wrong (0 in range), e.g. 9007199254740990 [L0,0c: got 6 want 5]
+   class "2^53": 1/1 wrong (0 in range), e.g. 9007199254740992 [L0,0c: got 6 want 7]
+   class "2^53+1": 1/1 wrong (0 in range), e.g. 9007199254740993 [L0,0c: got 6 want 8]
+   class "2^53+2": 1/1 wrong (0 in range), e.g. 9007199254740994 [L0,0c: got 0 want 9]
+   class "2^54+1": 1/1 wrong (0 in range), e.g. 18014398509481985 [L0,0c: got 8 want 0]
+   class "10^16-1": 1/1 wrong (0 in range), e.g. 9999999999999999 [a0,0: got 4 want 3; b0,0: got 4 want 3; L0,1c: got 2 want 1; +1 more]
+   class "10^16": 1/1 wrong (0 in range), e.g. 10000000000000000 [L0,0c: got 4 want 5]
+   class "10^16+1": 1/1 wrong (0 in range), e.g. 10000000000000001 [L0,0c: got 4 want 6]
+   class "10^17-1": 1/1 wrong (0 in range), e.g. 99999999999999999 [L0,0c: got 0 want 4; a0,0: got 4 want 3; b0,0: got 4 want 3; +2 more]
+   class "10^17": 1/1 wrong (0 in range), e.g. 100000000000000000 [L0,0c: got 0 want 5]
+   class "10^17+1": 1/1 wrong (0 in range), e.g. 100000000000000001 [L0,0c: got 0 want 6]
+   class "2^54": 1/1 wrong (0 in range), e.g. 18014398509481984 [L0,0c: got 8 want 9]
+
+lab-enc20-cast: 1048723 payloads (EXHAUSTIVE over the encoder range), 1048576 in the encoder range [-524288, 524287] -> 0 decode wrongly; JS model unpack wrong on 0; 632.6 s
+   class "2^53-1": 1/1 wrong (0 in range), e.g. 9007199254740991 [ca: got 2 want 1; cb: got 0 want 3; cc: got 0 want 3; +6 more]
+   class "2^53+1": 1/1 wrong (0 in range), e.g. 9007199254740993 [bbb: got 0 want 1]
+   class "2^53+3": 1/1 wrong (0 in range), e.g. 9007199254740995 [bbb: got 4 want 3]
+   class "2^54-1": 1/1 wrong (0 in range), e.g. 18014398509481983 [ca: got 2 want 1; cb: got 0 want 3; cc: got 0 want 3; +6 more]
+   class "2^54+1": 1/1 wrong (0 in range), e.g. 18014398509481985 [bbb: got 0 want 1]
+   class "10^16-1": 1/1 wrong (0 in range), e.g. 9999999999999999 [cb: got 1 want 0; cc: got 0 want 3; cd: got 0 want 3; +5 more]
+   class "10^16+1": 1/1 wrong (0 in range), e.g. 10000000000000001 [bbb: got 0 want 1]
+   class "10^17-1": 1/1 wrong (0 in range), e.g. 99999999999999999 [cb: got 2 want 1; cc: got 0 want 3; cd: got 0 want 3; +5 more]
+   class "10^17+1": 1/1 wrong (0 in range), e.g. 100000000000000001 [bbb: got 0 want 1]
+
+lab-enc20-fn: 1048723 payloads (EXHAUSTIVE over the encoder range), 1048576 in the encoder range [-524288, 524287] -> 0 decode wrongly; JS model unpack wrong on 0; 257.9 s
+   class "2^53-1": 1/1 wrong (0 in range), e.g. 9007199254740991 [ca: got 2 want 1; cb: got 0 want 3; cc: got 0 want 3; +6 more]
+   class "2^53+1": 1/1 wrong (0 in range), e.g. 9007199254740993 [bbb: got 0 want 1]
+   class "2^53+3": 1/1 wrong (0 in range), e.g. 9007199254740995 [bbb: got 4 want 3]
+   class "2^54-1": 1/1 wrong (0 in range), e.g. 18014398509481983 [ca: got 2 want 1; cb: got 0 want 3; cc: got 0 want 3; +6 more]
+   class "2^54+1": 1/1 wrong (0 in range), e.g. 18014398509481985 [bbb: got 0 want 1]
+   class "10^16-1": 1/1 wrong (0 in range), e.g. 9999999999999999 [cb: got 1 want 0; cc: got 0 want 3; cd: got 0 want 3; +5 more]
+   class "10^16+1": 1/1 wrong (0 in range), e.g. 10000000000000001 [bbb: got 0 want 1]
+   class "10^17-1": 1/1 wrong (0 in range), e.g. 99999999999999999 [cb: got 2 want 1; cc: got 0 want 3; cd: got 0 want 3; +5 more]
+   class "10^17+1": 1/1 wrong (0 in range), e.g. 100000000000000001 [bbb: got 0 want 1]
+
+lab-enc20-attr: 1048723 payloads (EXHAUSTIVE over the encoder range), 1048576 in the encoder range [-524288, 524287] -> 0 decode wrongly; JS model unpack wrong on 0; 283.0 s
+   class "2^53-1": 1/1 wrong (0 in range), e.g. 9007199254740991 [ca: got 2 want 1; cb: got 0 want 3; cc: got 0 want 3; +6 more]
+   class "2^53+1": 1/1 wrong (0 in range), e.g. 9007199254740993 [bbb: got 0 want 1]
+   class "2^53+3": 1/1 wrong (0 in range), e.g. 9007199254740995 [bbb: got 4 want 3]
+   class "2^54-1": 1/1 wrong (0 in range), e.g. 18014398509481983 [ca: got 2 want 1; cb: got 0 want 3; cc: got 0 want 3; +6 more]
+   class "2^54+1": 1/1 wrong (0 in range), e.g. 18014398509481985 [bbb: got 0 want 1]
+   class "10^16-1": 1/1 wrong (0 in range), e.g. 9999999999999999 [cb: got 1 want 0; cc: got 0 want 3; cd: got 0 want 3; +5 more]
+   class "10^16+1": 1/1 wrong (0 in range), e.g. 10000000000000001 [bbb: got 0 want 1]
+   class "10^17-1": 1/1 wrong (0 in range), e.g. 99999999999999999 [cb: got 2 want 1; cc: got 0 want 3; cd: got 0 want 3; +5 more]
+   class "10^17+1": 1/1 wrong (0 in range), e.g. 100000000000000001 [bbb: got 0 want 1]

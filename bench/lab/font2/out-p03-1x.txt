@@ -1,0 +1,12 @@
+# inline style, ttf data: (CPU 1x)
+   FINAL [gap 0ms; faces at raf0/raf1: loaded/loaded; end state ok]
+   blank>FINAL [gap 50ms; faces at raf0/raf1: loading/loaded; end state ok]
+   FINAL [gap 0ms; faces at raf0/raf1: loaded/loaded; end state ok]
+# inline style, woff2 data: (CPU 1x)
+   blank>FINAL [gap 67ms; faces at raf0/raf1: loading/loaded; end state ok]
+   FINAL [gap 0ms; faces at raf0/raf1: loaded/loaded; end state ok]
+   blank>FINAL [gap 50ms; faces at raf0/raf1: loading/loaded; end state ok]
+# external css, woff2 data: (CPU 1x)
+   FINAL [gap 0ms; faces at raf0/raf1: loaded/loaded; end state ok]
+   FINAL [gap 0ms; faces at raf0/raf1: loaded/loaded; end state ok]
+   blank>FINAL [gap 33ms; faces at raf0/raf1: loading/loaded; end state ok]

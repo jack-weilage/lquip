@@ -1,0 +1,4 @@
+s149-n12x8         8/8 fresh encodes equal the recorded payload, 144 ms per encode
+f265-n12x8         8/8 fresh encodes equal the recorded payload, 475 ms per encode
+pcm170-n10x7-q4    8/8 fresh encodes equal the recorded payload, 141 ms per encode
+exit 0

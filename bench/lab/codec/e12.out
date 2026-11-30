@@ -1,0 +1,17 @@
+9 corpus portraits; 96 picsum portrait crops
+pca 20b transpose | corpus-portraits dE 9.39 ssim 0.290 psnr 17.05 dEBlur 7.95 | picsum-portraits dE 11.73 ssim 0.319 psnr 15.07 dEBlur 10.18
+pca 20b stretch   | corpus-portraits dE 8.43 ssim 0.341 psnr 17.83 dEBlur 6.88 | picsum-portraits dE 9.95 ssim 0.383 psnr 16.19 dEBlur 8.37
+pca 48b transpose | corpus-portraits dE 7.52 ssim 0.445 psnr 18.51 dEBlur 5.94 | picsum-portraits dE 9.01 ssim 0.464 psnr 16.96 dEBlur 7.34
+pca 48b stretch   | corpus-portraits dE 7.05 ssim 0.455 psnr 19.06 dEBlur 5.40 | picsum-portraits dE 8.01 ssim 0.502 psnr 17.76 dEBlur 6.33
+pca 96b transpose | corpus-portraits dE 6.29 ssim 0.594 psnr 19.72 dEBlur 4.68 | picsum-portraits dE 7.34 ssim 0.589 psnr 18.28 dEBlur 5.62
+pca 96b stretch   | corpus-portraits dE 6.07 ssim 0.589 psnr 20.03 dEBlur 4.42 | picsum-portraits dE 6.70 ssim 0.588 psnr 18.99 dEBlur 4.91
+dct 20b transpose | corpus-portraits dE 9.33 ssim 0.286 psnr 17.00 dEBlur 7.95 | picsum-portraits dE 11.73 ssim 0.319 psnr 15.10 dEBlur 10.20
+dct 20b stretch   | corpus-portraits dE 8.79 ssim 0.304 psnr 17.58 dEBlur 7.31 | picsum-portraits dE 9.98 ssim 0.374 psnr 16.22 dEBlur 8.38
+dct 48b transpose | corpus-portraits dE 7.63 ssim 0.412 psnr 18.40 dEBlur 6.10 | picsum-portraits dE 9.11 ssim 0.439 psnr 16.88 dEBlur 7.43
+dct 48b stretch   | corpus-portraits dE 7.16 ssim 0.424 psnr 18.94 dEBlur 5.49 | picsum-portraits dE 8.06 ssim 0.489 psnr 17.72 dEBlur 6.34
+dct 96b transpose | corpus-portraits dE 6.34 ssim 0.568 psnr 19.68 dEBlur 4.65 | picsum-portraits dE 7.52 ssim 0.579 psnr 18.13 dEBlur 5.77
+dct 96b stretch   | corpus-portraits dE 6.18 ssim 0.556 psnr 20.04 dEBlur 4.42 | picsum-portraits dE 6.80 ssim 0.587 psnr 18.88 dEBlur 4.99
+
+real	0m7.817s
+user	0m8.069s
+sys	0m0.850s

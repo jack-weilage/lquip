@@ -1,0 +1,6 @@
+# inline style, woff2 data: (CPU 20x)
+   FINAL [gap 0ms; faces at raf0/raf1: loaded/loaded; end state ok]
+   blank>blank>mixed(69/131/0)>mixed(181/19/0) [gap 1217ms; faces at raf0/raf1: unloaded/loading; end state ok]
+# external css, woff2 data: (CPU 20x)
+   blank>blank>blank>FINAL [gap 1033ms; faces at raf0/raf1: unloaded/loading; end state ok]
+   blank>blank>blank>FINAL [gap 983ms; faces at raf0/raf1: unloaded/loading; end state ok]

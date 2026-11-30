@@ -1,0 +1,434 @@
+[
+ {
+  "id": "lab-font2-n14",
+  "tier": "small",
+  "label": "A",
+  "judges": 2,
+  "score": 6.75,
+  "scores": [
+   6.5,
+   7
+  ],
+  "colour": 7.0,
+  "structure": 7.25,
+  "cleanliness": 8.0,
+  "artefacts": [
+   "Very soft blobs with no banding. Somewhat desaturated in places: it loses the shirt yellow on the man in a tie and the green apples. Fine structure is missing.",
+   "Smooth and soft. Mild grey or muddy cast on some images, and slight smearing of the subject."
+  ]
+ },
+ {
+  "id": "lab-chroma-d16-cfl-w12",
+  "tier": "small",
+  "label": "B",
+  "judges": 2,
+  "score": 3.25,
+  "scores": [
+   2.5,
+   4
+  ],
+  "colour": 3.25,
+  "structure": 4.0,
+  "cleanliness": 4.25,
+  "artefacts": [
+   "Near-uniform brown/khaki slabs with horizontal smear. Little layout survives: the motocross riders and the school photo become flat bands. Wrong hue, e.g. mint on the parrots.",
+   "Desaturated olive or brown cast with horizontal banding and stripes. A flat mid-tone wash."
+  ]
+ },
+ {
+  "id": "lab-tchigh-s103-n10x7",
+  "tier": "small",
+  "label": "C",
+  "judges": 2,
+  "score": 4.75,
+  "scores": [
+   4.5,
+   5
+  ],
+  "colour": 3.75,
+  "structure": 6.75,
+  "cleanliness": 4.5,
+  "artefacts": [
+   "Strong vertical/horizontal crosshatch with hard light/dark bars. Colour is desaturated toward grey/khaki, with a yellowish cast on the parrots. Bananas show plaid banding.",
+   "Strong desaturation toward grey or sepia, with vertical and horizontal streaks and ringing. The contrast is exaggerated."
+  ]
+ },
+ {
+  "id": "lab-chromahi-s103-n10x7-p4x3-w16",
+  "tier": "small",
+  "label": "D",
+  "judges": 2,
+  "score": 6.0,
+  "scores": [
+   5.5,
+   6.5
+  ],
+  "colour": 6.5,
+  "structure": 6.75,
+  "cleanliness": 5.5,
+  "artefacts": [
+   "Plaid-like texture, a little smoother than F. Cyan/teal tint in highlights (girl background, baseball player). Saturated colour areas such as the parrot red and hat colours are muted.",
+   "DCT-like ripple bands both horizontal and vertical, slight cyan or blue tint at some edges, halos round bright areas."
+  ]
+ },
+ {
+  "id": "lab-tclow-dct-d16",
+  "tier": "small",
+  "label": "E",
+  "judges": 2,
+  "score": 3.25,
+  "scores": [
+   3,
+   3.5
+  ],
+  "colour": 3.25,
+  "structure": 4.25,
+  "cleanliness": 3.25,
+  "artefacts": [
+   "Desaturated grey-brown. Clear horizontal streaks and stripe ringing (painted-face girl, banana bag). Colour areas are lost.",
+   "Prominent horizontal stripe or scanline banding. Desaturated brown with a slight pinkish cast."
+  ]
+ },
+ {
+  "id": "lab-colour-s103-blobs-w16",
+  "tier": "small",
+  "label": "F",
+  "judges": 2,
+  "score": 6.0,
+  "scores": [
+   5.5,
+   6.5
+  ],
+  "colour": 6.25,
+  "structure": 7.0,
+  "cleanliness": 5.25,
+  "artefacts": [
+   "Good light/dark layout, but crosshatched, plaid-like texture with streaky ringing. Hue is partly kept and leans brown. Slight cyan casts appear (baseball, face).",
+   "Ripple and streak bands, mild halos and slightly murky mid-tones. The colour is somewhat muted."
+  ]
+ },
+ {
+  "id": "lab-font2-n24",
+  "tier": "small",
+  "label": "G",
+  "judges": 2,
+  "score": 8.0,
+  "scores": [
+   8,
+   8
+  ],
+  "colour": 8.5,
+  "structure": 8.75,
+  "cleanliness": 6.25,
+  "artefacts": [
+   "Some blockiness and slightly hard blob edges at enlargement. Occasional wrong local colour: an orange-grey cast on the woman with the phone, and a greyish-green cast on the bananas on the table. Busy, detailed look that can read as noisy.",
+   "Blotchy, block-shaped blobs with harder edges than the other methods, plus local over-sharp contrast (e.g. the ribbon-cutting and lighthouse). Little else."
+  ]
+ },
+ {
+  "id": "lab-newcss-fngrid-4x3",
+  "tier": "small",
+  "label": "H",
+  "judges": 2,
+  "score": 3.25,
+  "scores": [
+   3.5,
+   3
+  ],
+  "colour": 2.25,
+  "structure": 5.0,
+  "cleanliness": 5.0,
+  "artefacts": [
+   "Strong false colour casts: two black-and-white photos (school photo, toilet man) come out brown/skin-toned, and the sky with the planes turns pink/cyan. Rainbow tints on the lighthouse; town houses are too teal and orange. Oversaturated blotches.",
+   "Strong hue shifts and invented colour: B&W photos turn pink or brown, the sky turns cyan and pink, and rainbow streaks appear. Oversaturated blotches."
+  ]
+ },
+ {
+  "id": "lab-colour-d16-w24",
+  "tier": "small",
+  "label": "I",
+  "judges": 2,
+  "score": 3.5,
+  "scores": [
+   3.5,
+   3.5
+  ],
+  "colour": 3.75,
+  "structure": 3.75,
+  "cleanliness": 4.25,
+  "artefacts": [
+   "Heavily desaturated, with a brown/olive cast. Horizontal banding (a dark band across the bananas on the table). Saturated objects vanish (parrots, hats).",
+   "Horizontal stripes. Heavily averaged, so the main colour areas are lost, and the tone is grey-olive."
+  ]
+ },
+ {
+  "id": "lab-carriers-blob4x3",
+  "tier": "small",
+  "label": "J",
+  "judges": 2,
+  "score": 6.5,
+  "scores": [
+   7,
+   6
+  ],
+  "colour": 7.25,
+  "structure": 6.25,
+  "cleanliness": 7.5,
+  "artefacts": [
+   "Smooth and clean. A slight purple/violet edge tint in some images (apples, houses) and a mild pastel shift. Detail is softer than G.",
+   "Soft blobs. Purple or magenta tint at the edges, slight hue drift, and colour added to B&W photos."
+  ]
+ },
+ {
+  "id": "oracle-grid-4x3",
+  "tier": "small",
+  "label": "K",
+  "judges": 2,
+  "score": 5.5,
+  "scores": [
+   6,
+   5
+  ],
+  "colour": 6.25,
+  "structure": 4.5,
+  "cleanliness": 8.5,
+  "artefacts": [
+   "Very smooth with few artefacts, but over-blurred. Main shapes are lost: the toilet man becomes a plain gradient and the school photo a flat grey band. Colours are roughly right but muted.",
+   "Very smooth with almost no artefacts, but heavily blurred. Structure collapses into gradients, and saturation is reduced."
+  ]
+ },
+ {
+  "id": "lab-colour-s149-cells-w40",
+  "tier": "large",
+  "label": "A",
+  "judges": 2,
+  "score": 4.25,
+  "scores": [
+   4.5,
+   4
+  ],
+  "colour": 6.0,
+  "structure": 3.75,
+  "cleanliness": 8.0,
+  "artefacts": [
+   "Very blurry; faint colour smudges such as a yellow/purple tint on apples; shapes lost",
+   "Very blurry, desaturated, structure mostly lost; smooth blobs"
+  ]
+ },
+ {
+  "id": "lab-chromahi-f265-n12x8-p4x3-w16",
+  "tier": "large",
+  "label": "B",
+  "judges": 2,
+  "score": 6.0,
+  "scores": [
+   6.5,
+   5.5
+  ],
+  "colour": 5.5,
+  "structure": 7.5,
+  "cleanliness": 7.0,
+  "artefacts": [
+   "Desaturated: parrots go brown/green-grey, hats muted; mild blob patterns",
+   "Desaturated olive cast, reds become brown, slight wavy ringing"
+  ]
+ },
+ {
+  "id": "lab-font2-n48",
+  "tier": "large",
+  "label": "C",
+  "judges": 2,
+  "score": 6.0,
+  "scores": [
+   6.5,
+   5.5
+  ],
+  "colour": 7.75,
+  "structure": 7.75,
+  "cleanliness": 3.75,
+  "artefacts": [
+   "Visible blocky patchwork/mosaic and colour fringing on busy images",
+   "Visible blocky mosaic/pixel quantisation, speckle of saturated chips (green/orange), hard tile edges"
+  ]
+ },
+ {
+  "id": "lab-tchigh-f265-n12x8",
+  "tier": "large",
+  "label": "D",
+  "judges": 2,
+  "score": 5.25,
+  "scores": [
+   5.5,
+   5
+  ],
+  "colour": 4.75,
+  "structure": 7.5,
+  "cleanliness": 5.5,
+  "artefacts": [
+   "Grey/desaturated cast; swirl and blob texture; overstated highlights",
+   "Khaki/yellow cast, strong desaturation, stripe/ringing patterns and wavy streaks"
+  ]
+ },
+ {
+  "id": "lab-colour-s149-blobs-w16",
+  "tier": "large",
+  "label": "E",
+  "judges": 2,
+  "score": 5.5,
+  "scores": [
+   6,
+   5
+  ],
+  "colour": 6.0,
+  "structure": 5.75,
+  "cleanliness": 6.75,
+  "artefacts": [
+   "Soft, slightly desaturated; faint horizontal banding",
+   "Desaturated, streaky bars, somewhat greyish"
+  ]
+ },
+ {
+  "id": "lab-chromahi-s149-n12x8-p4x3-w16",
+  "tier": "large",
+  "label": "F",
+  "judges": 2,
+  "score": 5.25,
+  "scores": [
+   5.5,
+   5
+  ],
+  "colour": 5.75,
+  "structure": 5.75,
+  "cleanliness": 6.5,
+  "artefacts": [
+   "Soft with vertical/horizontal banding streaks; muted colours",
+   "Moderate desaturation, vertical/horizontal streaky separable patterns"
+  ]
+ },
+ {
+  "id": "lab-newcss-fngrid-6x4",
+  "tier": "large",
+  "label": "G",
+  "judges": 2,
+  "score": 1.5,
+  "scores": [
+   1.5,
+   1.5
+  ],
+  "colour": 1.0,
+  "structure": 3.0,
+  "cleanliness": 4.0,
+  "artefacts": [
+   "Wrong hues: rainbow/pastel casts, pink-brown on B&W images, blue/red blobs on the lion, pastel stripes on the plane sky",
+   "False colours: rainbow/pastel hue shifts, B/W images turned pink/flesh, wrong colour placement"
+  ]
+ },
+ {
+  "id": "lab-chromahi-f265-n12x8-p5x4-w24",
+  "tier": "large",
+  "label": "H",
+  "judges": 2,
+  "score": 7.75,
+  "scores": [
+   8,
+   7.5
+  ],
+  "colour": 8.0,
+  "structure": 7.75,
+  "cleanliness": 7.75,
+  "artefacts": [
+   "Faint vertical striation and slight blockiness at enlargement; overall smooth and natural",
+   "Mild soft horizontal/vertical streaking (cosine-like), slight ringing on high-contrast rows; otherwise clean and well saturated"
+  ]
+ },
+ {
+  "id": "lab-font2-n96",
+  "tier": "large",
+  "label": "I",
+  "judges": 2,
+  "score": 4.25,
+  "scores": [
+   5,
+   3.5
+  ],
+  "colour": 6.75,
+  "structure": 7.5,
+  "cleanliness": 1.5,
+  "artefacts": [
+   "Heavy blockiness, speckle, harsh black/white contrast and colour noise; reads as a corrupted image",
+   "Extreme pixel mosaic/blockiness, high-contrast speckle, hard edges everywhere; would jump badly"
+  ]
+ },
+ {
+  "id": "oracle-grid-8x6",
+  "tier": "large",
+  "label": "J",
+  "judges": 2,
+  "score": 6.75,
+  "scores": [
+   7,
+   6.5
+  ],
+  "colour": 8.5,
+  "structure": 6.25,
+  "cleanliness": 8.0,
+  "artefacts": [
+   "Very soft, few artefacts; minor purplish tint in places",
+   "Very smooth, slight softness; minor blob shapes; little structure on busy scenes"
+  ]
+ },
+ {
+  "id": "lab-tchigh-s149-n12x8",
+  "tier": "large",
+  "label": "K",
+  "judges": 2,
+  "score": 4.0,
+  "scores": [
+   4,
+   4
+  ],
+  "colour": 3.25,
+  "structure": 6.5,
+  "cleanliness": 6.75,
+  "artefacts": [
+   "Strong grey/desaturated wash: hats and parrots almost colourless",
+   "Strong grey cast/near-monochrome, colour washed out; streaky"
+  ]
+ },
+ {
+  "id": "lab-priorart-ref-datauri-webp-16",
+  "tier": "large",
+  "label": "L",
+  "judges": 2,
+  "score": 7.25,
+  "scores": [
+   7.5,
+   7
+  ],
+  "colour": 7.5,
+  "structure": 8.75,
+  "cleanliness": 5.5,
+  "artefacts": [
+   "Blocky rectangular patches, hard edges and some ringing; slight green/purple tints (banana/donut more green, school photo blotchy)",
+   "Hard-edged rectangular blocks, horizontal streak bands (motocross, lioness), visible grid edges; occasional hue drift (lioness greyed, bananas-on-desk greenish, crowd magenta tint)"
+  ]
+ },
+ {
+  "id": "lab-colour-s149-blobs-w40",
+  "tier": "large",
+  "label": "M",
+  "judges": 2,
+  "score": 4.5,
+  "scores": [
+   4.5,
+   4.5
+  ],
+  "colour": 6.75,
+  "structure": 3.75,
+  "cleanliness": 8.0,
+  "artefacts": [
+   "Very blurry, almost no shape; colours roughly right but averaged",
+   "Over-smoothed, horizontal smear; layout reduced to broad bands"
+  ]
+ }
+]

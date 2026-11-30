@@ -1,0 +1,90 @@
+ 20b L2x2@3 ab1x1@4/4 lin lloyd               round dE 11.28 ssim 0.225 psnr 15.87 dEBlur 9.45 | cd1 dE 11.08 ssim 0.225 psnr 15.76 dEBlur 9.35
+ 20b L2x2@3 ab1x1@4/4 cub lloyd               round dE 11.37 ssim 0.217 psnr 15.88 dEBlur 9.53 | cd1 dE 11.10 ssim 0.222 psnr 15.71 dEBlur 9.39
+ 20b L2x2@3 ab1x1@4/4 lin uniform             round dE 11.38 ssim 0.221 psnr 15.84 dEBlur 9.60 | cd1 dE 11.10 ssim 0.226 psnr 15.75 dEBlur 9.38
+ 20b L2x2@4 ab1x1@2/2 lin lloyd               round dE 11.33 ssim 0.226 psnr 15.86 dEBlur 9.49 | cd1 dE 11.05 ssim 0.230 psnr 15.70 dEBlur 9.34
+ 20b L2x2@4 ab1x1@2/2 cub lloyd               round dE 11.31 ssim 0.225 psnr 15.87 dEBlur 9.47 | cd1 dE 11.06 ssim 0.230 psnr 15.72 dEBlur 9.34
+ 20b L2x2@4 ab1x1@2/2 lin uniform             round dE 11.37 ssim 0.226 psnr 15.77 dEBlur 9.58 | cd1 dE 11.15 ssim 0.229 psnr 15.65 dEBlur 9.46
+ 20b L3x2@2 ab1x1@4/4 lin lloyd               round dE 11.05 ssim 0.256 psnr 15.92 dEBlur 9.26 | cd1 dE 10.82 ssim 0.258 psnr 15.89 dEBlur 9.10
+ 20b L3x2@2 ab1x1@4/4 cub lloyd               round dE 11.08 ssim 0.254 psnr 15.90 dEBlur 9.30 | cd1 dE 10.89 ssim 0.253 psnr 15.87 dEBlur 9.19
+ 20b L3x2@2 ab1x1@4/4 lin uniform             round dE 11.66 ssim 0.259 psnr 15.52 dEBlur 10.00 | cd1 dE 11.49 ssim 0.259 psnr 15.52 dEBlur 9.85
+ 20b L3x2@3 ab1x1@1/1 lin lloyd               round dE 10.90 ssim 0.263 psnr 16.10 dEBlur 9.05 | cd1 dE 10.69 ssim 0.264 psnr 16.01 dEBlur 8.93
+ 20b L3x2@3 ab1x1@1/1 cub lloyd               round dE 10.87 ssim 0.262 psnr 16.11 dEBlur 9.00 | cd1 dE 10.70 ssim 0.264 psnr 16.00 dEBlur 8.92
+ 20b L3x2@3 ab1x1@1/1 lin uniform             round dE 13.63 ssim 0.265 psnr 13.44 dEBlur 12.13 | cd1 dE 13.54 ssim 0.266 psnr 13.43 dEBlur 12.09
+ 24b L3x2@3 ab1x1@3/3 lin lloyd               round dE 10.53 ssim 0.263 psnr 16.33 dEBlur 8.64 | cd1 dE 10.32 ssim 0.265 psnr 16.25 dEBlur 8.51
+ 24b L3x2@3 ab1x1@3/3 cub lloyd               round dE 10.50 ssim 0.262 psnr 16.34 dEBlur 8.59 | cd1 dE 10.31 ssim 0.265 psnr 16.22 dEBlur 8.51
+ 24b L3x2@3 ab1x1@3/3 lin uniform             round dE 10.45 ssim 0.265 psnr 16.34 dEBlur 8.56 | cd1 dE 10.25 ssim 0.267 psnr 16.21 dEBlur 8.47
+ 32b L3x2@4 ab1x1@4/4 lin lloyd               round dE 10.23 ssim 0.267 psnr 16.52 dEBlur 8.29 | cd1 dE 9.96 ssim 0.271 psnr 16.35 dEBlur 8.15
+ 32b L3x2@4 ab1x1@4/4 cub lloyd               round dE 10.19 ssim 0.267 psnr 16.53 dEBlur 8.25 | cd1 dE 9.95 ssim 0.271 psnr 16.36 dEBlur 8.14
+ 32b L3x2@4 ab1x1@4/4 lin uniform             round dE 10.23 ssim 0.268 psnr 16.50 dEBlur 8.28 | cd1 dE 9.97 ssim 0.272 psnr 16.31 dEBlur 8.17
+ 32b L3x2@3 ab2x1@3/4 lin lloyd               round dE 10.42 ssim 0.263 psnr 16.40 dEBlur 8.52 | cd1 dE 10.18 ssim 0.265 psnr 16.27 dEBlur 8.39
+ 32b L3x2@3 ab2x1@3/4 cub lloyd               round dE 10.36 ssim 0.262 psnr 16.43 dEBlur 8.44 | cd1 dE 10.16 ssim 0.266 psnr 16.29 dEBlur 8.35
+ 32b L3x2@3 ab2x1@3/4 lin uniform             round dE 10.35 ssim 0.265 psnr 16.43 dEBlur 8.44 | cd1 dE 10.14 ssim 0.268 psnr 16.29 dEBlur 8.33
+ 32b L4x3@2 ab1x1@4/4 lin lloyd               round dE 9.95 ssim 0.356 psnr 16.62 dEBlur 8.13 | cd1 dE 9.75 ssim 0.355 psnr 16.60 dEBlur 7.98
+ 32b L4x3@2 ab1x1@4/4 cub lloyd               round dE 10.03 ssim 0.351 psnr 16.56 dEBlur 8.22 | cd1 dE 9.88 ssim 0.349 psnr 16.48 dEBlur 8.15
+ 32b L4x3@2 ab1x1@4/4 lin uniform             round dE 10.61 ssim 0.348 psnr 16.19 dEBlur 8.89 | cd1 dE 10.27 ssim 0.345 psnr 16.25 dEBlur 8.59
+ 32b L3x3@3 ab1x1@2/3 lin lloyd               round dE 9.81 ssim 0.339 psnr 16.76 dEBlur 7.90 | cd1 dE 9.58 ssim 0.339 psnr 16.62 dEBlur 7.81
+ 32b L3x3@3 ab1x1@2/3 cub lloyd               round dE 9.81 ssim 0.335 psnr 16.77 dEBlur 7.91 | cd1 dE 9.58 ssim 0.336 psnr 16.62 dEBlur 7.81
+ 32b L3x3@3 ab1x1@2/3 lin uniform             round dE 9.76 ssim 0.337 psnr 16.76 dEBlur 7.86 | cd1 dE 9.55 ssim 0.339 psnr 16.58 dEBlur 7.79
+ 42b L4x3@3 ab1x1@3/3 lin lloyd               round dE 9.27 ssim 0.376 psnr 17.11 dEBlur 7.28 | cd1 dE 9.06 ssim 0.377 psnr 16.97 dEBlur 7.22
+ 42b L4x3@3 ab1x1@3/3 cub lloyd               round dE 9.30 ssim 0.373 psnr 17.11 dEBlur 7.32 | cd1 dE 9.09 ssim 0.378 psnr 16.95 dEBlur 7.26
+ 42b L4x3@3 ab1x1@3/3 lin uniform             round dE 9.20 ssim 0.379 psnr 17.11 dEBlur 7.24 | cd1 dE 9.03 ssim 0.379 psnr 16.99 dEBlur 7.16
+ 48b L4x3@3 ab1x1@6/6 lin lloyd               round dE 9.12 ssim 0.376 psnr 17.19 dEBlur 7.12 | cd1 dE 8.90 ssim 0.378 psnr 17.06 dEBlur 7.05
+ 48b L4x3@3 ab1x1@6/6 cub lloyd               round dE 9.15 ssim 0.373 psnr 17.19 dEBlur 7.16 | cd1 dE 8.94 ssim 0.378 psnr 17.03 dEBlur 7.09
+ 48b L4x3@3 ab1x1@6/6 lin uniform             round dE 9.13 ssim 0.379 psnr 17.16 dEBlur 7.16 | cd1 dE 8.95 ssim 0.380 psnr 17.03 dEBlur 7.08
+ 48b L4x3@3 ab2x1@3/3 lin lloyd               round dE 9.18 ssim 0.376 psnr 17.19 dEBlur 7.18 | cd1 dE 8.96 ssim 0.377 psnr 17.04 dEBlur 7.11
+ 48b L4x3@3 ab2x1@3/3 cub lloyd               round dE 9.18 ssim 0.373 psnr 17.19 dEBlur 7.19 | cd1 dE 8.97 ssim 0.376 psnr 17.03 dEBlur 7.12
+ 48b L4x3@3 ab2x1@3/3 lin uniform             round dE 9.12 ssim 0.379 psnr 17.19 dEBlur 7.14 | cd1 dE 8.93 ssim 0.379 psnr 17.08 dEBlur 7.04
+ 52b L4x3@3 ab2x2@2/2 lin lloyd               round dE 9.15 ssim 0.376 psnr 17.22 dEBlur 7.15 | cd1 dE 8.92 ssim 0.379 psnr 17.08 dEBlur 7.07
+ 52b L4x3@3 ab2x2@2/2 cub lloyd               round dE 9.18 ssim 0.373 psnr 17.21 dEBlur 7.20 | cd1 dE 8.98 ssim 0.377 psnr 17.03 dEBlur 7.14
+ 52b L4x3@3 ab2x2@2/2 lin uniform             round dE 9.17 ssim 0.379 psnr 17.13 dEBlur 7.22 | cd1 dE 8.98 ssim 0.381 psnr 17.04 dEBlur 7.11
+ 48b L5x4@2 ab1x1@4/4 lin lloyd               round dE 9.35 ssim 0.443 psnr 17.08 dEBlur 7.48 | cd1 dE 9.09 ssim 0.443 psnr 17.10 dEBlur 7.29
+ 48b L5x4@2 ab1x1@4/4 cub lloyd               round dE 9.46 ssim 0.436 psnr 17.00 dEBlur 7.64 | cd1 dE 9.29 ssim 0.429 psnr 16.97 dEBlur 7.53
+ 48b L5x4@2 ab1x1@4/4 lin uniform             round dE 9.85 ssim 0.428 psnr 16.66 dEBlur 8.12 | cd1 dE 9.56 ssim 0.429 psnr 16.76 dEBlur 7.86
+ 64b L4x3@4 ab2x2@2/2 lin lloyd               round dE 8.90 ssim 0.385 psnr 17.38 dEBlur 6.86 | cd1 dE 8.65 ssim 0.389 psnr 17.17 dEBlur 6.77
+ 64b L4x3@4 ab2x2@2/2 cub lloyd               round dE 8.90 ssim 0.385 psnr 17.38 dEBlur 6.87 | cd1 dE 8.66 ssim 0.390 psnr 17.18 dEBlur 6.78
+ 64b L4x3@4 ab2x2@2/2 lin uniform             round dE 8.97 ssim 0.384 psnr 17.29 dEBlur 6.97 | cd1 dE 8.75 ssim 0.386 psnr 17.12 dEBlur 6.88
+ 64b L5x4@3 ab1x1@2/2 lin lloyd               round dE 8.74 ssim 0.469 psnr 17.49 dEBlur 6.72 | cd1 dE 8.50 ssim 0.471 psnr 17.39 dEBlur 6.61
+ 64b L5x4@3 ab1x1@2/2 cub lloyd               round dE 8.73 ssim 0.473 psnr 17.50 dEBlur 6.71 | cd1 dE 8.54 ssim 0.472 psnr 17.38 dEBlur 6.66
+ 64b L5x4@3 ab1x1@2/2 lin uniform             round dE 8.81 ssim 0.474 psnr 17.36 dEBlur 6.87 | cd1 dE 8.63 ssim 0.468 psnr 17.28 dEBlur 6.80
+ 65b L5x3@3 ab2x2@2/3 lin lloyd               round dE 8.82 ssim 0.403 psnr 17.46 dEBlur 6.79 | cd1 dE 8.56 ssim 0.402 psnr 17.27 dEBlur 6.70
+ 65b L5x3@3 ab2x2@2/3 cub lloyd               round dE 8.87 ssim 0.399 psnr 17.44 dEBlur 6.86 | cd1 dE 8.61 ssim 0.405 psnr 17.25 dEBlur 6.78
+ 65b L5x3@3 ab2x2@2/3 lin uniform             round dE 8.85 ssim 0.406 psnr 17.44 dEBlur 6.83 | cd1 dE 8.61 ssim 0.405 psnr 17.30 dEBlur 6.74
+ 64b L6x4@2 ab2x2@2/2 lin lloyd               round dE 9.12 ssim 0.462 psnr 17.29 dEBlur 7.21 | cd1 dE 8.83 ssim 0.452 psnr 17.32 dEBlur 6.99
+ 64b L6x4@2 ab2x2@2/2 cub lloyd               round dE 9.25 ssim 0.447 psnr 17.20 dEBlur 7.35 | cd1 dE 9.06 ssim 0.446 psnr 17.15 dEBlur 7.29
+ 64b L6x4@2 ab2x2@2/2 lin uniform             round dE 9.66 ssim 0.448 psnr 16.83 dEBlur 7.94 | cd1 dE 9.33 ssim 0.439 psnr 16.91 dEBlur 7.64
+ 80b L5x4@3 ab2x2@2/3 lin lloyd               round dE 8.31 ssim 0.469 psnr 17.84 dEBlur 6.25 | cd1 dE 8.05 ssim 0.469 psnr 17.72 dEBlur 6.13
+ 80b L5x4@3 ab2x2@2/3 cub lloyd               round dE 8.30 ssim 0.473 psnr 17.85 dEBlur 6.24 | cd1 dE 8.11 ssim 0.470 psnr 17.70 dEBlur 6.20
+ 80b L5x4@3 ab2x2@2/3 lin uniform             round dE 8.34 ssim 0.474 psnr 17.81 dEBlur 6.31 | cd1 dE 8.12 ssim 0.469 psnr 17.68 dEBlur 6.24
+ 96b L6x4@3 ab2x2@3/3 lin lloyd               round dE 7.96 ssim 0.496 psnr 18.05 dEBlur 5.90 | cd1 dE 7.72 ssim 0.485 psnr 17.92 dEBlur 5.79
+ 96b L6x4@3 ab2x2@3/3 cub lloyd               round dE 8.03 ssim 0.494 psnr 18.03 dEBlur 5.97 | cd1 dE 7.84 ssim 0.487 psnr 17.89 dEBlur 5.91
+ 96b L6x4@3 ab2x2@3/3 lin uniform             round dE 8.01 ssim 0.497 psnr 18.03 dEBlur 5.95 | cd1 dE 7.78 ssim 0.491 psnr 17.91 dEBlur 5.86
+ 96b L6x4@3 ab3x2@2/2 lin lloyd               round dE 8.15 ssim 0.496 psnr 17.94 dEBlur 6.10 | cd1 dE 7.92 ssim 0.485 psnr 17.84 dEBlur 6.01
+ 96b L6x4@3 ab3x2@2/2 cub lloyd               round dE 8.22 ssim 0.494 psnr 17.90 dEBlur 6.18 | cd1 dE 8.04 ssim 0.488 psnr 17.79 dEBlur 6.14
+ 96b L6x4@3 ab3x2@2/2 lin uniform             round dE 8.25 ssim 0.497 psnr 17.85 dEBlur 6.23 | cd1 dE 7.99 ssim 0.492 psnr 17.79 dEBlur 6.10
+ 94b L7x5@2 ab3x2@2/2 lin lloyd               round dE 8.49 ssim 0.529 psnr 17.80 dEBlur 6.60 | cd1 dE 8.23 ssim 0.521 psnr 17.85 dEBlur 6.37
+ 94b L7x5@2 ab3x2@2/2 cub lloyd               round dE 8.66 ssim 0.511 psnr 17.70 dEBlur 6.79 | cd1 dE 8.49 ssim 0.516 psnr 17.69 dEBlur 6.71
+ 94b L7x5@2 ab3x2@2/2 lin uniform             round dE 9.15 ssim 0.506 psnr 17.29 dEBlur 7.46 | cd1 dE 8.73 ssim 0.497 psnr 17.45 dEBlur 7.02
+112b L8x6@2 ab2x2@2/2 lin lloyd               round dE 8.12 ssim 0.584 psnr 18.07 dEBlur 6.31 | cd1 dE 7.87 ssim 0.581 psnr 18.09 dEBlur 6.13
+112b L8x6@2 ab2x2@2/2 cub lloyd               round dE 8.35 ssim 0.568 psnr 17.90 dEBlur 6.61 | cd1 dE 8.19 ssim 0.564 psnr 17.87 dEBlur 6.51
+112b L8x6@2 ab2x2@2/2 lin uniform             round dE 8.74 ssim 0.561 psnr 17.56 dEBlur 7.15 | cd1 dE 8.38 ssim 0.554 psnr 17.72 dEBlur 6.77
+126b L6x4@4 ab3x2@2/3 lin lloyd               round dE 7.72 ssim 0.509 psnr 18.23 dEBlur 5.58 | cd1 dE 7.48 ssim 0.507 psnr 18.06 dEBlur 5.53
+126b L6x4@4 ab3x2@2/3 cub lloyd               round dE 7.70 ssim 0.512 psnr 18.25 dEBlur 5.57 | cd1 dE 7.49 ssim 0.507 psnr 18.05 dEBlur 5.52
+126b L6x4@4 ab3x2@2/3 lin uniform             round dE 7.80 ssim 0.508 psnr 18.21 dEBlur 5.65 | cd1 dE 7.55 ssim 0.506 psnr 18.03 dEBlur 5.60
+126b L8x6@2 ab3x2@2/3 lin lloyd               round dE 7.91 ssim 0.584 psnr 18.22 dEBlur 6.09 | cd1 dE 7.66 ssim 0.581 psnr 18.24 dEBlur 5.91
+126b L8x6@2 ab3x2@2/3 cub lloyd               round dE 8.17 ssim 0.568 psnr 18.05 dEBlur 6.42 | cd1 dE 8.00 ssim 0.564 psnr 18.02 dEBlur 6.32
+126b L8x6@2 ab3x2@2/3 lin uniform             round dE 8.57 ssim 0.561 psnr 17.71 dEBlur 6.95 | cd1 dE 8.18 ssim 0.556 psnr 17.87 dEBlur 6.56
+129b L7x5@3 ab2x2@3/3 lin lloyd               round dE 7.35 ssim 0.570 psnr 18.61 dEBlur 5.26 | cd1 dE 7.13 ssim 0.565 psnr 18.48 dEBlur 5.19
+129b L7x5@3 ab2x2@3/3 cub lloyd               round dE 7.40 ssim 0.570 psnr 18.60 dEBlur 5.33 | cd1 dE 7.21 ssim 0.563 psnr 18.47 dEBlur 5.27
+129b L7x5@3 ab2x2@3/3 lin uniform             round dE 7.42 ssim 0.576 psnr 18.56 dEBlur 5.33 | cd1 dE 7.21 ssim 0.567 psnr 18.45 dEBlur 5.26
+126b L6x5@3 ab3x2@3/3 lin lloyd               round dE 7.50 ssim 0.535 psnr 18.46 dEBlur 5.42 | cd1 dE 7.27 ssim 0.532 psnr 18.36 dEBlur 5.32
+126b L6x5@3 ab3x2@3/3 cub lloyd               round dE 7.57 ssim 0.534 psnr 18.42 dEBlur 5.51 | cd1 dE 7.37 ssim 0.526 psnr 18.32 dEBlur 5.42
+126b L6x5@3 ab3x2@3/3 lin uniform             round dE 7.59 ssim 0.538 psnr 18.44 dEBlur 5.49 | cd1 dE 7.36 ssim 0.531 psnr 18.33 dEBlur 5.40
+ 20b DC@2+L3x2Δ@2 ab@3/3 lin lloyd            round dE 11.29 ssim 0.250 psnr 15.79 dEBlur 9.55 | cd1 dE 10.65 ssim 0.251 psnr 16.02 dEBlur 8.87
+ 20b DC@4+L3x2Δ@2 ab@2/2 lin lloyd            round dE 10.97 ssim 0.252 psnr 16.00 dEBlur 9.16 | cd1 dE 10.64 ssim 0.261 psnr 15.99 dEBlur 8.89
+ 32b DC@4+L4x3Δ@2 ab@2/2 lin lloyd            round dE 10.01 ssim 0.356 psnr 16.57 dEBlur 8.19 | cd1 dE 9.61 ssim 0.355 psnr 16.65 dEBlur 7.80
+ 40b DC@4+L4x3Δ@2 ab@6/6 lin lloyd            round dE 9.71 ssim 0.356 psnr 16.76 dEBlur 7.86 | cd1 dE 9.30 ssim 0.355 psnr 16.85 dEBlur 7.46
+ 60b DC@4+L6x4Δ@2 ab@4/4 lin lloyd            round dE 8.93 ssim 0.457 psnr 17.36 dEBlur 7.00 | cd1 dE 8.61 ssim 0.452 psnr 17.39 dEBlur 6.72
+
+real	0m26.072s
+user	0m27.136s
+sys	0m2.799s

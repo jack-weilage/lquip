@@ -1,0 +1,1 @@
+product sigmaY 0.85 sigmaT 0.6 div 2: N4: dE 9.917 (4.1+1.3 chars = 14.3 B with two attributes) | N9: dE 8.182 (9.2+3.3 chars = 21.5 B with two attributes) | N16: dE 7.220 (17.1+4.5 chars = 30.6 B with two attributes) | N25: dE 6.610 (24.1+5.9 chars = 39.0 B with two attributes) | 142s

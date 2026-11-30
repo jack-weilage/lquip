@@ -1,0 +1,32 @@
+# inline style, ttf data: (CPU 6x)
+   blank>FINAL [gap 100ms; faces at raf0/raf1: loading/loaded; end state ok]
+   blank>FINAL [gap 150ms; faces at raf0/raf1: loading/loaded; end state ok]
+   blank>FINAL [gap 167ms; faces at raf0/raf1: loading/loaded; end state ok]
+# inline style, woff2 data: (CPU 6x)
+   blank>FINAL [gap 133ms; faces at raf0/raf1: loading/loaded; end state ok]
+   blank>FINAL [gap 100ms; faces at raf0/raf1: loading/loaded; end state ok]
+   FINAL [gap 0ms; faces at raf0/raf1: loaded/loaded; end state ok]
+# external css, woff2 data: (CPU 6x)
+   blank>FINAL [gap 133ms; faces at raf0/raf1: loading/loaded; end state ok]
+   blank>FINAL [gap 83ms; faces at raf0/raf1: loading/loaded; end state ok]
+   blank>FINAL [gap 150ms; faces at raf0/raf1: loading/loaded; end state ok]
+# external css 200ms late, woff2 data: (CPU 6x)
+   blank>FINAL [gap 133ms; faces at raf0/raf1: unloaded/loaded; end state ok]
+   blank>FINAL [gap 200ms; faces at raf0/raf1: unloaded/loaded; end state ok]
+   blank>FINAL [gap 117ms; faces at raf0/raf1: unloaded/loaded; end state ok]
+# inline, woff2 data:, font-display:swap (CPU 6x)
+   FALLBACK-TEXT>FINAL [gap 117ms; faces at raf0/raf1: loading/loaded; end state ok]
+   FALLBACK-TEXT>FINAL [gap 100ms; faces at raf0/raf1: loading/loaded; end state ok]
+   FALLBACK-TEXT>FINAL [gap 100ms; faces at raf0/raf1: loading/loaded; end state ok]
+# inline, woff2 data:, font-display:optional (CPU 6x)
+   FALLBACK-TEXT>FALLBACK-TEXT [gap -ms; faces at raf0/raf1: loading/loaded; end state WRONG(0/0/200)]
+   FALLBACK-TEXT>FALLBACK-TEXT [gap -ms; faces at raf0/raf1: loading/loaded; end state WRONG(0/0/200)]
+   FALLBACK-TEXT>FALLBACK-TEXT [gap -ms; faces at raf0/raf1: loading/loaded; end state WRONG(0/0/200)]
+# CONTROL http font 300ms (default display) (CPU 6x)
+   blank>FINAL [gap 433ms; faces at raf0/raf1: loading/loading; end state ok]
+   blank>FINAL [gap 400ms; faces at raf0/raf1: loading/loading; end state ok]
+   blank>FINAL [gap 383ms; faces at raf0/raf1: loading/loading; end state ok]
+# CONTROL http font 300ms, font-display:swap (CPU 6x)
+   FALLBACK-TEXT>FINAL [gap 367ms; faces at raf0/raf1: loading/loading; end state ok]
+   FALLBACK-TEXT>FINAL [gap 383ms; faces at raf0/raf1: loading/loading; end state ok]
+   FALLBACK-TEXT>FINAL [gap 433ms; faces at raf0/raf1: loading/loading; end state ok]

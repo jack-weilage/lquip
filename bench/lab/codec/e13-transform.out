@@ -1,0 +1,44 @@
+pca-16     16b cd1   | dE 10.43 ssim 0.315 psnr 16.18 dEBlur 8.68
+pcag-16    16b cd1   | dE 10.49 ssim 0.329 psnr 16.10 dEBlur 8.73
+dct-16     16b cd1   | dE 10.53 ssim 0.299 psnr 16.06 dEBlur 8.79
+dctg-16    16b cd1   | dE 10.63 ssim 0.310 psnr 16.10 dEBlur 8.82
+pca-20     20b cd1   | dE 10.03 ssim 0.340 psnr 16.43 dEBlur 8.26
+pcag-20    20b cd1   | dE 9.87 ssim 0.338 psnr 16.48 dEBlur 8.07
+dct-20     20b cd1   | dE 10.19 ssim 0.321 psnr 16.29 dEBlur 8.43
+dctg-20    20b cd1   | dE 10.09 ssim 0.317 psnr 16.30 dEBlur 8.31
+pca-24     24b cd1   | dE 9.65 ssim 0.354 psnr 16.64 dEBlur 7.82
+pcag-24    24b cd1   | dE 9.53 ssim 0.364 psnr 16.67 dEBlur 7.72
+dct-24     24b cd1   | dE 9.85 ssim 0.341 psnr 16.50 dEBlur 8.06
+dctg-24    24b cd1   | dE 9.74 ssim 0.344 psnr 16.58 dEBlur 7.92
+pca-32     32b cd1   | dE 9.05 ssim 0.394 psnr 17.04 dEBlur 7.16
+pcag-32    32b cd1   | dE 8.95 ssim 0.401 psnr 17.11 dEBlur 7.05
+dct-32     32b cd1   | dE 9.16 ssim 0.386 psnr 16.98 dEBlur 7.30
+dctg-32    32b cd1   | dE 9.10 ssim 0.374 psnr 16.96 dEBlur 7.23
+pca-40     40b cd1   | dE 8.61 ssim 0.424 psnr 17.35 dEBlur 6.70
+pcag-40    40b cd1   | dE 8.48 ssim 0.424 psnr 17.37 dEBlur 6.58
+dct-40     40b cd1   | dE 8.73 ssim 0.409 psnr 17.25 dEBlur 6.85
+dctg-40    40b cd1   | dE 8.57 ssim 0.411 psnr 17.36 dEBlur 6.65
+pca-48     48b cd1   | dE 8.34 ssim 0.462 psnr 17.56 dEBlur 6.44
+pcag-48    48b cd1   | dE 8.21 ssim 0.467 psnr 17.61 dEBlur 6.28
+dct-48     48b cd1   | dE 8.38 ssim 0.432 psnr 17.51 dEBlur 6.47
+dctg-48    48b cd1   | dE 8.32 ssim 0.436 psnr 17.55 dEBlur 6.38
+pca-64     64b cd1   | dE 7.77 ssim 0.509 psnr 18.02 dEBlur 5.83
+pcag-64    64b cd1   | dE 7.60 ssim 0.504 psnr 18.05 dEBlur 5.66
+dct-64     64b cd1   | dE 7.87 ssim 0.489 psnr 17.89 dEBlur 5.97
+dctg-64    64b cd1   | dE 7.71 ssim 0.487 psnr 18.01 dEBlur 5.75
+pca-80     80b cd1   | dE 7.38 ssim 0.553 psnr 18.31 dEBlur 5.44
+pcag-80    80b cd1   | dE 7.27 ssim 0.558 psnr 18.40 dEBlur 5.31
+dct-80     80b cd1   | dE 7.50 ssim 0.516 psnr 18.22 dEBlur 5.55
+dctg-80    80b cd1   | dE 7.40 ssim 0.523 psnr 18.24 dEBlur 5.43
+pca-96     96b cd1   | dE 7.07 ssim 0.584 psnr 18.59 dEBlur 5.11
+pcag-96    96b cd1   | dE 6.96 ssim 0.587 psnr 18.62 dEBlur 4.99
+dct-96     96b cd1   | dE 7.21 ssim 0.560 psnr 18.51 dEBlur 5.22
+dctg-96    96b cd1   | dE 7.12 ssim 0.563 psnr 18.51 dEBlur 5.12
+pca-128   128b cd1   | dE 6.60 ssim 0.627 psnr 18.98 dEBlur 4.68
+pcag-128  128b cd1   | dE 6.51 ssim 0.631 psnr 19.05 dEBlur 4.56
+dct-128   128b cd1   | dE 6.71 ssim 0.602 psnr 18.90 dEBlur 4.73
+dctg-128  128b cd1   | dE 6.62 ssim 0.602 psnr 18.93 dEBlur 4.60
+
+real	0m11.027s
+user	0m11.006s
+sys	0m0.828s

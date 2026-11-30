@@ -1,0 +1,5 @@
+s96-n8x6 renderer="blobs";pool=4x3;weight=24;Ry=2;nodes=[4,3] dE 9.022 ssim 0.306 chroma 2.21 sat 0.93 | 96 bits, 33 comps (21 chroma) 34.0 B
+s96-n8x6 renderer="blobs";pool=4x3;weight=24;Ry=2;nodes=[5,4] dE 8.189 ssim 0.383 chroma 2.15 sat 0.91 | 96 bits, 37 comps (19 chroma) 34.0 B
+s96-n8x6 renderer="blobs";pool=4x3;weight=24;Ry=2;nodes=[6,5] dE 7.752 ssim 0.438 chroma 2.14 sat 0.91 | 96 bits, 39 comps (17 chroma) 34.0 B
+s96-n8x6 renderer="blobs";pool=4x3;weight=24;Ry=2;nodes=[8,6] dE 7.546 ssim 0.469 chroma 2.16 sat 0.92 | 96 bits, 40 comps (16 chroma) 34.0 B
+s96-n8x6 renderer="blobs";pool=4x3;weight=60;Ry=2;nodes=[6,5] dE 8.103 ssim 0.399 chroma 2.10 sat 0.93 | 96 bits, 37 comps (22 chroma) 34.0 B

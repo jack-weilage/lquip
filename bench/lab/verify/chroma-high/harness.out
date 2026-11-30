@@ -1,0 +1,8 @@
+lab-chromahi-s103-n10x7-p4x3-w16: dE 7.18  ssim 0.512  psnr 18.25  dEBlur 5.21  | 36.0 B/img (max 36) | css 9734B raw / 2146B br | 48 images
+lab-chromahi-s103-n10x7-p4x3-w16: dE 9.31  ssim 0.458  psnr 16.53  dEBlur 6.59  | 35.9 B/img (max 36) | css 9734B raw / 2146B br | 50 images
+lab-chromahi-s149-n12x8-p4x3-w16: dE 6.47  ssim 0.597  psnr 18.86  dEBlur 4.52  | 51.0 B/img (max 51) | css 13276B raw / 2741B br | 48 images
+lab-chromahi-s149-n12x8-p4x3-w16: dE 8.40  ssim 0.547  psnr 17.16  dEBlur 5.65  | 50.9 B/img (max 51) | css 13276B raw / 2741B br | 50 images
+lab-chromahi-f265-n12x8-p4x3-w16: dE 5.61  ssim 0.698  psnr 19.69  dEBlur 3.74  | 92.8 B/img (max 93) | css 19240B raw / 3733B br | 48 images
+lab-chromahi-f265-n12x8-p4x3-w16: dE 7.24  ssim 0.661  psnr 17.99  dEBlur 4.54  | 92.9 B/img (max 93) | css 19240B raw / 3733B br | 50 images
+lab-chromahi-f265-n12x8-p5x4-w24: dE 5.74  ssim 0.669  psnr 19.63  dEBlur 3.81  | 92.8 B/img (max 93) | css 19885B raw / 3776B br | 48 images
+lab-chromahi-f265-n12x8-p5x4-w24: dE 7.46  ssim 0.633  psnr 17.90  dEBlur 4.70  | 92.7 B/img (max 93) | css 19885B raw / 3776B br | 50 images

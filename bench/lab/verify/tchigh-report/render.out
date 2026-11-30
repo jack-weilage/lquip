@@ -1,0 +1,20 @@
+s96-n8x6           node colours (filter off): edge mean 0.233 max 1.00 | random mean 0.328 max 1.00 | corpus mean 0.376 max 1.00 | holdout mean 0.375 max 0.99
+s96-n8x6           full render vs model:      edge x22 mean 0.865 max 11.8 >4: 2.036% | random x64 mean 1.130 max 13.6 >4: 3.311% | corpus x48 mean 0.999 max 11.9 >4: 1.713% | holdout x50 mean 1.195 max 13.8 >4: 3.356%
+s103-n10x7         node colours (filter off): edge mean 0.241 max 1.01 | random mean 0.337 max 1.02 | corpus mean 0.377 max 1.01 | holdout mean 0.379 max 1.01
+s103-n10x7         full render vs model:      edge x23 mean 0.965 max 13.3 >4: 3.218% | random x64 mean 1.191 max 12.9 >4: 4.005% | corpus x48 mean 1.035 max 12.5 >4: 1.951% | holdout x50 mean 1.258 max 14.4 >4: 3.638%
+s129-n10x7         node colours (filter off): edge mean 0.239 max 1.01 | random mean 0.323 max 1.12 | corpus mean 0.378 max 0.99 | holdout mean 0.369 max 1.02
+s129-n10x7         full render vs model:      edge x33 mean 1.059 max 14.2 >4: 3.990% | random x64 mean 1.366 max 16.0 >4: 5.501% | corpus x48 mean 1.098 max 11.2 >4: 2.491% | holdout x50 mean 1.366 max 14.8 >4: 4.586%
+s149-n12x8         node colours (filter off): edge mean 0.236 max 1.10 | random mean 0.339 max 1.03 | corpus mean 0.388 max 1.03 | holdout mean 0.384 max 1.02
+s149-n12x8         full render vs model:      edge x36 mean 1.035 max 18.4 >4: 3.357% | random x64 mean 1.297 max 16.7 >4: 4.177% | corpus x48 mean 1.001 max 12.9 >4: 1.721% | holdout x50 mean 1.264 max 14.5 >4: 3.657%
+s149-n12x8-blobs   full render vs model:      edge x36 mean 0.567 max 6.4 >4: 0.032% | random x64 mean 0.731 max 5.9 >4: 0.010% | corpus x48 mean 0.795 max 6.1 >4: 0.022% | holdout x50 mean 0.795 max 6.3 >4: 0.023%
+f199-n12x8         node colours (filter off): edge mean 0.233 max 1.07 | random mean 0.331 max 1.02 | corpus mean 0.375 max 1.02 | holdout mean 0.369 max 1.00
+f199-n12x8         full render vs model:      edge x53 mean 1.082 max 13.1 >4: 3.524% | random x64 mean 1.414 max 16.1 >4: 5.745% | corpus x48 mean 1.088 max 13.4 >4: 2.259% | holdout x50 mean 1.378 max 16.4 >4: 4.619%
+f265-n12x8         node colours (filter off): edge mean 0.225 max 1.02 | random mean 0.312 max 1.02 | corpus mean 0.372 max 1.00 | holdout mean 0.358 max 1.02
+f265-n12x8         full render vs model:      edge x72 mean 1.321 max 16.9 >4: 5.588% | random x64 mean 1.549 max 17.4 >4: 7.000% | corpus x48 mean 1.160 max 15.1 >4: 2.667% | holdout x50 mean 1.434 max 15.6 >4: 5.226%
+pcm126-n8x6-q4     node colours (filter off): edge mean 0.232 max 0.99 | random mean 0.353 max 0.99 | corpus mean 0.353 max 0.99 | holdout mean 0.334 max 0.99
+pcm126-n8x6-q4     full render vs model:      edge x33 mean 0.346 max 4.6 >4: 0.001% | random x64 mean 0.850 max 11.7 >4: 1.555% | corpus x48 mean 1.143 max 13.3 >4: 2.471% | holdout x50 mean 1.346 max 14.2 >4: 4.429%
+pcm170-n10x7-q4    node colours (filter off): edge mean 0.230 max 1.02 | random mean 0.350 max 1.01 | corpus mean 0.355 max 0.99 | holdout mean 0.342 max 1.00
+pcm170-n10x7-q4    full render vs model:      edge x52 mean 0.344 max 5.8 >4: 0.024% | random x64 mean 0.893 max 11.2 >4: 1.719% | corpus x48 mean 1.315 max 13.5 >4: 3.941% | holdout x50 mean 1.589 max 16.3 >4: 6.845%
+pcm211-n10x7-q6    node colours (filter off): edge mean 0.232 max 0.98 | random mean 0.361 max 1.00 | corpus mean 0.355 max 1.02 | holdout mean 0.333 max 0.99
+pcm211-n10x7-q6    full render vs model:      edge x70 mean 0.361 max 4.4 >4: 0.001% | random x64 mean 0.918 max 12.2 >4: 1.740% | corpus x48 mean 1.292 max 13.3 >4: 4.001% | holdout x50 mean 1.552 max 16.4 >4: 6.523%
+exit 0

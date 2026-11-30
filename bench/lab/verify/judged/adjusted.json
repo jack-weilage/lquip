@@ -1,0 +1,338 @@
+{
+ "offsets": {
+  "round1-high": -0.4559954280964238,
+  "round1-low": 1.6868869492934302,
+  "round2-large": -1.0580112219451352,
+  "round2-small": 0.5401704073150448,
+  "round3-all": -0.7130507065669162
+ },
+ "methods": {
+  "baseline": {
+   "adjusted": -0.44,
+   "judges": 2,
+   "byLineup": {
+    "round1-low": 1.25
+   }
+  },
+  "lab-carriers-blob4x3": {
+   "adjusted": 5.61,
+   "judges": 5,
+   "byLineup": {
+    "round2-small": 6.5,
+    "round3-all": 4.67
+   }
+  },
+  "lab-chroma-d16-cfl-w12": {
+   "adjusted": 2.71,
+   "judges": 2,
+   "byLineup": {
+    "round2-small": 3.25
+   }
+  },
+  "lab-chromahi-f265-n12x8-p4x3-w16": {
+   "adjusted": 7.06,
+   "judges": 2,
+   "byLineup": {
+    "round2-large": 6.0
+   }
+  },
+  "lab-chromahi-f265-n12x8-p5x4-w24": {
+   "adjusted": 8.57,
+   "judges": 5,
+   "byLineup": {
+    "round2-large": 7.75,
+    "round3-all": 7.7
+   }
+  },
+  "lab-chromahi-s103-n10x7-p4x3-w16": {
+   "adjusted": 5.46,
+   "judges": 2,
+   "byLineup": {
+    "round2-small": 6.0
+   }
+  },
+  "lab-chromahi-s149-n12x8-p4x3-w16": {
+   "adjusted": 6.31,
+   "judges": 2,
+   "byLineup": {
+    "round2-large": 5.25
+   }
+  },
+  "lab-colour-d16-w24": {
+   "adjusted": 2.96,
+   "judges": 2,
+   "byLineup": {
+    "round2-small": 3.5
+   }
+  },
+  "lab-colour-f199-blobs": {
+   "adjusted": 8.38,
+   "judges": 3,
+   "byLineup": {
+    "round3-all": 7.67
+   }
+  },
+  "lab-colour-f265-blobs-w24": {
+   "adjusted": 9.15,
+   "judges": 3,
+   "byLineup": {
+    "round3-all": 8.43
+   }
+  },
+  "lab-colour-s103-blobs-w16": {
+   "adjusted": 6.31,
+   "judges": 5,
+   "byLineup": {
+    "round2-small": 6.0,
+    "round3-all": 6.17
+   }
+  },
+  "lab-colour-s129-blobs": {
+   "adjusted": 7.48,
+   "judges": 3,
+   "byLineup": {
+    "round3-all": 6.77
+   }
+  },
+  "lab-colour-s149-blobs-w16": {
+   "adjusted": 7.35,
+   "judges": 5,
+   "byLineup": {
+    "round2-large": 5.5,
+    "round3-all": 7.17
+   }
+  },
+  "lab-colour-s149-blobs-w40": {
+   "adjusted": 5.56,
+   "judges": 2,
+   "byLineup": {
+    "round2-large": 4.5
+   }
+  },
+  "lab-colour-s149-cells-w40": {
+   "adjusted": 5.31,
+   "judges": 2,
+   "byLineup": {
+    "round2-large": 4.25
+   }
+  },
+  "lab-colour-s96-n6x5-blobs": {
+   "adjusted": 5.98,
+   "judges": 3,
+   "byLineup": {
+    "round3-all": 5.27
+   }
+  },
+  "lab-critic-prog-p16-l15-f19": {
+   "adjusted": 2.06,
+   "judges": 2,
+   "byLineup": {
+    "round1-low": 3.75
+   }
+  },
+  "lab-enc20-cast": {
+   "adjusted": 0.56,
+   "judges": 2,
+   "byLineup": {
+    "round1-low": 2.25
+   }
+  },
+  "lab-font2-n12": {
+   "adjusted": 6.31,
+   "judges": 2,
+   "byLineup": {
+    "round1-low": 8.0
+   }
+  },
+  "lab-font2-n14": {
+   "adjusted": 6.39,
+   "judges": 4,
+   "byLineup": {
+    "round1-low": 8.25,
+    "round2-small": 6.75
+   }
+  },
+  "lab-font2-n24": {
+   "adjusted": 6.28,
+   "judges": 7,
+   "byLineup": {
+    "round1-high": 7.25,
+    "round2-small": 8.0,
+    "round3-all": 3.83
+   }
+  },
+  "lab-font2-n48": {
+   "adjusted": 7.01,
+   "judges": 4,
+   "byLineup": {
+    "round1-high": 6.5,
+    "round2-large": 6.0
+   }
+  },
+  "lab-font2-n6": {
+   "adjusted": 4.31,
+   "judges": 2,
+   "byLineup": {
+    "round1-low": 6.0
+   }
+  },
+  "lab-font2-n96": {
+   "adjusted": 5.76,
+   "judges": 4,
+   "byLineup": {
+    "round1-high": 5.75,
+    "round2-large": 4.25
+   }
+  },
+  "lab-newcss-fngrid-4x3": {
+   "adjusted": 2.71,
+   "judges": 2,
+   "byLineup": {
+    "round2-small": 3.25
+   }
+  },
+  "lab-newcss-fngrid-6x4": {
+   "adjusted": 2.56,
+   "judges": 2,
+   "byLineup": {
+    "round2-large": 1.5
+   }
+  },
+  "lab-priorart-lumagrid-12x8-227b": {
+   "adjusted": 2.96,
+   "judges": 2,
+   "byLineup": {
+    "round1-high": 2.5
+   }
+  },
+  "lab-priorart-lumagrid-4x3-attr": {
+   "adjusted": 1.81,
+   "judges": 2,
+   "byLineup": {
+    "round1-low": 3.5
+   }
+  },
+  "lab-priorart-lumagrid-5x4-51b": {
+   "adjusted": 2.21,
+   "judges": 2,
+   "byLineup": {
+    "round1-high": 1.75
+   }
+  },
+  "lab-priorart-lumagrid-6x4-84b": {
+   "adjusted": 1.96,
+   "judges": 2,
+   "byLineup": {
+    "round1-high": 1.5
+   }
+  },
+  "lab-priorart-lumagrid-8x6-180b": {
+   "adjusted": 4.96,
+   "judges": 2,
+   "byLineup": {
+    "round1-high": 4.5
+   }
+  },
+  "lab-priorart-ref-datauri-webp-16": {
+   "adjusted": 8.38,
+   "judges": 4,
+   "byLineup": {
+    "round1-high": 8.0,
+    "round2-large": 7.25
+   }
+  },
+  "lab-tchigh-f199-n12x8": {
+   "adjusted": 4.21,
+   "judges": 2,
+   "byLineup": {
+    "round1-high": 3.75
+   }
+  },
+  "lab-tchigh-f265-n12x8": {
+   "adjusted": 5.51,
+   "judges": 4,
+   "byLineup": {
+    "round1-high": 4.25,
+    "round2-large": 5.25
+   }
+  },
+  "lab-tchigh-pcm170-n10x7-q4": {
+   "adjusted": 3.96,
+   "judges": 2,
+   "byLineup": {
+    "round1-high": 3.5
+   }
+  },
+  "lab-tchigh-s103-n10x7": {
+   "adjusted": 4.32,
+   "judges": 7,
+   "byLineup": {
+    "round1-high": 3.0,
+    "round2-small": 4.75,
+    "round3-all": 4.27
+   }
+  },
+  "lab-tchigh-s149-n12x8": {
+   "adjusted": 4.76,
+   "judges": 4,
+   "byLineup": {
+    "round1-high": 4.0,
+    "round2-large": 4.0
+   }
+  },
+  "lab-tchigh-s149-n12x8-blobs": {
+   "adjusted": 3.71,
+   "judges": 2,
+   "byLineup": {
+    "round1-high": 3.25
+   }
+  },
+  "lab-tclow-dct-d10": {
+   "adjusted": 2.31,
+   "judges": 2,
+   "byLineup": {
+    "round1-low": 4.0
+   }
+  },
+  "lab-tclow-dct-d16": {
+   "adjusted": 3.17,
+   "judges": 7,
+   "byLineup": {
+    "round1-low": 4.75,
+    "round2-small": 3.25,
+    "round3-all": 2.83
+   }
+  },
+  "lab-tclow-dct-d8": {
+   "adjusted": 2.31,
+   "judges": 2,
+   "byLineup": {
+    "round1-low": 4.0
+   }
+  },
+  "lab-tclow-sep-d6": {
+   "adjusted": 1.56,
+   "judges": 2,
+   "byLineup": {
+    "round1-low": 3.25
+   }
+  },
+  "oracle-grid-4x3": {
+   "adjusted": 4.88,
+   "judges": 7,
+   "byLineup": {
+    "round1-low": 6.5,
+    "round2-small": 5.5,
+    "round3-all": 4.17
+   }
+  },
+  "oracle-grid-8x6": {
+   "adjusted": 7.88,
+   "judges": 4,
+   "byLineup": {
+    "round1-high": 7.5,
+    "round2-large": 6.75
+   }
+  }
+ }
+}

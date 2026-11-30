@@ -1,0 +1,10 @@
+20b cross f(x) 3@3 + g(y) 2@3 + ab@2/3 | round dE 11.18 ssim 0.238 psnr 15.96 dEBlur 9.32 | joint dE 10.84 ssim 0.245 psnr 15.91 dEBlur 9.08
+20b cross f(x) 4@2 + g(y) 3@2 + ab@3/3 | round dE 11.34 ssim 0.289 psnr 15.76 dEBlur 9.60 | joint dE 10.63 ssim 0.296 psnr 16.04 dEBlur 8.90
+23b cross f(x) 4@3 + g(y) 3@2 + ab@2/3 | round dE 10.93 ssim 0.297 psnr 16.06 dEBlur 9.10 | joint dE 10.30 ssim 0.304 psnr 16.18 dEBlur 8.55
+25b cross f(x) 4@3 + g(y) 3@3 + ab@2/2 | round dE 10.55 ssim 0.305 psnr 16.32 dEBlur 8.67 | joint dE 10.17 ssim 0.314 psnr 16.29 dEBlur 8.40
+32b cross f(x) 5@3 + g(y) 3@3 + ab@4/4 | round dE 10.19 ssim 0.314 psnr 16.54 dEBlur 8.30 | joint dE 9.84 ssim 0.327 psnr 16.46 dEBlur 8.04
+32b cross f(x) 6@3 + g(y) 4@2 + ab@3/3 | round dE 10.28 ssim 0.349 psnr 16.49 dEBlur 8.41 | joint dE 9.93 ssim 0.348 psnr 16.55 dEBlur 8.09
+32b cross f(x) 6@3 + g(y) 4@3 + ab@1/1 | round dE 10.28 ssim 0.361 psnr 16.54 dEBlur 8.35 | joint dE 9.97 ssim 0.369 psnr 16.48 dEBlur 8.14
+44b cross f(x) 6@4 + g(y) 4@3 + ab@4/4 | round dE 9.66 ssim 0.368 psnr 16.89 dEBlur 7.67 | joint dE 9.37 ssim 0.370 psnr 16.84 dEBlur 7.50
+48b cross f(x) 8@3 + g(y) 6@3 + ab@3/3 | round dE 9.54 ssim 0.413 psnr 16.96 dEBlur 7.65 | joint dE 9.23 ssim 0.416 psnr 16.94 dEBlur 7.43
+58b cross f(x) 8@4 + g(y) 6@3 + ab@4/4 | round dE 9.35 ssim 0.418 psnr 17.10 dEBlur 7.40 | joint dE 9.00 ssim 0.420 psnr 17.00 dEBlur 7.19

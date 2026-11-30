@@ -1,0 +1,476 @@
+{
+	"id": "lab-font2-n96",
+	"corpus": "holdout",
+	"description": "font-as-decoder v2 (wrapper + ::before text in a constant COLRv0 WOFF2 font, data: URL): 1 ASCII char = one 3x2-cell patch from a 90-entry codebook (shared 64-colour palette, one font for all tiers), ~96 chars, fixed-size layout scaled with cqw, blur 0.85 cell + SVG alpha-key; ICM encoder on dE",
+	"element": "div",
+	"oracle": false,
+	"bitsPerImage": 623,
+	"css": {
+		"raw": 3895,
+		"gzip": 2199,
+		"brotli": 1923
+	},
+	"encodeMsPerImage": 376.40826193999965,
+	"images": 50,
+	"aggregate": {
+		"psnr": 19.638371798461755,
+		"dE": 5.488602903686431,
+		"ssim": 0.8241992934367367,
+		"dEBlur": 3.6840110317131063,
+		"bytesMean": 106.88,
+		"bytesMax": 116
+	},
+	"perImage": [
+		{
+			"name": "coco-000139",
+			"bytes": 104,
+			"payload": "j=\"gcgmgggg63ZKSgSmbSgCSYKqggggK'gccqhnt3`9,!DmttnDG),%=HG?HgG.1E%^GE6@G.wY%!?%?cG2!).?HZ1HZ?\\\\?ZSTgTmh\"",
+			"psnr": 20.699630207670744,
+			"dE": 5.0271473554012385,
+			"ssim": 0.8642055324421934,
+			"dEBlur": 3.9101995832703342
+		},
+		{
+			"name": "coco-000285",
+			"bytes": 116,
+			"payload": "h=\"CCCiCggCgiCtgE@CC`{~{sgCC,{{{!CCC{{t{i{CCt{{{{{CCS={=t{{:@m{gc^{{1!=GG={K.$.1$c{b!%.!1={D$!!!!DaG,$!$$3aB1!$!$.B\"",
+			"psnr": 18.01352188378376,
+			"dE": 6.6752350438126635,
+			"ssim": 0.8158351327661254,
+			"dEBlur": 4.228761439784059
+		},
+		{
+			"name": "coco-000632",
+			"bytes": 103,
+			"payload": "i=\":5;7I:2!GL56Wga!,:R-5RgB!#BD',DCa.1,f7!RgC%E5,!1/2917B807))%31%(888F0',#8)00(XsA)(((00=F;7!#())(A3#\"",
+			"psnr": 20.96493525302572,
+			"dE": 4.675995673547489,
+			"ssim": 0.8186999248339483,
+			"dEBlur": 3.1127385048186724
+		},
+		{
+			"name": "coco-000724",
+			"bytes": 102,
+			"payload": "g=\"*(%#^rr(@(#rrr)#7$^r|*#)1=wX*j4?4E2,^a12(2^^~4i||2)20YF7;(O,292(%%YsuF;;L50FsFF80982E7Zixtqy~zaM:B\"",
+			"psnr": 19.296228078218462,
+			"dE": 5.237970567931938,
+			"ssim": 0.8527983958837837,
+			"dEBlur": 3.7699744653675435
+		},
+		{
+			"name": "coco-000776",
+			"bytes": 116,
+			"payload": "g=\"VWgtcH,#ETcH13^TGcHH1tUGSHH=SGSDS11bHJ.B.17bT'11D\\1\\33.HS\\1?=,HH3H,=1'??H,),$H1?$H,%H1$'G![1?$1!=r1,1117[DG1)$7[\"",
+			"psnr": 21.759785432343254,
+			"dE": 4.526614469910393,
+			"ssim": 0.8331320115701001,
+			"dEBlur": 3.5686259056725884
+		},
+		{
+			"name": "coco-000785",
+			"bytes": 104,
+			"payload": "j=\"|y|y~~~~~|||z|yws||||||||as|yy|~|~~??~||||||a~?q|z|~~|~~!y|||||||a!~|z|~|~|x!^x||||||w@'|q|||xiuxiuu\"",
+			"psnr": 19.339857321793737,
+			"dE": 4.131049263460754,
+			"ssim": 0.7659642982979452,
+			"dEBlur": 2.6842532395511167
+		},
+		{
+			"name": "coco-000802",
+			"bytes": 116,
+			"payload": "g=\",M;IA;;B;3A;3/B1.16%1B$1.111BH5G1)=B@1asklB616l]]a^LHj_qa0.5_]ZaWG1l]]aZM1j]^aFG1]]^n@B6_V]aAAA;/^n7AJAA^n7AAA;]\"",
+			"psnr": 22.917111797853597,
+			"dE": 3.6019717537182707,
+			"ssim": 0.8931562130420503,
+			"dEBlur": 3.029630520259329
+		},
+		{
+			"name": "coco-000872",
+			"bytes": 108,
+			"payload": "h=\"-ZCC:'*#CCC-)2'#@:CC9%##--%=ia%*)*C~B-)!-='~BC-D#,@wBC'@oooxsigoogqjjWooixsuqgoKz{zzzw{{ztzqt{zztw{{zttt\"",
+			"psnr": 19.395314946079164,
+			"dE": 5.85244104461542,
+			"ssim": 0.7342131858726011,
+			"dEBlur": 3.6678562589058696
+		},
+		{
+			"name": "coco-000885",
+			"bytes": 114,
+			"payload": "j=\"((28000022((0)(((((((00F89F8(((((((#()(!((88(=8(()((!!)9!8!!igogrDtgghZCg_gWRhRCKbfgoqgggb_jGX_XjX[X88888Q8X?F\"",
+			"psnr": 22.415812885592867,
+			"dE": 3.8108264000941645,
+			"ssim": 0.8368174271293473,
+			"dEBlur": 3.3284390614058648
+		},
+		{
+			"name": "coco-001000",
+			"bytes": 103,
+			"payload": "i=\"Khgtg{`##3g]os--#!sTgg3C,-%t{q??,i-E{ma51VH!B'aXn?B^[aas=!)a?^~[sjZOBP^Bx^f5F.\\!Q~jr|Ra!50[Ro~r=MER\"",
+			"psnr": 17.817521243610102,
+			"dE": 6.478626549741208,
+			"ssim": 0.7930827368254852,
+			"dEBlur": 3.8717304803015753
+		},
+		{
+			"name": "coco-001268",
+			"bytes": 114,
+			"payload": "j=\"EE//AU2#!!m`IOVfG!!!)'%0,@B!!#ffiix~5)!!~~y~~~a!$*9|~k~n,#$.!!'!%'!)!!%%2292**!#/;/7*0)$!'#(**//,0!#($((((7#!'\"",
+			"psnr": 20.552735385968,
+			"dE": 4.1034107895530445,
+			"ssim": 0.885366919886483,
+			"dEBlur": 2.534896730233178
+		},
+		{
+			"name": "coco-001296",
+			"bytes": 116,
+			"payload": "g=\"!QY9wm$1f(!'!NY?!%!!=4a!^!EN@N!EEwBE,=\\\\|!\\B=HZwBG!!?\\?x^x!qBH^ywut=am\\wfB~nDWn^H~|N^\\^N94J=p\\N271'\\GN=4'%N1=')!\"",
+			"psnr": 17.99877772186752,
+			"dE": 6.888959001308666,
+			"ssim": 0.8724755446887252,
+			"dEBlur": 4.477194080839944
+		},
+		{
+			"name": "coco-001353",
+			"bytes": 102,
+			"payload": "g=\"!!$!$%$!!$$#11!!!$?$$!$%!1)1!!!1$!!))1%1?6??B1!)\\H\\$^TH??!!')11cB'!=?H\\??\\?c\\H?P??SH\\?6T?\\\\\\,$)$\\S\"",
+			"psnr": 19.602593157150988,
+			"dE": 5.448569117602435,
+			"ssim": 0.7744824404719656,
+			"dEBlur": 4.330301476970932
+		},
+		{
+			"name": "coco-001425",
+			"bytes": 103,
+			"payload": "i=\"~~~l`nO*#~~~~QlQ#!~~wilOO*#~~~~iiE!!B~,)5~~wx,^~~~Z~IpEyE!%9^nu=MYsi)~9Ysslxxx|~~!9kxx~|zY!!!!%%#!!\"",
+			"psnr": 19.080598717079848,
+			"dE": 5.598613169361356,
+			"ssim": 0.8278164535658241,
+			"dEBlur": 3.213491857979658
+		},
+		{
+			"name": "coco-001490",
+			"bytes": 103,
+			"payload": "k=\"z||||||~|~|~||~~~~z~|~;A9M9QIQVQQII_I_OO]7_VOOOVO___=O_O_____OZI__h_____kk]l____hlllh__li__XiIVj]lL\"",
+			"psnr": 27.325458223825265,
+			"dE": 1.6774253030666066,
+			"ssim": 0.9396620705232437,
+			"dEBlur": 1.9865583409902303
+		},
+		{
+			"name": "coco-001503",
+			"bytes": 103,
+			"payload": "i=\"~aV]ViA.,~B`l=rG5;~ah]luO)3~BK]fla.7f5OW%9O))jV'Bsn]9#_]:]``Zh5flh_`yuuxQLfnxxmY%WuwY9!!)5@9!!!=xB!\"",
+			"psnr": 20.679664988331226,
+			"dE": 4.476525672211448,
+			"ssim": 0.8495525007042548,
+			"dEBlur": 2.9849451392829756
+		},
+		{
+			"name": "coco-001532",
+			"bytes": 103,
+			"payload": "i=\"x|r|rr|urrr|r||rrr||r|rx||jrr|rwrrr;M_kjkkYMBVfRR]R`I;2,%%#!!#G5*MII_jBGs@Q/00M=GX]iO/7EZM^@~,7)~~{\"",
+			"psnr": 21.602671182148256,
+			"dE": 4.042159048156522,
+			"ssim": 0.8314334556679547,
+			"dEBlur": 3.1599574318133947
+		},
+		{
+			"name": "coco-001584",
+			"bytes": 100,
+			"payload": "h=\"xxxuuphO@9Lmxl_OUXP,?zxp-K8?4%1):TPXP~E,)@P??Pa!%'((#%%*7GPP?PP4ci?4PP=zkk'2%N=4)))EEZ%#9Nsyylh4\"",
+			"psnr": 19.218080337388525,
+			"dE": 5.924996037729367,
+			"ssim": 0.7854322607593134,
+			"dEBlur": 3.9157471572581968
+		},
+		{
+			"name": "coco-001675",
+			"bytes": 103,
+			"payload": "i=\"YY~~~~~|x,!^~~~~ww!!!!!!!!!!'!!!!!'#)!@%!#!#!^~,%%!!!#|wEiiEiEE)=YuksW9@s@hZZ__AnJ=IVVVL,5j$N2IIN$'\"",
+			"psnr": 17.1191896580684,
+			"dE": 6.515674676897816,
+			"ssim": 0.721566362895026,
+			"dEBlur": 3.2695223325157583
+		},
+		{
+			"name": "coco-001761",
+			"bytes": 116,
+			"payload": "g=\"~~~|~||~~~^~~~~~~~~~|~~~~~s~||||~~|~~~~y~~~~~~~~~~~~~~~~~||~~~|~~~~|xxs~~~|ss^~kIEE59!YY~~~]fZiEE)7Z||||w,9IIA/;\"",
+			"psnr": 20.739113054614904,
+			"dE": 3.2128464424276406,
+			"ssim": 0.829796460363326,
+			"dEBlur": 2.558559087476198
+		},
+		{
+			"name": "coco-001818",
+			"bytes": 104,
+			"payload": "j=\"E'Yx!|==Vk~~EY~@`Q2XiY~E^i9E@G~xEY=sB,Mf^YY,^f9!iI@w;=W!!=0/=EE=Yy!%%7^k^wEEZa!^`BxlywyB2qIZ|yux_B#2\"",
+			"psnr": 12.56931094819582,
+			"dE": 11.11100349071346,
+			"ssim": 0.6587212237099784,
+			"dEBlur": 5.014527140031929
+		},
+		{
+			"name": "coco-001993",
+			"bytes": 104,
+			"payload": "j=\"VxZhzna$$(Vu]]qna4*'qnnk~na4'=hnln|na64'sx`wtna4$=^xzx~zahI4haB^Ykj_I@=Z,@'IW44='%!#)!9=9@!!$$$$!9!=\"",
+			"psnr": 19.41546805660668,
+			"dE": 5.169885751126638,
+			"ssim": 0.8144924654095395,
+			"dEBlur": 3.415058832549098
+		},
+		{
+			"name": "coco-002006",
+			"bytes": 103,
+			"payload": "i=\"OWLOQN_z~IU9Ai_UXVNfxuB44BUIY44X8F8nDX_N^^IlE])EEIfIX]2k8jX44X4|Zu=jXXX2~(@%,(2=i~~~xxi~~~~~~~m~~~~\"",
+			"psnr": 18.424542614819075,
+			"dE": 5.769569731280911,
+			"ssim": 0.7988882969267338,
+			"dEBlur": 3.9799306962315546
+		},
+		{
+			"name": "coco-002149",
+			"bytes": 114,
+			"payload": "j=\"#!!!!!!!!%!#!!!!!!!1$!Cg!!g{B$!Dggg=C=g!E5CggCCECt{BCCC!gCKsK{E--g!C=Kggg5--9!CgCgCCgg!=Bgtigigg{g{m@~~{~~~~G!\"",
+			"psnr": 18.550773649659092,
+			"dE": 6.707742993610805,
+			"ssim": 0.885429784331021,
+			"dEBlur": 5.381213496181723
+		},
+		{
+			"name": "coco-002153",
+			"bytes": 103,
+			"payload": "i=\":::M:L:JJ:::::C:::EiiEiE:::@9TmTY9-::::--:@:--:-:9W::::73;;r5-/HHUHQ%HNJANUZ,Z=N113131A1369HVHSHSN\\\"",
+			"psnr": 23.25378705208584,
+			"dE": 3.47832488733754,
+			"ssim": 0.8354146180403996,
+			"dEBlur": 2.681462818410876
+		},
+		{
+			"name": "coco-002157",
+			"bytes": 114,
+			"payload": "j=\"#!##!!!)!##XN)ii]ka!4GNNI6E[F1QN?2=rja1k^1N?9ra`)@B%!=?PgESs^~xm$'Ec$'qqZr!$9{?9?YQ?in?!!$??PP?????1!!1[??$!!!\"",
+			"psnr": 17.862775314205113,
+			"dE": 6.439396117463858,
+			"ssim": 0.837885066867317,
+			"dEBlur": 4.575453870916091
+		},
+		{
+			"name": "coco-002261",
+			"bytes": 114,
+			"payload": "j=\"fifjYkkjkrkCCosrorxjChCCCKxxCkCCz^yCCCCChCqgzYog]KCgCoB=|oCCgCy~~ZogKkCgoyo^ZfChwotuwoooooxxxxxupooo~~~~~{|mqk\"",
+			"psnr": 21.378869332093092,
+			"dE": 4.011107024296884,
+			"ssim": 0.8323925695196095,
+			"dEBlur": 3.488087558437537
+		},
+		{
+			"name": "coco-002299",
+			"bytes": 104,
+			"payload": "j=\"B7'57*'*'MB===@2@aI/B~kB,M5Wn'h]iEa5fi5lsay9siqqBw_!y!^~=~~usnn^]~`~=~,=a9sBI',EB^a2,!'M2@^!!B!]E!!l\"",
+			"psnr": 15.501463437725997,
+			"dE": 7.250858102581575,
+			"ssim": 0.8020098057335624,
+			"dEBlur": 4.381938744212588
+		},
+		{
+			"name": "coco-002431",
+			"bytes": 109,
+			"payload": "g=\"!a!#'55!B6'!!!!)6!$ipZwhGG%2hp_NAW5_lhV^aNhnBm|19hHm,m^`k16!wDsaz`~n^kp=Exqh'x_uwhDUqpluUVM^upn_NUMpup_JA\"",
+			"psnr": 20.486205405724604,
+			"dE": 4.6503996617947925,
+			"ssim": 0.8650344251206249,
+			"dEBlur": 3.189408557302732
+		},
+		{
+			"name": "coco-002473",
+			"bytes": 114,
+			"payload": "j=\"F[F[[[[[[[[8[8[8[8[8[[[[X[[[[[8[[8[F[8[[F[=[^[[[[88B2[[[8[[[,8,7[[[[8[%Q*[%[Bi%[iE)f5%!iEF~~~~~~~~~~~~~~~~~~~~\"",
+			"psnr": 18.679392097947183,
+			"dE": 6.627796539272913,
+			"ssim": 0.6349682112803328,
+			"dEBlur": 5.267370724228756
+		},
+		{
+			"name": "coco-002532",
+			"bytes": 102,
+			"payload": "g=\"(8888Fs88888[|8^xf8888[Y[j[[[[[[[[[[[[[[[ffrrrrrfYs~=aW~2E!!fEY9^~M~~i^yux~Yw~|~~|ixy~x|yyy||~~~|l\"",
+			"psnr": 18.994351530773102,
+			"dE": 5.117844552500644,
+			"ssim": 0.8089675593334158,
+			"dEBlur": 3.397893757028983
+		},
+		{
+			"name": "coco-002587",
+			"bytes": 103,
+			"payload": "i=\"#:E.3.-.9*=-G6mhK-'=GsM..9..D=13.D3-*^a1N33.$#cg1DN1-*#@tg$1=5$#*gttigg$#'$gggg3$##,'9T*-$##',!!!$#\"",
+			"psnr": 22.3141983558936,
+			"dE": 4.075413904361775,
+			"ssim": 0.8853587917473673,
+			"dEBlur": 3.009210360689553
+		},
+		{
+			"name": "coco-002592",
+			"bytes": 114,
+			"payload": "k=\",7OIAALIIAE,]A5|~RLLA;=_IMolu_RIOZORBw~G__LR]R__lqo_RQQn___hufxkYkfZfoljB!!!=_99%@_EZfkjfEfxyouoo__]YYjulluurj\"",
+			"psnr": 23.60247918741024,
+			"dE": 3.127252548060503,
+			"ssim": 0.9148970032236053,
+			"dEBlur": 2.976316442730323
+		},
+		{
+			"name": "coco-002685",
+			"bytes": 112,
+			"payload": "i=\",33oi{TK,6$oqws{gSigR{c6{Ygc:m^5!%%tHn:wa,E'13c^l`6w!HaG'_i1B'.3^T^XGc!1h!!ciWmB'RK,.Sa\\c?::1'HHH^S:BG$'GHSc\"",
+			"psnr": 18.022278907181956,
+			"dE": 6.754123453356818,
+			"ssim": 0.7963526811831965,
+			"dEBlur": 4.083490414597552
+		},
+		{
+			"name": "coco-002923",
+			"bytes": 103,
+			"payload": "i=\"lurlrlrjjjjkjuujjjjjrjrjjjrjkj|jruuufrjfrjj[fXQQQQM`|Q3KKKKK3:HK3J:K3T::KKKKJKKK:33KKKK:3:KK3333SKH\"",
+			"psnr": 24.921222274496326,
+			"dE": 3.2418017997916473,
+			"ssim": 0.8048739579218758,
+			"dEBlur": 2.9103817006422434
+		},
+		{
+			"name": "coco-003156",
+			"bytes": 116,
+			"payload": "g=\"q~~Y~~^M~~!'~~q~~^s||]w!Qq~ks,*^~BiI!'=y`5/!a^wuy,!a5~pp!!@y=jk*;7=s|w'!#27nl,%#'']O!!##=OQ!!!))l5,!'OLO)^,=MIjs\"",
+			"psnr": 17.59466240242447,
+			"dE": 5.2127258723787255,
+			"ssim": 0.8933033657455514,
+			"dEBlur": 3.0038567258394013
+		},
+		{
+			"name": "coco-003255",
+			"bytes": 114,
+			"payload": "k=\"F8[88fX8888[[[sfx`ysY8[ZXju;XjfixX[Xxx_MukYkXQ`QQIuaff|2E[xx|uuuzl|kXjxwux~u|ff|y|rl|xzzlyz|9]xz|xyuuu~=uyyxs|\"",
+			"psnr": 20.87347812945537,
+			"dE": 4.086037328520179,
+			"ssim": 0.8352118134844284,
+			"dEBlur": 3.341295571765561
+		},
+		{
+			"name": "coco-003501",
+			"bytes": 100,
+			"payload": "h=\"$$ExxE$$4={s~~a$$w-?@s~,^`g'?P~a^C!P?4^~q{C^HP=~{'=~\\Y=~^a{~w?^~=goz{?~B%sbwpq~%4$ygp{91$$$99$1$\"",
+			"psnr": 16.304152217447438,
+			"dE": 9.271970062325805,
+			"ssim": 0.806523218035509,
+			"dEBlur": 5.827535141745624
+		},
+		{
+			"name": "coco-003553",
+			"bytes": 114,
+			"payload": "j=\":KG!!=qnKKKKg!%!~~p:Kk-5!,~~zKB=KB!)!!!DCGKgE':3:~3KU20Bs~~aKK:%/E^~~~K:Kq's~~wY-ix!#Z~{,#YY%22%!!'-!!)!!5)EDC\"",
+			"psnr": 16.98987397613388,
+			"dE": 7.145101871545331,
+			"ssim": 0.8196498252847272,
+			"dEBlur": 3.874386462346803
+		},
+		{
+			"name": "coco-003661",
+			"bytes": 94,
+			"payload": "j=\"~`HT{{HSq~~gHKKgSShr)CSHHTKSgu={{KHHHcmrFWCg3%6Ki~!=1CgSKSE|t{EHKKSiii{mKHHTK{{~xwS3))Sbtt\"",
+			"psnr": 19.08628495793482,
+			"dE": 5.4317113204841005,
+			"ssim": 0.8870244956845522,
+			"dEBlur": 4.239937596583313
+		},
+		{
+			"name": "coco-003845",
+			"bytes": 103,
+			"payload": "i=\"1?i?6?1H,?1Di{t?6?1H\\Ht~~\\11TZ\\cz~naD1HH?{~c\\\\K1DK\\tbSZ?,1,\\SS\\=K16P=GcG$W\\?1?c`H1!@\\t\\G1t$\\!!!!$\\B\"",
+			"psnr": 18.24002479622182,
+			"dE": 6.466523639859567,
+			"ssim": 0.734015536645087,
+			"dEBlur": 4.0968739788151565
+		},
+		{
+			"name": "coco-003934",
+			"bytes": 102,
+			"payload": "g=\"fi3AJ:J2/AJ3HKA6HJSSGQ'Z6SiS=V1)^mSMawBD*$=~inA?A=~a?41A4s4Q4GA$qa'5XQ4=N(,!!.4`)EEV1@IXIII$AFIXRO\"",
+			"psnr": 20.538017296145853,
+			"dE": 4.75852196706314,
+			"ssim": 0.8383535291199536,
+			"dEBlur": 3.3586218890616713
+		},
+		{
+			"name": "coco-004134",
+			"bytes": 104,
+			"payload": "j=\"!!%66YT661$')!!!E!!!!'Z!$$~B1$%!~B!$t5!$,=n)!$^B*6!^N',!qB,,i^Q^i(^((!T^I7Q!q!*!Q]7)%!~!!!!OQ^,^~!,!\"",
+			"psnr": 18.81450177074381,
+			"dE": 6.274474093181729,
+			"ssim": 0.8849548308645335,
+			"dEBlur": 4.238840135323103
+		},
+		{
+			"name": "coco-004395",
+			"bytes": 116,
+			"payload": "g=\"!9!!a!!!!!^i!!!!=\\{B%!!!HD!!!!!HJ!!!!{.!!!~~~t!!!~~~,~!!~~~,~~!~~~!~~!qg{!~~i_x{!s~@B{w!s~@RKg!s~EDq{!^`Ffg{#=52\"",
+			"psnr": 17.615042245447768,
+			"dE": 7.892032425945519,
+			"ssim": 0.9032892523936519,
+			"dEBlur": 4.420746645990914
+		},
+		{
+			"name": "coco-004495",
+			"bytes": 103,
+			"payload": "i=\"gkgpgbgbkuwaMbpootunnZtgbghxxbB(hbim4Uh5(bhKlBmo!(DSTQ944((f[[44M49(8XX8,()2(^[8(XQ24!848(NIN%4^r]a\"",
+			"psnr": 23.779089653609805,
+			"dE": 3.754616174356399,
+			"ssim": 0.8921775958010357,
+			"dEBlur": 3.3515360161297476
+		},
+		{
+			"name": "coco-004765",
+			"bytes": 100,
+			"payload": "h=\"`YkYYYkYXVlwuhZ]ihl|xnh]uoxi`^RRy|s|soRR`|Ea5RRR`y~Z`kRR`p|~ix]]BxyyzOWRB]p~unR]B0YY~kLMiEEEEEiZ\"",
+			"psnr": 20.503219012865387,
+			"dE": 4.977454100445753,
+			"ssim": 0.7887743806335027,
+			"dEBlur": 3.140796911282723
+		},
+		{
+			"name": "coco-004795",
+			"bytes": 103,
+			"payload": "i=\"axx|xxiiEaz|~~~|wws^ux|u|on{^u|M|ulB{Zx`,suqM5`w)/Nun^:hG/*WE65@^B/D^Gi=x~w_ph_Ex~~~N]VO^ns~aOhN.={\"",
+			"psnr": 19.239465129236898,
+			"dE": 4.884882403236937,
+			"ssim": 0.8746916814813218,
+			"dEBlur": 3.0784339611180167
+		},
+		{
+			"name": "coco-005001",
+			"bytes": 103,
+			"payload": "i=\"!0^i!=!'!'9QM5Za=!'!^iaNZ,!!,=BrB!!G!!'!8!!!^5=$!5(!!a,=Bs9!)B@Z^a^~)sB!!!YY`%!!!!!!!B!=!!=!)!a!!!!\"",
+			"psnr": 15.327105666023968,
+			"dE": 10.760872505974238,
+			"ssim": 0.7248204863208804,
+			"dEBlur": 4.872842408936915
+		},
+		{
+			"name": "coco-005037",
+			"bytes": 104,
+			"payload": "j=\"|~~wks~~~|||Y7Q'|~|~~~'04If~~~))WkI;6'y~MLE2XZ2;'w9=@N,a7Z5BNNaEff'y`aj`WhkP4!)nNN!%!!!Dh_TVSiE)Zh__\"",
+			"psnr": 18.59313472052726,
+			"dE": 5.536869733101118,
+			"ssim": 0.8476518901077974,
+			"dEBlur": 4.101081475564418
+		},
+		{
+			"name": "coco-005060",
+			"bytes": 102,
+			"payload": "g=\"KKiKg^xhS6D6q?KK=35^Nb,1%1^sK1iii^iK3T9sq,J3^as^#K.sB{^!31k)qWk_5D!s^Ji,)GD^s%%96@@t#HGHSgU'3JSSZT\"",
+			"psnr": 17.904818307636866,
+			"dE": 6.536773747803775,
+			"ssim": 0.7783469816960098,
+			"dEBlur": 3.8986384562630234
+		}
+	],
+	"consoleErrors": []
+}

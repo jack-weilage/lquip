@@ -1,0 +1,11 @@
+lab-tchigh-s96-n8x6: dE 9.05  ssim 0.507  psnr 16.69  dEBlur 6.29  | 33.9 B/img (max 34) | css 8176B raw / 1925B br | 50 images
+lab-tchigh-s103-n10x7: dE 8.79  ssim 0.531  psnr 16.89  dEBlur 6.03  | 35.9 B/img (max 36) | css 9224B raw / 2094B br | 50 images
+lab-tchigh-s129-n10x7: dE 8.42  ssim 0.574  psnr 17.11  dEBlur 5.69  | 44.9 B/img (max 45) | css 11206B raw / 2393B br | 50 images
+lab-tchigh-s149-n12x8: dE 8.03  ssim 0.606  psnr 17.41  dEBlur 5.34  | 50.9 B/img (max 51) | css 12920B raw / 2719B br | 50 images
+lab-tchigh-s149-n12x8-blobs: dE 8.10  ssim 0.599  psnr 17.35  dEBlur 5.41  | 50.9 B/img (max 51) | css 13166B raw / 2644B br | 50 images
+lab-tchigh-f199-n12x8: dE 7.56  ssim 0.660  psnr 17.73  dEBlur 4.88  | 71.9 B/img (max 72) | css 15573B raw / 3140B br | 50 images
+lab-tchigh-f265-n12x8: dE 7.18  ssim 0.690  psnr 18.02  dEBlur 4.54  | 92.7 B/img (max 93) | css 18039B raw / 3502B br | 50 images
+lab-tchigh-pcm126-n8x6-q4: dE 8.87  ssim 0.551  psnr 16.88  dEBlur 6.17  | 49.6 B/img (max 50) | css 3108B raw / 872B br | 50 images
+lab-tchigh-pcm170-n10x7-q4: dE 8.14  ssim 0.626  psnr 17.41  dEBlur 5.50  | 63.4 B/img (max 65) | css 3432B raw / 914B br | 50 images
+lab-tchigh-pcm211-n10x7-q6: dE 7.77  ssim 0.648  psnr 17.60  dEBlur 5.12  | 77.1 B/img (max 79) | css 3457B raw / 914B br | 50 images
+done

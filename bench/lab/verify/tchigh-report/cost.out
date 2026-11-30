@@ -1,0 +1,65 @@
+flat reference 1.2 µs/el
+
+s96-n8x6: 95.9 bits, 42 fields, 41 coded cosine terms, 8x6 nodes; stylesheet 8176 B raw, 1925 B brotli-11
+  strip function: parameters (first transform, mirror half-sums)     1656 B raw    335 B brotli alone
+  strip function: result (gradient, per-node colour sums)             749 B raw    173 B brotli alone
+  outer function: parameters (unpack + dequantise)                   4503 B raw   1033 B brotli alone
+  outer function: result (strip calls + cosine constants)             343 B raw    146 B brotli alone
+  rule (background-size, filter data: URL)                            925 B raw    364 B brotli alone
+  stylesheet without the filter declaration: 7359 B raw, 1615 B brotli (filter costs 310 B brotli)
+  recalc µs/el over flat: full 1121 (repeat 1064, without filter 1109) | noresult 283 | useall 301 | constnodes 866 | lumaonly 1006
+  => call + arguments 283; unpack + dequantise 42 fields 18; strip calls, first transform and gradient layers 583 (includes the fields it pulls in); per-node colours 255 (5.3 per node), of which chroma 115
+
+s129-n10x7: 128.9 bits, 59 fields, 58 coded cosine terms, 10x7 nodes; stylesheet 11206 B raw, 2393 B brotli-11
+  strip function: parameters (first transform, mirror half-sums)     2420 B raw    449 B brotli alone
+  strip function: result (gradient, per-node colour sums)            1179 B raw    214 B brotli alone
+  outer function: parameters (unpack + dequantise)                   6223 B raw   1309 B brotli alone
+  outer function: result (strip calls + cosine constants)             461 B raw    202 B brotli alone
+  rule (background-size, filter data: URL)                            923 B raw    360 B brotli alone
+  stylesheet without the filter declaration: 10391 B raw, 2094 B brotli (filter costs 299 B brotli)
+  recalc µs/el over flat: full 1858 (repeat 1769, without filter 1772) | noresult 374 | useall 486 | constnodes 1385 | lumaonly 1663
+  => call + arguments 374; unpack + dequantise 59 fields 112; strip calls, first transform and gradient layers 1011 (includes the fields it pulls in); per-node colours 473 (6.8 per node), of which chroma 195
+
+s149-n12x8: 148.7 bits, 65 fields, 64 coded cosine terms, 12x8 nodes; stylesheet 12920 B raw, 2719 B brotli-11
+  strip function: parameters (first transform, mirror half-sums)     2887 B raw    503 B brotli alone
+  strip function: result (gradient, per-node colour sums)            1444 B raw    253 B brotli alone
+  outer function: parameters (unpack + dequantise)                   7042 B raw   1491 B brotli alone
+  outer function: result (strip calls + cosine constants)             625 B raw    250 B brotli alone
+  rule (background-size, filter data: URL)                            922 B raw    362 B brotli alone
+  stylesheet without the filter declaration: 12103 B raw, 2404 B brotli (filter costs 315 B brotli)
+  recalc µs/el over flat: full 2335 (repeat 2359, without filter 2380) | noresult 445 | useall 498 | constnodes 1829 | lumaonly 2008
+  => call + arguments 445; unpack + dequantise 65 fields 52; strip calls, first transform and gradient layers 1383 (includes the fields it pulls in); per-node colours 506 (5.3 per node), of which chroma 326
+
+f265-n12x8: 264.7 bits, 101 fields, 100 coded cosine terms, 12x8 nodes; stylesheet 18039 B raw, 3502 B brotli-11
+  strip function: parameters (first transform, mirror half-sums)     3907 B raw    610 B brotli alone
+  strip function: result (gradient, per-node colour sums)            1444 B raw    250 B brotli alone
+  outer function: parameters (unpack + dequantise)                  11146 B raw   2163 B brotli alone
+  outer function: result (strip calls + cosine constants)             625 B raw    250 B brotli alone
+  rule (background-size, filter data: URL)                            917 B raw    363 B brotli alone
+  stylesheet without the filter declaration: 17222 B raw, 3201 B brotli (filter costs 301 B brotli)
+  recalc µs/el over flat: full 3216 (repeat 3366, without filter 3134) | noresult 593 | useall 695 | constnodes 2430 | lumaonly 2836
+  => call + arguments 593; unpack + dequantise 101 fields 102; strip calls, first transform and gradient layers 1837 (includes the fields it pulls in); per-node colours 786 (8.2 per node), of which chroma 381
+
+pcm126-n8x6-q4: 126.0 bits, 56 fields, 6 coded cosine terms, 8x6 nodes; stylesheet 3108 B raw, 872 B brotli-11
+  strip function: parameters (first transform, mirror half-sums)      180 B raw     78 B brotli alone
+  strip function: result (gradient, per-node colour sums)            1095 B raw    208 B brotli alone
+  outer function: parameters (unpack + dequantise)                    636 B raw    243 B brotli alone
+  outer function: result (strip calls + cosine constants)             277 B raw    130 B brotli alone
+  rule (background-size, filter data: URL)                            920 B raw    358 B brotli alone
+  stylesheet without the filter declaration: 2291 B raw, 588 B brotli (filter costs 284 B brotli)
+  recalc µs/el over flat: full 622 (repeat 627, without filter 624) | noresult 54 | useall 69 | constnodes 186 | lumaonly 512
+  => call + arguments 54; unpack + dequantise 56 fields 15; strip calls, first transform and gradient layers 131 (includes the fields it pulls in); per-node colours 436 (9.1 per node), of which chroma 110
+
+pcm170-n10x7-q4: 170.0 bits, 78 fields, 6 coded cosine terms, 10x7 nodes; stylesheet 3432 B raw, 914 B brotli-11
+  strip function: parameters (first transform, mirror half-sums)      180 B raw     78 B brotli alone
+  strip function: result (gradient, per-node colour sums)            1357 B raw    225 B brotli alone
+  outer function: parameters (unpack + dequantise)                    642 B raw    238 B brotli alone
+  outer function: result (strip calls + cosine constants)             335 B raw    153 B brotli alone
+  rule (background-size, filter data: URL)                            918 B raw    363 B brotli alone
+  stylesheet without the filter declaration: 2617 B raw, 619 B brotli (filter costs 295 B brotli)
+  recalc µs/el over flat: full 849 (repeat 822, without filter 823) | noresult 56 | useall 63 | constnodes 212 | lumaonly 653
+  => call + arguments 56; unpack + dequantise 78 fields 7; strip calls, first transform and gradient layers 156 (includes the fields it pulls in); per-node colours 637 (9.1 per node), of which chroma 196
+
+real	1m27.510s
+user	0m23.740s
+sys	0m3.382s

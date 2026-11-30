@@ -11,3 +11,4 @@ enc20/sheets/
 verify/**/*.png
 verify/**/*.jpg
 verify/**/*.webp
+verify/*/cache/

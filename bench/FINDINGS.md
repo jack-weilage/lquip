@@ -116,7 +116,7 @@ Other limits:
 - A cheaper colour-first decoder. A plain per-node grid decoder cost a third of the style work with a 0.9 kB stylesheet, but was only tried luma-led.
 - Colour-first at one number. Heavier chroma weighting and a chroma-from-luma term at 53 bits did not convince the judges.
 - Tuning against judges instead of dE. Colour error and spurious texture together explain the scores much better than dE does.
-- A smoother font decoder, since judges marked it down for its mosaic look.
+- A smoother font decoder, since judges marked it down for its mosaic look. Built since: see `bench/lab/font3/README.md`. A smoothness-trained codebook on 2x2 patches was ranked above the decoder here at 24 characters; a larger blur was ranked below it; a filter-free COLRv1 font works but rasters 16 times slower.
 
 ## Where things are
 
@@ -125,7 +125,7 @@ Other limits:
 - `bench/lab/enc20`: the drop-in encoder and smaller decoders for the shipped format.
 - `bench/lab/tclow`, `bench/lab/tchigh`: generators for the one-number and multi-number codecs.
 - `bench/lab/verify/chroma-high`: the colour-first configurations (`bench/methods/lab-colour-*.mjs`, `lab-chromahi-*.mjs`).
-- `bench/lab/font2`: the font decoder.
+- `bench/lab/font2`: the font decoder. `bench/lab/font3`: its follow-up (efficiency against the shipped format, smoothness, a filter-free COLRv1 font).
 - `bench/lab/verify`: the audits (`audit`, `fuzz`, `font2audit`, `perf`), and `judged` with the judges' scores and the report generator.
 
 The codec stylesheets are generated from 958 training photos that are not in the repository; `bench/lab/codec` has the script that fetches them.

@@ -1,0 +1,752 @@
+{
+ "small": [
+  {
+   "id": "lab-font2-n12",
+   "label": "L",
+   "judges": 3,
+   "score": 8.166666666666666,
+   "scores": [
+    8,
+    8.5,
+    8
+   ],
+   "colour": 8.5,
+   "structure": 8.5,
+   "cleanliness": 7.166666666666667,
+   "ranks": [
+    1,
+    1,
+    1
+   ],
+   "artefacts": [
+    "Best colour placement and layout; slightly patchy/mottled texture in busy scenes, otherwise clean",
+    "Most faithful layout and hues; only slight blockiness in a few rows.",
+    "Most faithful layout and colours; slightly busy or patchy texture in places, but no false hues."
+   ]
+  },
+  {
+   "id": "lab-font3-s32-n12",
+   "label": "H",
+   "judges": 3,
+   "score": 6.833333333333333,
+   "scores": [
+    7,
+    7,
+    6.5
+   ],
+   "colour": 7.166666666666667,
+   "structure": 7.0,
+   "cleanliness": 6.333333333333333,
+   "ranks": [
+    2,
+    3,
+    5
+   ],
+   "artefacts": [
+    "Faithful, saturated and smooth; mild pinkish cast on whites (snow, kitchen board) and slight blotchiness",
+    "Good layout and saturation, but pinkish casts on snow and sea and a teal patch in the kitchen.",
+    "Good placement, but invented teal and pink tints (teal in the kitchen, pinkish snow and sky edges) and slight blotchiness."
+   ]
+  },
+  {
+   "id": "lab-font3-g11-n12",
+   "label": "I",
+   "judges": 3,
+   "score": 6.833333333333333,
+   "scores": [
+    6,
+    7.5,
+    7
+   ],
+   "colour": 7.333333333333333,
+   "structure": 7.333333333333333,
+   "cleanliness": 5.5,
+   "ranks": [
+    6,
+    2,
+    3
+   ],
+   "artefacts": [
+    "Blocky/streaky texture, harsh dark bands and occasional exaggerated blobs (red patch on bus, dark ring on window)",
+    "Sharp, well-placed colours; sometimes over-contrasty with dark bands and a stray red patch (bus, girl).",
+    "Rich, accurate colour and layout, but a little hard-edged and streaky, with occasional false accents (red patch in the bus, bright streaks)."
+   ]
+  },
+  {
+   "id": "lab-font3-s22-n12",
+   "label": "A",
+   "judges": 3,
+   "score": 6.666666666666667,
+   "scores": [
+    6.5,
+    6,
+    7.5
+   ],
+   "colour": 6.833333333333333,
+   "structure": 6.166666666666667,
+   "cleanliness": 8.0,
+   "ranks": [
+    3,
+    5,
+    2
+   ],
+   "artefacts": [
+    "Clean and smooth; slightly muted and greyish, loses saturated accents (hats, parrot red weaker)",
+    "Clean and soft but slightly muddy and desaturated; few false shapes.",
+    "Very smooth and clean; slightly low in contrast and saturation, so small accents (yellow raft, red sweater) are muted."
+   ]
+  },
+  {
+   "id": "lab-font3-s22-n6",
+   "label": "J",
+   "judges": 3,
+   "score": 6.666666666666667,
+   "scores": [
+    6.5,
+    6.5,
+    7
+   ],
+   "colour": 6.833333333333333,
+   "structure": 6.166666666666667,
+   "cleanliness": 8.0,
+   "ranks": [
+    4,
+    4,
+    4
+   ],
+   "artefacts": [
+    "Clean soft gradients, faintly muted; minor bluish tint in places, few distinct shapes",
+    "Very clean smooth gradients; slightly desaturated, with only coarse layout.",
+    "Clean, smooth gradients; slightly over-smoothed and muted, losing mid-size shapes such as the parrots and the raft."
+   ]
+  },
+  {
+   "id": "lab-colour-s96-n6x5-blobs",
+   "label": "B",
+   "judges": 3,
+   "score": 5.833333333333333,
+   "scores": [
+    6,
+    5.5,
+    6
+   ],
+   "colour": 6.166666666666667,
+   "structure": 6.333333333333333,
+   "cleanliness": 5.333333333333333,
+   "ranks": [
+    5,
+    6,
+    6
+   ],
+   "artefacts": [
+    "Swirly, smeared blob shapes; occasional teal/blue tint (girl, bedroom) and light haloes",
+    "Invented swirls and smears (vertical trunk in vegetables, smudged blobs on parrots and bedroom); otherwise plausible hues.",
+    "Swirly, smeared invented shapes and odd light streaks (corpus-1 rows 3 and 5, corpus-2 row 5); colours mostly right but with blue-violet tints at times."
+   ]
+  },
+  {
+   "id": "lab-font3-s32-n6",
+   "label": "E",
+   "judges": 3,
+   "score": 5.166666666666667,
+   "scores": [
+    5,
+    5,
+    5.5
+   ],
+   "colour": 5.0,
+   "structure": 5.333333333333333,
+   "cleanliness": 6.0,
+   "ranks": [
+    7,
+    7,
+    7
+   ],
+   "artefacts": [
+    "Smooth but with false pink/purple/mauve casts (snow, girl, kitchen) and weak placement of objects",
+    "Soft but with false casts: purple corners, teal patch in kitchen, pinkish snow and sky.",
+    "Smooth, but false teal and pink casts (teal patch in the kitchen, pink in the snow, purple corners)."
+   ]
+  },
+  {
+   "id": "lab-font2-n6",
+   "label": "C",
+   "judges": 3,
+   "score": 4.666666666666667,
+   "scores": [
+    4.5,
+    4.5,
+    5
+   ],
+   "colour": 4.333333333333333,
+   "structure": 5.0,
+   "cleanliness": 7.166666666666667,
+   "ranks": [
+    8,
+    8,
+    8
+   ],
+   "artefacts": [
+    "Desaturated towards grey/brown; vertical soft bands; key hues (parrots, hats, bus purple) mostly lost",
+    "Greyish, muted wash; loses saturated colours such as the hats, the red parrot and the blue bed.",
+    "Clean but desaturated toward grey (raft, face, room); misses key hues."
+   ]
+  },
+  {
+   "id": "lab-font3-g11-n6",
+   "label": "D",
+   "judges": 3,
+   "score": 3.6666666666666665,
+   "scores": [
+    4,
+    3.5,
+    3.5
+   ],
+   "colour": 5.0,
+   "structure": 3.0,
+   "cleanliness": 3.5,
+   "ranks": [
+    9,
+    9,
+    9
+   ],
+   "artefacts": [
+    "Visible hard horizontal and vertical block seams (onion, snow, girl); large flat regions with little layout",
+    "Nearly flat gradients with visible hard horizontal seams/banding (vegetables, sunset, snow); kitchen almost uniform.",
+    "Very flat, with visible rectangular block seams and step banding (corpus-1 row 3, corpus-2 row 5, holdout-2 row 2); near-uniform fields."
+   ]
+  },
+  {
+   "id": "lab-tclow-dct-d16",
+   "label": "F",
+   "judges": 3,
+   "score": 3.1666666666666665,
+   "scores": [
+    3.5,
+    3,
+    3
+   ],
+   "colour": 4.0,
+   "structure": 3.8333333333333335,
+   "cleanliness": 2.0,
+   "ranks": [
+    10,
+    10,
+    10
+   ],
+   "artefacts": [
+    "Strong horizontal streaks/banding, overcontrast and invented white highlights (parrots, river, phone)",
+    "Strong invented horizontal streaks and bands with exaggerated light/dark stripes on most photos.",
+    "Strong horizontal streaks and bands on almost every photo; often desaturated, with false bright bars."
+   ]
+  },
+  {
+   "id": "lab-enc20-cast",
+   "label": "G",
+   "judges": 3,
+   "score": 2.1666666666666665,
+   "scores": [
+    2.5,
+    2,
+    2
+   ],
+   "colour": 2.0,
+   "structure": 2.6666666666666665,
+   "cleanliness": 3.6666666666666665,
+   "ranks": [
+    11,
+    11,
+    11
+   ],
+   "artefacts": [
+    "Global sepia/olive/lavender colour casts and mirror-symmetric blobs unrelated to the photo",
+    "Yellow-brown or grey cast, mirror-symmetric blobs, wrong hues (lavender snow, grey field, beige parrots).",
+    "Blobby vignette shapes with wrong hues (purple-blue sky, ochre or grey casts, grey field); layout largely lost."
+   ]
+  },
+  {
+   "id": "baseline",
+   "label": "K",
+   "judges": 3,
+   "score": 1.1666666666666667,
+   "scores": [
+    1.5,
+    1,
+    1
+   ],
+   "colour": 1.1666666666666667,
+   "structure": 1.5,
+   "cleanliness": 3.0,
+   "ranks": [
+    12,
+    12,
+    12
+   ],
+   "artefacts": [
+    "Mostly flat grey or khaki with one central round blob; wrong colours (blue field, grey snow scene, purple girl)",
+    "Mostly grey or single-tone blobs with wrong hues (blue field, grey bus and skateboard) and dark central blobs that are not in the photo.",
+    "Mostly a grey or single-tint field with one central blob; wrong hue (ochre, slate blue, grey for colour photos)."
+   ]
+  }
+ ],
+ "medium": [
+  {
+   "id": "lab-priorart-ref-datauri-webp-16",
+   "label": "A",
+   "judges": 3,
+   "score": 7.666666666666667,
+   "scores": [
+    7.5,
+    7.5,
+    8
+   ],
+   "colour": 7.833333333333333,
+   "structure": 8.333333333333334,
+   "cleanliness": 6.666666666666667,
+   "ranks": [
+    1,
+    1,
+    1
+   ],
+   "artefacts": [
+    "slightly blocky/mosaic edges, occasional purple cast (bedroom, marsh sky) and pale vertical streak (raft)",
+    "sharpest layout; occasional purple/violet cast (businessmen, lighthouse sky, marsh sky) and slightly hard block-edged shapes",
+    "slight blockiness and occasional purple/violet tint (bedroom, men); otherwise faithful"
+   ]
+  },
+  {
+   "id": "lab-font3-s22-n24",
+   "label": "K",
+   "judges": 3,
+   "score": 7.166666666666667,
+   "scores": [
+    7,
+    7,
+    7.5
+   ],
+   "colour": 7.166666666666667,
+   "structure": 7.166666666666667,
+   "cleanliness": 7.0,
+   "ranks": [
+    2,
+    2,
+    2
+   ],
+   "artefacts": [
+    "balanced and soft; mild blotches in marsh grass, bus slightly too blue",
+    "soft and clean, colours mostly faithful; small blue shift on bus, slightly smeary",
+    "consistent and mostly clean; minor blue patches on bus, slightly soft"
+   ]
+  },
+  {
+   "id": "lab-font2-n24",
+   "label": "E",
+   "judges": 3,
+   "score": 6.833333333333333,
+   "scores": [
+    7,
+    6.5,
+    7
+   ],
+   "colour": 6.333333333333333,
+   "structure": 7.833333333333333,
+   "cleanliness": 5.833333333333333,
+   "ranks": [
+    3,
+    3,
+    3
+   ],
+   "artefacts": [
+    "good detail but invents hues: yellow window in bedroom, blue bus, red/green blotches in marsh grass",
+    "good contrast and layout but invented hues: yellow/pink blobs on surfer, blue sky on overcast marsh, blue-grey bus instead of purple",
+    "invented yellow/orange blobs (surfer, bedroom window), blue cast on bus, white blob on face"
+   ]
+  },
+  {
+   "id": "lab-font3-t32-n24",
+   "label": "G",
+   "judges": 3,
+   "score": 6.333333333333333,
+   "scores": [
+    6.5,
+    6,
+    6.5
+   ],
+   "colour": 5.833333333333333,
+   "structure": 7.666666666666667,
+   "cleanliness": 5.166666666666667,
+   "ranks": [
+    4,
+    4,
+    4
+   ],
+   "artefacts": [
+    "crisp and saturated but adds false red/green blotches (marsh), blue bus, and over-busy speckle",
+    "detailed but noisy; false hues (bus turned blue, green/red mottling on marsh, orange on girl) and busy blotches",
+    "busy detail with false hues: blue bus, sky added to surfer, yellow-white blob on portrait"
+   ]
+  },
+  {
+   "id": "lab-font3-g11-n24",
+   "label": "I",
+   "judges": 3,
+   "score": 5.833333333333333,
+   "scores": [
+    5.5,
+    6,
+    6
+   ],
+   "colour": 5.833333333333333,
+   "structure": 6.666666666666667,
+   "cleanliness": 4.666666666666667,
+   "ranks": [
+    6,
+    5,
+    5
+   ],
+   "artefacts": [
+    "vertical streaks/stripes, false red streaks on bus, yellow window cast, teal tints",
+    "vertical streaks and stripes; over-saturated false red/blue patches (bus, parrots)",
+    "vertical streaks; false red/blue patches (bus), yellow streak in bedroom"
+   ]
+  },
+  {
+   "id": "lab-colour-s149-blobs-w16",
+   "label": "L",
+   "judges": 3,
+   "score": 5.666666666666667,
+   "scores": [
+    6,
+    5.5,
+    5.5
+   ],
+   "colour": 6.0,
+   "structure": 5.5,
+   "cleanliness": 4.666666666666667,
+   "ranks": [
+    5,
+    6,
+    7
+   ],
+   "artefacts": [
+    "smooth and colour-accurate overall (purple bus) but swirly/streaky patterns, pinkish raft, hats smeared",
+    "swirl/streak textures and radial smears; parrots and onion washed toward green-white; bright areas sometimes misplaced (cat)",
+    "streaky radial/vertical smears, pale green or pink hue errors (parrots, raft); very good on portrait/bus"
+   ]
+  },
+  {
+   "id": "lab-font3-s32-n24",
+   "label": "B",
+   "judges": 3,
+   "score": 5.333333333333333,
+   "scores": [
+    5,
+    5.5,
+    5.5
+   ],
+   "colour": 5.666666666666667,
+   "structure": 4.833333333333333,
+   "cleanliness": 7.166666666666667,
+   "ranks": [
+    7,
+    7,
+    6
+   ],
+   "artefacts": [
+    "clean but very soft and muted; patchy blotches in the marsh grass, bus goes bluish",
+    "very soft and muted; mild pink cast in places (girl, cat top edge); little structure but few invented features",
+    "clean but very soft; mild pink/magenta cast (girl, surfer, raft)"
+   ]
+  },
+  {
+   "id": "lab-font3-g21-n24",
+   "label": "C",
+   "judges": 3,
+   "score": 4.666666666666667,
+   "scores": [
+    4,
+    5,
+    5
+   ],
+   "colour": 5.5,
+   "structure": 5.833333333333333,
+   "cleanliness": 3.1666666666666665,
+   "ranks": [
+    10,
+    8,
+    8
+   ],
+   "artefacts": [
+    "hard rectangular mosaic blocks with invented hues (orange field block, teal raft sky, sunset window, purple onion block)",
+    "visible blocky mosaic tiles with flat false colours (orange-brown marsh block, pink/green onion block, blue/red bus blocks)",
+    "visible block/mosaic tiling and hard edges; bus turned blue/orange"
+   ]
+  },
+  {
+   "id": "lab-font2-n12",
+   "label": "H",
+   "judges": 3,
+   "score": 4.5,
+   "scores": [
+    4.5,
+    4.5,
+    4.5
+   ],
+   "colour": 4.666666666666667,
+   "structure": 4.166666666666667,
+   "cleanliness": 6.666666666666667,
+   "ranks": [
+    8,
+    9,
+    9
+   ],
+   "artefacts": [
+    "clean but greyish, low saturation, objects dissolve into soft dark blobs",
+    "very soft, greyish and desaturated; loses most shapes, but adds little",
+    "over-blurred and desaturated grey; bus gets red/blue patches"
+   ]
+  },
+  {
+   "id": "lab-carriers-blob4x3",
+   "label": "D",
+   "judges": 3,
+   "score": 4.166666666666667,
+   "scores": [
+    4.5,
+    4,
+    4
+   ],
+   "colour": 4.833333333333333,
+   "structure": 3.5,
+   "cleanliness": 5.833333333333333,
+   "ranks": [
+    9,
+    10,
+    10
+   ],
+   "artefacts": [
+    "very soft and desaturated, purple/blue casts (blue patch in raft, lilac sky), shapes mostly lost",
+    "washed-out blur; misplaced masses (cat image: dark blob top-left, grey centre); weak contrast",
+    "muddy, low contrast; misplaced dark blob on cat, green tint on portrait"
+   ]
+  },
+  {
+   "id": "lab-colour-s96-n6x5-blobs",
+   "label": "F",
+   "judges": 3,
+   "score": 3.5,
+   "scores": [
+    3.5,
+    3.5,
+    3.5
+   ],
+   "colour": 4.0,
+   "structure": 3.5,
+   "cleanliness": 4.833333333333333,
+   "ranks": [
+    11,
+    11,
+    11
+   ],
+   "artefacts": [
+    "mushy, hats merge into one yellow-orange blob, vertical streak through the onion photo, smeared shapes",
+    "horizontal smearing, yellowish casts, light placed wrongly (bright top-right on cat), parrots washed out",
+    "washed out and greenish; loses key colours (parrots' red, raft yellow); invented bright patch on cat"
+   ]
+  },
+  {
+   "id": "lab-tclow-dct-d16",
+   "label": "J",
+   "judges": 3,
+   "score": 2.0,
+   "scores": [
+    2,
+    2,
+    2
+   ],
+   "colour": 2.3333333333333335,
+   "structure": 2.5,
+   "cleanliness": 2.1666666666666665,
+   "ranks": [
+    12,
+    12,
+    12
+   ],
+   "artefacts": [
+    "horizontal banding on nearly every image, washed-out grey-beige that drains reds/yellows (parrots, raft)",
+    "strong horizontal banding and a beige/grey wash; main colours lost (parrots, raft, window)",
+    "strongly desaturated grey-brown with horizontal banding on almost every image; parrots and raft lost"
+   ]
+  }
+ ],
+ "tiny": [
+  {
+   "id": "lab-font2-n6",
+   "label": "A",
+   "judges": 2,
+   "score": 7.25,
+   "scores": [
+    7,
+    7.5
+   ],
+   "colour": 7.5,
+   "structure": 7.25,
+   "cleanliness": 7.75,
+   "ranks": [
+    1,
+    1
+   ],
+   "artefacts": [
+    "Mostly clean soft gradients; slight desaturation on very colourful subjects (the hats)",
+    "Mostly clean; occasional faint blotchy smudge (snow-scene dark patch, surfer); slightly greyish on some rows"
+   ]
+  },
+  {
+   "id": "lab-font2-n4",
+   "label": "F",
+   "judges": 2,
+   "score": 7.0,
+   "scores": [
+    6.5,
+    7.5
+   ],
+   "colour": 7.25,
+   "structure": 7.0,
+   "cleanliness": 7.5,
+   "ranks": [
+    2,
+    2
+   ],
+   "artefacts": [
+    "Clean, nearly identical to A but slightly flatter (kitchen loses its orange cabinets, lighthouse less defined)",
+    "Nearly the same as A; a few slightly blocky soft patches, otherwise clean"
+   ]
+  },
+  {
+   "id": "lab-font3-s22-n6",
+   "label": "C",
+   "judges": 2,
+   "score": 6.5,
+   "scores": [
+    6,
+    7
+   ],
+   "colour": 6.75,
+   "structure": 6.75,
+   "cleanliness": 6.25,
+   "ranks": [
+    3,
+    3
+   ],
+   "artefacts": [
+    "Generally good placement but adds saturated false tints (light-blue blob in the kitchen, purple/blue on the phone, odd yellow-green on the hats)",
+    "Smooth; occasional false tints (yellow corner on child, violet on phone/bus) and slightly warm-biased"
+   ]
+  },
+  {
+   "id": "lab-font3-s22-n4",
+   "label": "E",
+   "judges": 2,
+   "score": 6.0,
+   "scores": [
+    5.5,
+    6.5
+   ],
+   "colour": 6.0,
+   "structure": 5.75,
+   "cleanliness": 7.5,
+   "ranks": [
+    4,
+    4
+   ],
+   "artefacts": [
+    "Clean but low in contrast and washed out; key hues lost (grey bus, olive parrots)",
+    "Very clean but soft; sometimes too orange/brown at the bottom (marsh, skateboard) and greyed out (bus)"
+   ]
+  },
+  {
+   "id": "lab-font3-s32-n4",
+   "label": "B",
+   "judges": 2,
+   "score": 4.75,
+   "scores": [
+    4.5,
+    5
+   ],
+   "colour": 4.25,
+   "structure": 4.75,
+   "cleanliness": 6.75,
+   "ranks": [
+    5,
+    5
+   ],
+   "artefacts": [
+    "Smooth but with false casts: mauve/grey snow scene with no blue, pink/green tint on the cat photo, cyan cast on the phone",
+    "No streaks but frequent colour casts (violet-grey snow scene, blue phone, purple bus) and washed-out low-contrast layout"
+   ]
+  },
+  {
+   "id": "lab-tclow-dct-d16",
+   "label": "D",
+   "judges": 2,
+   "score": 4.0,
+   "scores": [
+    3.5,
+    4.5
+   ],
+   "colour": 5.75,
+   "structure": 4.5,
+   "cleanliness": 2.25,
+   "ranks": [
+    6,
+    6
+   ],
+   "artefacts": [
+    "Heavy horizontal streaking and banding with a mosaic feel; invents stripes and over-contrasty bands",
+    "Horizontal streaking/banding, exaggerated highlights and invented shapes (parrots, wall, flower, cat)"
+   ]
+  },
+  {
+   "id": "lab-enc20-cast",
+   "label": "G",
+   "judges": 2,
+   "score": 2.5,
+   "scores": [
+    2.5,
+    2.5
+   ],
+   "colour": 2.0,
+   "structure": 3.0,
+   "cleanliness": 3.0,
+   "ranks": [
+    7,
+    7
+   ],
+   "artefacts": [
+    "Olive/yellow cast across many photos, blue-violet snow, invented round blotches and symmetric blobs",
+    "Desaturated ochre/grey cast, wrong hues (khaki parrots, grey marsh, purple snow), and invented round blobs and vignettes"
+   ]
+  },
+  {
+   "id": "baseline",
+   "label": "H",
+   "judges": 2,
+   "score": 1.5,
+   "scores": [
+    1.5,
+    1.5
+   ],
+   "colour": 1.25,
+   "structure": 2.0,
+   "cleanliness": 2.5,
+   "ranks": [
+    8,
+    8
+   ],
+   "artefacts": [
+    "Often greyscale or a single wrong hue (blue field, olive parrots); large invented dark or light circular blobs",
+    "Near-monochrome grey or single tint (blue marsh, grey snow scene with dark blob), large invented blobs, little layout"
+   ]
+  }
+ ]
+}

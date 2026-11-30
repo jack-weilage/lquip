@@ -1,0 +1,40 @@
+{
+ "small": {
+  "A": "lab-font3-s22-n12",
+  "B": "lab-colour-s96-n6x5-blobs",
+  "C": "lab-font2-n6",
+  "D": "lab-font3-g11-n6",
+  "E": "lab-font3-s32-n6",
+  "F": "lab-tclow-dct-d16",
+  "G": "lab-enc20-cast",
+  "H": "lab-font3-s32-n12",
+  "I": "lab-font3-g11-n12",
+  "J": "lab-font3-s22-n6",
+  "K": "baseline",
+  "L": "lab-font2-n12"
+ },
+ "medium": {
+  "A": "lab-priorart-ref-datauri-webp-16",
+  "B": "lab-font3-s32-n24",
+  "C": "lab-font3-g21-n24",
+  "D": "lab-carriers-blob4x3",
+  "E": "lab-font2-n24",
+  "F": "lab-colour-s96-n6x5-blobs",
+  "G": "lab-font3-t32-n24",
+  "H": "lab-font2-n12",
+  "I": "lab-font3-g11-n24",
+  "J": "lab-tclow-dct-d16",
+  "K": "lab-font3-s22-n24",
+  "L": "lab-colour-s149-blobs-w16"
+ },
+ "tiny": {
+  "A": "lab-font2-n6",
+  "B": "lab-font3-s32-n4",
+  "C": "lab-font3-s22-n6",
+  "D": "lab-tclow-dct-d16",
+  "E": "lab-font3-s22-n4",
+  "F": "lab-font2-n4",
+  "G": "lab-enc20-cast",
+  "H": "baseline"
+ }
+}

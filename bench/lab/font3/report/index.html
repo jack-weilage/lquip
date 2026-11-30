@@ -1,0 +1,284 @@
+<title>lquip Font Decoder Follow-up</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (46rem) for prose; tables and contact sheets break out to 68rem. Same system as the placeholder study. */
+:root {
+	--bg: #f6f7f9;
+	--surface: #ffffff;
+	--ink: #171a21;
+	--muted: #5a6170;
+	--line: #dde1e8;
+	--grid: #e6e9ee;
+	--accent: #1f6fd0;
+	--wash: #edf3fb;
+	--good: #0f7b2c;
+	--bad: #c2332f;
+	--font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+	--font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+	--font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) {
+		--bg: #111318; --surface: #191c23; --ink: #e9ebf0; --muted: #9aa2b1; --line: #2b303b; --grid: #252a34;
+		--accent: #6aa9f5; --wash: #1b2536; --good: #3fbf5f; --bad: #f0716d;
+		color-scheme: dark;
+	}
+}
+:root[data-theme="dark"] {
+	--bg: #111318; --surface: #191c23; --ink: #e9ebf0; --muted: #9aa2b1; --line: #2b303b; --grid: #252a34;
+	--accent: #6aa9f5; --wash: #1b2536; --good: #3fbf5f; --bad: #f0716d;
+	color-scheme: dark;
+}
+body {
+	background: var(--bg);
+	color: var(--ink);
+	font: 16px/1.6 var(--font-body);
+	padding-block: 2.5rem 4rem;
+	padding-left: max(16px, env(safe-area-inset-left, 0px));
+	padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+main { max-width: 68rem; margin: 0 auto; display: flex; flex-direction: column; gap: 3rem; }
+section, header { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+section > p, section > ul, section > h3, header > * { max-width: 46rem; margin: 0; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; text-wrap: balance; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(1.9rem, 4.5vw, 2.9rem); letter-spacing: -0.02em; }
+h2 { font-size: 1.5rem; letter-spacing: -0.01em; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1.05rem; }
+.eyebrow { font: 500 0.78rem/1 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 1.15rem; line-height: 1.55; }
+a { color: var(--accent); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+code { font: 0.86em var(--font-mono); background: var(--wash); padding: 0.1em 0.35em; border-radius: 4px; overflow-wrap: anywhere; }
+ul { padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.45rem; }
+li > b:first-child { font-weight: 600; }
+.findings { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.25rem 2rem; }
+.findings > div { display: flex; flex-direction: column; gap: 0.35rem; min-width: 0; border-top: 2px solid var(--ink); padding-top: 0.75rem; }
+.findings .figure { font: 600 1.6rem/1.1 var(--font-display); font-variant-numeric: tabular-nums; }
+.findings .figure small { font: 500 0.8rem var(--font-mono); color: var(--muted); }
+.findings p { margin: 0; font-size: 0.93rem; color: var(--muted); }
+.findings p b { color: var(--ink); font-weight: 600; }
+.scroll { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+tbody tr:last-child > * { border-bottom: 0; }
+thead th { font: 500 0.75rem/1.3 var(--font-mono); color: var(--muted); vertical-align: bottom; white-space: nowrap; }
+tbody th { font-weight: 500; min-width: 12rem; }
+.r { text-align: right; }
+.num { font-family: var(--font-mono); font-size: 0.82rem; white-space: nowrap; }
+.note { display: block; color: var(--muted); font-size: 0.82rem; line-height: 1.4; margin-top: 0.15rem; font-weight: 400; }
+.tag { font: 500 0.68rem var(--font-mono); border: 1px solid var(--line); border-radius: 999px; padding: 0.05rem 0.45rem; color: var(--muted); white-space: nowrap; }
+.judged { white-space: nowrap; min-width: 8.5rem; }
+.judged b { font: 500 0.82rem var(--font-mono); margin-left: 0.5rem; }
+.meter { display: inline-block; width: 5rem; height: 0.5rem; background: var(--grid); border-radius: 2px; vertical-align: middle; overflow: hidden; }
+.meter span { display: block; height: 100%; width: var(--v); background: var(--accent); border-radius: 0 2px 2px 0; }
+tr.new th::after { content: "new"; font: 500 0.66rem var(--font-mono); color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 0 0.4rem; margin-left: 0.5rem; vertical-align: 0.1em; }
+tr.group th { font: 500 0.72rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); background: var(--bg); }
+.better { color: var(--good); }
+.worse { color: var(--bad); }
+figure.sheet { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; gap: 0.6rem; min-width: 0; }
+figure.sheet figcaption { padding: 1rem 1rem 0; font-size: 0.85rem; color: var(--muted); }
+figcaption b { color: var(--ink); font: 600 0.95rem var(--font-display); }
+.sheet-scroll { overflow-x: auto; background: #ffffff; padding: 0.75rem; }
+.sheet-scroll img { display: block; max-width: none; width: var(--w); height: auto; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.25rem 2.5rem; }
+.two > div { display: flex; flex-direction: column; gap: 0.6rem; min-width: 0; }
+.two ul, .two p { margin: 0; font-size: 0.95rem; }
+.verdict { font: 500 0.7rem var(--font-mono); text-transform: uppercase; letter-spacing: 0.05em; margin-right: 0.4rem; }
+.verdict.yes { color: var(--good); }
+.verdict.no { color: var(--bad); }
+summary { cursor: pointer; font: 600 0.95rem var(--font-display); padding: 0.4rem 0; }
+details > .scroll { margin-top: 0.75rem; }
+pre { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem 1rem; overflow-x: auto; font: 0.8rem/1.55 var(--font-mono); max-width: 46rem; }
+footer { color: var(--muted); font-size: 0.82rem; border-top: 1px solid var(--line); padding-top: 1.25rem; max-width: 46rem; }
+</style>
+<main>
+<header>
+	<p class="eyebrow">lquip · follow-up to the placeholder study</p>
+	<h1>The font decoder, taken further</h1>
+	<p class="lede">The study left the colour-font decoder as the best quality per byte below 30 bytes, with a mosaic look and a list of page conditions. This follow-up asks whether it can beat the shipped 20-bit format on efficiency, and whether a larger blur and a codebook trained for smoothness fix the look.</p>
+	<p>Short version: at about the same bytes on the wire it looks far better than the shipped format and costs a fifth of the main-thread work, but it rasters slower and needs a bigger stylesheet. A smoothness-trained codebook helps at 24 characters when paired with a smaller patch. The larger blur makes things worse.</p>
+</header>
+
+<section aria-label="Key findings">
+	<div class="findings">
+		<div>
+			<span class="figure">7.0 <small>vs</small> 1.5 <small>judged</small></span>
+			<p><b>Same bytes, far better picture.</b> Four characters cost 5.5 compressed bytes per image against 5.2 for <code>--lqip</code>, and were scored 7.0 against 1.5 in the same blind line-up.</p>
+		</div>
+		<div>
+			<span class="figure">⅕ <small>main thread</small> · 3× <small>raster</small></span>
+			<p><b>Cheaper to style, dearer to paint.</b> 81 µs of style, layout and paint per image against 467. The blur filter takes 8 to 10 ms of software raster against 3.</p>
+		</div>
+		<div>
+			<span class="figure">7.2 <small>vs</small> 6.8 <small>vs</small> 5.3</span>
+			<p><b>Smooth codebook yes, larger blur no.</b> At 24 characters: new codebook on 2×2 patches, the study's decoder, and the larger blur. A 16 px WebP got 7.7.</p>
+		</div>
+		<div>
+			<span class="figure">85 <small>vs</small> 5.4 <small>ms</small></span>
+			<p><b>Dropping the filter backfires.</b> A COLRv1 font that paints its own gradients renders exactly, and takes 16 times the raster time of the blur it replaces.</p>
+		</div>
+	</div>
+</section>
+
+<section>
+	<h2>Is it more efficient than the shipped format?</h2>
+	<p>It depends on which cost you count. The comparison below uses the study's smallest font tier, which is four characters for a 3:2 photo, because that is the size that costs about what the shipped number does once the page is compressed.</p>
+	<div class="scroll"><table><thead><tr><th></th><th>Shipped <code>--lqip</code></th><th>Font decoder, 4 characters</th><th>Verdict</th></tr></thead><tbody>
+<tr><th scope="row">Markup per image</th><td><code>style="--lqip:174436"</code> on the <code>&lt;img&gt;</code></td><td><code>b="iW.M"</code> on a wrapper</td><td><span class="verdict no">Shipped</span>no wrapper needed</td></tr>
+<tr><th scope="row">Bytes per image<span class="note">raw / brotli, in a gallery page</span></th><td class="num">22.1 / 5.2</td><td class="num">9.1 / 5.5<span class="note">5.8 if the wrapper has to be added</span></td><td><span class="verdict no">Even</span>0.3 to 0.6 bytes apart</td></tr>
+<tr><th scope="row">Stylesheet, once<span class="note">brotli</span></th><td class="num">511 B</td><td class="num">1,923 B</td><td><span class="verdict no">Shipped</span>1.4 kB smaller</td></tr>
+<tr><th scope="row">Colour error, dE<span class="note">tuning / held-out photos</span></th><td class="num">13.60 / 16.23</td><td class="num">9.62 / 12.24</td><td><span class="verdict yes">Font</span>a quarter lower</td></tr>
+<tr><th scope="row">Blind score<span class="note">two judges, same line-up</span></th><td class="judged"><span class="meter" style="--v:15%"><span></span></span><b>1.5</b></td><td class="judged"><span class="meter" style="--v:70%"><span></span></span><b>7.0</b></td><td><span class="verdict yes">Font</span>by a wide margin</td></tr>
+<tr><th scope="row">Main thread per image<span class="note">style + layout + paint</span></th><td class="num">467 µs</td><td class="num">81 µs</td><td><span class="verdict yes">Font</span>about a fifth</td></tr>
+<tr><th scope="row">Raster CPU per image<span class="note">software raster, 300×200</span></th><td class="num">3.0 ms</td><td class="num">8 to 10 ms</td><td><span class="verdict no">Shipped</span>about a third</td></tr>
+</tbody></table></div>
+	<ul>
+		<li><b>Quality per byte:</b> the font decoder wins clearly. The shipped format with the study's better encoder scored 2.5 in the same line-up.</li>
+		<li><b>Total bytes:</b> it never breaks even. It is 1.4 kB more stylesheet and slightly more per image.</li>
+		<li><b>Main thread:</b> the font needs no CSS arithmetic. Its cost is text layout, and it is not repeated when an ancestor's custom property changes. The study measured 8 to 11 ms against 109 to 144 ms for 200 placeholders in that case.</li>
+		<li><b>Raster:</b> the blur is the expensive part, and its radius grows as the cells get larger, so the smallest tier is the slowest. At 24 characters it is 5.3 ms. There was no GPU in this setup, so these numbers may not carry over to a phone.</li>
+		<li><b>Conditions:</b> everything the study listed still applies. It needs a wrapper element with a definite width and a <code>data:</code> font, and the placeholder can miss the first frame.</li>
+	</ul>
+	<figure class="sheet">
+		<figcaption><b>About the same bytes as the shipped format.</b> Compressed bytes per image under each name. The top four photos are from the tuning set, the bottom four are held out. For a 3:2 photo the study's 4- and 6-character tiers are the same payload.</figcaption>
+		<div class="sheet-scroll"><img src="sheet-equal-bytes.jpg" alt="Contact sheet of eight photographs with their placeholders from the shipped decoder, the shipped format with a new encoder, and five font decoder variants of four to six characters" style="--w:1386px" width="1386" height="973" loading="lazy"></div>
+	</figure>
+</section>
+
+<section>
+	<h2>A larger blur and a codebook trained for smoothness</h2>
+	<p>The study's codebook was trained to minimise colour error, cell by cell. The new one is trained through the renderer on a loss with two parts: pixel error with colour weighted up, and the error of the picture's edges against those of a blurred source. The second part charges for edges the photo does not have, which is what blotches and patch seams are. The encoder then makes a second pass on a perceptual loss.</p>
+	<div class="scroll"><table><thead><tr><th>At about 24 characters</th><th class="r">Bytes<br>brotli</th><th>Judged<br>3 judges</th><th class="r">Cleanliness<br>sub-score</th><th class="r">dE<br>held-out</th><th class="r">Colour error<br>held-out</th><th class="r">Spurious texture<br>held-out</th></tr></thead><tbody>
+<tr><th scope="row">Study's font decoder<span class="note">3×2 patch, blur 0.85 cell</span></th><td class="r num">23.7</td><td class="judged"><span class="meter" style="--v:68%"><span></span></span><b>6.8</b></td><td class="r num">5.8</td><td class="r num">8.47</td><td class="r num">2.22</td><td class="r num">1.62</td></tr>
+<tr class="new"><th scope="row">Smooth codebook, same blur<span class="note">3×2 patch, blur 0.85</span></th><td class="r num">23.4</td><td class="judged"><span class="meter" style="--v:63%"><span></span></span><b>6.3</b></td><td class="r num">5.2</td><td class="r num">8.38</td><td class="r num">2.14</td><td class="r num">1.76</td></tr>
+<tr class="new"><th scope="row">Smooth codebook, larger blur<span class="note">3×2 patch, blur 1.2. The idea as proposed.</span></th><td class="r num">22.4</td><td class="judged"><span class="meter" style="--v:53%"><span></span></span><b>5.3</b></td><td class="r num">7.2</td><td class="r num">9.42</td><td class="r num">1.97</td><td class="r num">0.97</td></tr>
+<tr class="new"><th scope="row">Smooth codebook, smaller patch<span class="note">2×2 patch, blur 1.0</span></th><td class="r num">23.9</td><td class="judged"><span class="meter" style="--v:72%"><span></span></span><b>7.2</b></td><td class="r num">7.0</td><td class="r num">8.97</td><td class="r num">1.77</td><td class="r num">1.39</td></tr>
+<tr><th scope="row">Reference: 16 px WebP data URI</th><td class="r num">79.1</td><td class="judged"><span class="meter" style="--v:77%"><span></span></span><b>7.7</b></td><td class="r num">6.7</td><td class="r num">6.23</td><td class="r num">1.70</td><td class="r num">2.46</td></tr>
+</tbody></table></div>
+	<ul>
+		<li><b>The larger blur does what it says and judges did not want it.</b> Spurious texture falls by 40% and cleanliness rises to 7.2, but the picture loses its layout. Judges called it clean but very soft, and it puts pink and teal casts on near-white photos.</li>
+		<li><b>The smaller patch is the better lever.</b> A 2×2 patch has a third fewer colours per character to get wrong. All three judges ranked it above the study's decoder and below the WebP. Colour error is 20% lower on held-out photos and spurious texture 14% lower.</li>
+		<li><b>Training for smoothness alone is not enough.</b> On the same 3×2 patch and blur, the new codebook was ranked just below the old one.</li>
+		<li><b>Below 24 characters the old codebook holds.</b> At about 12 characters the study's decoder scored 8.2 and the new ones 6.7 to 6.8. At 4 it scored 7.0 against 6.0.</li>
+	</ul>
+	<figure class="sheet">
+		<figcaption><b>About 24 characters.</b> The study's decoder, the three new blur variants, the two filter-free fonts and the WebP reference. Note the hats, the skier and the parrots.</figcaption>
+		<div class="sheet-scroll"><img src="sheet-24.jpg" alt="Contact sheet of eight photographs with their placeholders from seven methods at about 24 characters" style="--w:1386px" width="1386" height="973" loading="lazy"></div>
+	</figure>
+	<p>One caution about the scores. A score only means something inside its line-up. The study's 12-character decoder got 8.2 beside smaller methods and 4.5 beside larger ones, from the same renders, and its smallest tier got 4.7 in one line-up and 7.0 in another. Differences under about a point between two font variants did not hold across line-ups. The gap to the shipped format did, every time.</p>
+</section>
+
+<section>
+	<h2>A font that needs no blur filter</h2>
+	<p>Since the filter is the cost, the obvious move is to let the font paint soft shapes itself. COLRv1 fonts can draw gradients and composite them. I built one where each character is a patch of interpolation nodes and each node paints its colour through a fixed alpha mask.</p>
+	<div class="two">
+		<div>
+			<h3>It works</h3>
+			<ul>
+				<li>Text is painted in order with plain source-over, so a later glyph can only cover an earlier one. The masks are shaped so that the result is still an exact bilinear interpolation of the node colours.</li>
+				<li>One of the four mask quadrants is not separable. It is built as a sum of products of gradients.</li>
+				<li>Chromium matches the numeric model to 1 to 2 levels in 255, for patches from 1×1 to 3×2.</li>
+				<li>Scores in the real browser match the model's prediction within 0.05 dE.</li>
+			</ul>
+		</div>
+		<div>
+			<h3>It is not worth using</h3>
+			<ul>
+				<li>Software raster takes 85 ms per placeholder. The blur font takes 5.4 ms.</li>
+				<li>Compositing inside the glyphs is most of that. But even a plain solid COLRv1 cell, with no gradient at all, costs 5.4 ms.</li>
+				<li>It looked no better: 5.8 at 24 characters, with bilinear creases and streaks, and 3.7 at 6.</li>
+				<li>COLRv1 is in Chrome 98 and Firefox 107. I could not confirm Safari.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="scroll"><table><thead><tr><th>Glyph construction, 24 characters at 300×200</th><th class="r">Raster CPU per placeholder</th></tr></thead><tbody>
+<tr><th scope="row">Flat colour, no placeholder</th><td class="r num">0.15 ms</td></tr>
+<tr><th scope="row">Study's font: COLRv0 cells + CSS blur</th><td class="r num">5.36 ms</td></tr>
+<tr><th scope="row">COLRv1, solid cells only<span class="note">wrong picture, for timing</span></th><td class="r num">5.37 ms</td></tr>
+<tr><th scope="row">COLRv1, one linear gradient per cell<span class="note">wrong picture, for timing</span></th><td class="r num">7.30 ms</td></tr>
+<tr><th scope="row">COLRv1, exact masks, one series term</th><td class="r num">46.9 ms</td></tr>
+<tr><th scope="row">COLRv1, exact masks, four series terms</th><td class="r num">85.1 ms</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+	<h2>What I would do with this</h2>
+	<ul>
+		<li><b>If a wrapper element is acceptable,</b> the font decoder is the better format at the shipped format's size. Use the study's codebook at 4 to 12 characters and the smooth 2×2 codebook at 24.</li>
+		<li><b>Do not raise the blur.</b> It trades the layout away, and it makes the raster cost worse.</li>
+		<li><b>Do not pursue the filter-free font</b> unless a GPU measurement says otherwise.</li>
+		<li><b>The raster cost of the small tiers is the open problem.</b> Rastering the blurred text small and scaling it up should remove most of it. I did not try it.</li>
+		<li><b>For a bare <code>&lt;img&gt;</code></b> nothing here changes the study's advice.</li>
+	</ul>
+</section>
+
+<section>
+	<h2>All scores</h2>
+	<p>Three blind line-ups, 24 photos each, Opus judges who saw lettered columns only. Bytes are the marginal brotli cost per image with the attribute on an existing wrapper.</p>
+	<details>
+		<summary>Show the three line-ups</summary>
+		<div class="scroll"><table><thead><tr><th>Method</th><th class="r">Chars</th><th class="r">Bytes</th><th class="r">Score</th><th class="r">Each judge</th><th class="r">Colour</th><th class="r">Structure</th><th class="r">Cleanliness</th></tr></thead><tbody>
+<tr class="group"><th colspan="8">Equal-bytes line-up, 2 judges</th></tr>
+<tr><th scope="row">Study font, 6 chars</th><td class="r num">5.4</td><td class="r num">7.0</td><td class="r num">7.25</td><td class="r num">7, 7.5</td><td class="r num">7.50</td><td class="r num">7.25</td><td class="r num">7.75</td></tr>
+<tr><th scope="row">Study font, 4 chars</th><td class="r num">4.1</td><td class="r num">5.5</td><td class="r num">7.00</td><td class="r num">6.5, 7.5</td><td class="r num">7.25</td><td class="r num">7.00</td><td class="r num">7.50</td></tr>
+<tr class="new"><th scope="row">Smooth 2×2, 6 chars</th><td class="r num">6.0</td><td class="r num">7.1</td><td class="r num">6.50</td><td class="r num">6, 7</td><td class="r num">6.75</td><td class="r num">6.75</td><td class="r num">6.25</td></tr>
+<tr class="new"><th scope="row">Smooth 2×2, 4 chars</th><td class="r num">4.5</td><td class="r num">6.4</td><td class="r num">6.00</td><td class="r num">5.5, 6.5</td><td class="r num">6.00</td><td class="r num">5.75</td><td class="r num">7.50</td></tr>
+<tr class="new"><th scope="row">Larger blur 3×2, 4 chars</th><td class="r num">4.1</td><td class="r num">5.6</td><td class="r num">4.75</td><td class="r num">4.5, 5</td><td class="r num">4.25</td><td class="r num">4.75</td><td class="r num">6.75</td></tr>
+<tr><th scope="row">One number, 16 digits</th><td class="r num">–</td><td class="r num">10.3</td><td class="r num">4.00</td><td class="r num">3.5, 4.5</td><td class="r num">5.75</td><td class="r num">4.50</td><td class="r num">2.25</td></tr>
+<tr><th scope="row">Shipped format, new encoder</th><td class="r num">–</td><td class="r num">4.6</td><td class="r num">2.50</td><td class="r num">2.5, 2.5</td><td class="r num">2.00</td><td class="r num">3.00</td><td class="r num">3.00</td></tr>
+<tr><th scope="row">Shipped</th><td class="r num">–</td><td class="r num">5.2</td><td class="r num">1.50</td><td class="r num">1.5, 1.5</td><td class="r num">1.25</td><td class="r num">2.00</td><td class="r num">2.50</td></tr>
+<tr class="group"><th colspan="8">Small line-up, 3 judges</th></tr>
+<tr><th scope="row">Study font, 12 chars</th><td class="r num">9.8</td><td class="r num">11.0</td><td class="r num">8.17</td><td class="r num">8, 8.5, 8</td><td class="r num">8.50</td><td class="r num">8.50</td><td class="r num">7.17</td></tr>
+<tr class="new"><th scope="row">Larger blur 3×2, 12 chars</th><td class="r num">9.8</td><td class="r num">10.5</td><td class="r num">6.83</td><td class="r num">7, 7, 6.5</td><td class="r num">7.17</td><td class="r num">7.00</td><td class="r num">6.33</td></tr>
+<tr class="new"><th scope="row">Filter-free 1×1, 12 chars</th><td class="r num">11.7</td><td class="r num">12.4</td><td class="r num">6.83</td><td class="r num">6, 7.5, 7</td><td class="r num">7.33</td><td class="r num">7.33</td><td class="r num">5.50</td></tr>
+<tr class="new"><th scope="row">Smooth 2×2, 12 chars</th><td class="r num">12.6</td><td class="r num">13.8</td><td class="r num">6.67</td><td class="r num">6.5, 6, 7.5</td><td class="r num">6.83</td><td class="r num">6.17</td><td class="r num">8.00</td></tr>
+<tr class="new"><th scope="row">Smooth 2×2, 6 chars</th><td class="r num">6.0</td><td class="r num">7.1</td><td class="r num">6.67</td><td class="r num">6.5, 6.5, 7</td><td class="r num">6.83</td><td class="r num">6.17</td><td class="r num">8.00</td></tr>
+<tr><th scope="row">Two numbers, colour-first (bare img)</th><td class="r num">–</td><td class="r num">17.3</td><td class="r num">5.83</td><td class="r num">6, 5.5, 6</td><td class="r num">6.17</td><td class="r num">6.33</td><td class="r num">5.33</td></tr>
+<tr class="new"><th scope="row">Larger blur 3×2, 6 chars</th><td class="r num">5.4</td><td class="r num">7.5</td><td class="r num">5.17</td><td class="r num">5, 5, 5.5</td><td class="r num">5.00</td><td class="r num">5.33</td><td class="r num">6.00</td></tr>
+<tr><th scope="row">Study font, 6 chars</th><td class="r num">5.4</td><td class="r num">7.0</td><td class="r num">4.67</td><td class="r num">4.5, 4.5, 5</td><td class="r num">4.33</td><td class="r num">5.00</td><td class="r num">7.17</td></tr>
+<tr class="new"><th scope="row">Filter-free 1×1, 6 chars</th><td class="r num">5.6</td><td class="r num">7.0</td><td class="r num">3.67</td><td class="r num">4, 3.5, 3.5</td><td class="r num">5.00</td><td class="r num">3.00</td><td class="r num">3.50</td></tr>
+<tr><th scope="row">One number, 16 digits</th><td class="r num">–</td><td class="r num">10.3</td><td class="r num">3.17</td><td class="r num">3.5, 3, 3</td><td class="r num">4.00</td><td class="r num">3.83</td><td class="r num">2.00</td></tr>
+<tr><th scope="row">Shipped format, new encoder</th><td class="r num">–</td><td class="r num">4.6</td><td class="r num">2.17</td><td class="r num">2.5, 2, 2</td><td class="r num">2.00</td><td class="r num">2.67</td><td class="r num">3.67</td></tr>
+<tr><th scope="row">Shipped</th><td class="r num">–</td><td class="r num">5.2</td><td class="r num">1.17</td><td class="r num">1.5, 1, 1</td><td class="r num">1.17</td><td class="r num">1.50</td><td class="r num">3.00</td></tr>
+<tr class="group"><th colspan="8">Medium line-up, 3 judges</th></tr>
+<tr><th scope="row">16 px WebP data URI</th><td class="r num">–</td><td class="r num">79.1</td><td class="r num">7.67</td><td class="r num">7.5, 7.5, 8</td><td class="r num">7.83</td><td class="r num">8.33</td><td class="r num">6.67</td></tr>
+<tr class="new"><th scope="row">Smooth 2×2, 24 chars</th><td class="r num">24.6</td><td class="r num">23.9</td><td class="r num">7.17</td><td class="r num">7, 7, 7.5</td><td class="r num">7.17</td><td class="r num">7.17</td><td class="r num">7.00</td></tr>
+<tr><th scope="row">Study font, 24 chars</th><td class="r num">24.1</td><td class="r num">23.7</td><td class="r num">6.83</td><td class="r num">7, 6.5, 7</td><td class="r num">6.33</td><td class="r num">7.83</td><td class="r num">5.83</td></tr>
+<tr class="new"><th scope="row">Smooth codebook 3×2, same blur, 24 chars</th><td class="r num">24.1</td><td class="r num">23.4</td><td class="r num">6.33</td><td class="r num">6.5, 6, 6.5</td><td class="r num">5.83</td><td class="r num">7.67</td><td class="r num">5.17</td></tr>
+<tr class="new"><th scope="row">Filter-free 1×1, 24 chars</th><td class="r num">23.1</td><td class="r num">21.5</td><td class="r num">5.83</td><td class="r num">5.5, 6, 6</td><td class="r num">5.83</td><td class="r num">6.67</td><td class="r num">4.67</td></tr>
+<tr><th scope="row">Three numbers, colour-first</th><td class="r num">–</td><td class="r num">25.1</td><td class="r num">5.67</td><td class="r num">6, 5.5, 5.5</td><td class="r num">6.00</td><td class="r num">5.50</td><td class="r num">4.67</td></tr>
+<tr class="new"><th scope="row">Larger blur 3×2, 24 chars</th><td class="r num">24.1</td><td class="r num">22.4</td><td class="r num">5.33</td><td class="r num">5, 5.5, 5.5</td><td class="r num">5.67</td><td class="r num">4.83</td><td class="r num">7.17</td></tr>
+<tr class="new"><th scope="row">Filter-free 2×1, 24 chars</th><td class="r num">20.6</td><td class="r num">19.3</td><td class="r num">4.67</td><td class="r num">4, 5, 5</td><td class="r num">5.50</td><td class="r num">5.83</td><td class="r num">3.17</td></tr>
+<tr><th scope="row">Study font, 12 chars</th><td class="r num">9.8</td><td class="r num">11.0</td><td class="r num">4.50</td><td class="r num">4.5, 4.5, 4.5</td><td class="r num">4.67</td><td class="r num">4.17</td><td class="r num">6.67</td></tr>
+<tr><th scope="row">4×3 colour grid</th><td class="r num">–</td><td class="r num">26.0</td><td class="r num">4.17</td><td class="r num">4.5, 4, 4</td><td class="r num">4.83</td><td class="r num">3.50</td><td class="r num">5.83</td></tr>
+<tr><th scope="row">Two numbers, colour-first</th><td class="r num">–</td><td class="r num">17.3</td><td class="r num">3.50</td><td class="r num">3.5, 3.5, 3.5</td><td class="r num">4.00</td><td class="r num">3.50</td><td class="r num">4.83</td></tr>
+<tr><th scope="row">One number, 16 digits</th><td class="r num">–</td><td class="r num">10.3</td><td class="r num">2.00</td><td class="r num">2, 2, 2</td><td class="r num">2.33</td><td class="r num">2.50</td><td class="r num">2.17</td></tr>
+</tbody></table></div>
+	</details>
+</section>
+
+<section>
+	<h2>Limits</h2>
+	<ul>
+		<li>Chromium 158 only, software raster only.</li>
+		<li>Two or three judges per line-up. The gradient codecs that led the study scored lower here than there, which is another sign of how much a line-up shifts the scale.</li>
+		<li>The study's audit measured 2.1 ms of raster for the 24-character font with the same script. Here it was 5.3 ms in two runs, with the shipped decoder at 3.0 against 3.5. I could not explain the difference. The main-thread numbers agree.</li>
+		<li>The colour casts of the larger-blur codebook come from a chroma weight of 4 in training. A lower weight was not judged.</li>
+		<li>New payloads come from a Python lab encoder (6 to 12 ms per image, or 0.13 to 0.32 s with the second pass). Nothing in <code>src/</code> was changed.</li>
+	</ul>
+</section>
+
+<section>
+	<h2>Reproduce</h2>
+	<p>Everything is on the branch <code>claude/sharp-ritchie-lfxsub</code> under <code>bench/lab/font3</code>, with the study's bench merged in. <code>bench/lab/font3/README.md</code> is this report in plain text with the full tables.</p>
+<pre>bench/lab/font3/fetch-train.sh                      # training thumbnails
+bun bench/lab/font3/export-targets.mjs
+bench/lab/font3/books.sh                            # train, freeze, encode
+bun bench/run.mjs lab-font3-s22-n24 --corpus holdout --sheet</pre>
+</section>
+
+<footer>
+	Photographs: the Kodak test suite and Lorem Picsum (48, used for tuning) and COCO val2017 (50, held out). Codebooks were trained on 600 other Lorem Picsum photos. dE is mean Oklab distance ×100 at 32 px. Original study: <a href="https://claude.ai/artifact/QzdNYoE8XvSfzKp9ZMTddG">lquip Placeholder Study</a>.
+</footer>
+</main>

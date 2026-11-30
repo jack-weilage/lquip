@@ -1,0 +1,10 @@
+s103-n8x6 renderer="blobs"       dE 7.021 ssim 0.561 chroma 2.47 sat 0.85 | 102 bits, 43 comps (5 chroma) 36.0 B
+s103-n8x6 renderer="blobs";pool=4x3;weight=16 dE 7.254 ssim 0.501 chroma 2.16 sat 0.93 | 103 bits, 44 comps (16 chroma) 36.0 B
+s103-n8x6 renderer="blobs";pool=4x3;weight=16;Ry=2 dE 7.351 ssim 0.492 chroma 2.16 sat 0.91 | 103 bits, 44 comps (16 chroma) 36.0 B
+s103-n8x6 renderer="blobs";pool=4x3;weight=40;Ry=2 dE 7.584 ssim 0.458 chroma 2.08 sat 0.94 | 102 bits, 43 comps (20 chroma) 36.0 B
+s103-n8x6 renderer="blobs";pool=4x3;weight=16;Ry=2;nodes=[6,5] dE 7.612 ssim 0.456 chroma 2.18 sat 0.91 | 102 bits, 41 comps (16 chroma) 36.0 B
+s103-n8x6 pool=4x3;weight=40     dE 7.459 ssim 0.470 chroma 2.08 sat 0.92 | 102 bits, 43 comps (20 chroma) 36.0 B
+s149-n10x7 renderer="blobs";pool=4x3;weight=16;Ry=2 dE 6.637 ssim 0.585 chroma 2.06 sat 0.91 | 149 bits, 62 comps (20 chroma) 51.0 B
+s149-n10x7 renderer="blobs";pool=5x4;weight=40;Ry=2 dE 7.011 ssim 0.518 chroma 1.91 sat 0.93 | 149 bits, 61 comps (32 chroma) 51.0 B
+s149-n10x7 renderer="blobs";pool=5x4;weight=40;Ry=2;nodes=[8,6] dE 7.147 ssim 0.496 chroma 1.92 sat 0.94 | 149 bits, 61 comps (33 chroma) 51.0 B
+s149-n10x7 pool=5x4;weight=40     dE 6.944 ssim 0.521 chroma 1.91 sat 0.94 | 149 bits, 61 comps (32 chroma) 51.0 B

@@ -21,7 +21,7 @@ if (import.meta.main) {
 	const [name, ...variants] = process.argv.slice(2);
 	for (const v of variants) {
 		const over = {};
-		for (const part of v.split(",")) {
+		for (const part of v.split(";")) {
 			const [k, val] = part.split("=");
 			if (k === "pool") over.chromaPool = val.split("x").map(Number);
 			else if (k === "weight") over.chromaWeight = Number(val);

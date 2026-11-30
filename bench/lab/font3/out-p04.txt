@@ -1,0 +1,22 @@
+100 placeholders at 300x200; thread CPU over a flat-colour page, per placeholder (median of 5)
+method                             total ms  main thread µs  raster ms  edge
+baseline                               9.76             488       3.57     –
+lab-font2-n4                          19.54             182       8.73    55
+lab-font3-lowres-font2-n4              1.93             573       0.09    11
+lab-font2-n12                         13.66             123       5.97   119
+lab-font3-lowres-font2-n12             2.39             568       0.21    21
+lab-font2-n24                          9.72             119       4.20   188
+lab-font3-lowres-font2-n24             3.47             555       0.54    83
+lab-font3-s22-n24                     10.62             109       4.45   255
+lab-font3-lowres-s22-n24               3.09             654       0.43    80
+lab-priorart-ref-datauri-webp-16       0.46              29       0.07     –
+scrolling 350 placeholders into view; thread CPU over a flat-colour page, per placeholder (median of 5)
+method                             total ms  main thread µs  raster ms  edge
+baseline                               6.71              24       3.03     –
+lab-font2-n4                           5.30              27       2.43    55
+lab-font3-lowres-font2-n4              3.57              95       0.91    11
+lab-font2-n24                          3.34              29       1.50   188
+lab-font3-lowres-font2-n24             3.03             104       0.75    83
+
+with the view-timeline option (LQ_VIEW=1)
+lab-font3-lowres-font2-n4              5.08             878      -0.03    11

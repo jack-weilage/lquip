@@ -1,0 +1,3 @@
+low-res            differing pixels 97491 of 910000 mean 0.150 max 24
+study decoder      differing pixels 0 of 910000 mean 0.000 max 0
+no decoder again   differing pixels 0 of 910000 mean 0.000 max 0

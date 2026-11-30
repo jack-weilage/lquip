@@ -134,6 +134,8 @@ export async function renderInBrowser(method, images, payloads) {
 			`<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#fff}</style><style>${method.css}</style></head><body>${cells.join("\n")}</body></html>`,
 		);
 		await page.evaluate(() => document.fonts.ready);
+		// A method may ask for time to settle (export const settleMs), e.g. when it shows itself a few frames late.
+		if (method.settleMs) await page.waitForTimeout(method.settleMs);
 		const screenshot = await page.screenshot({ type: "png" });
 		const renders = [];
 		for (let index = 0; index < images.length; index++) {

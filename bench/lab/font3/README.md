@@ -11,7 +11,7 @@ Nothing in `src/` was changed. The illustrated version is at https://claude.ai/a
 
 ## Answers
 
-**1. More efficient than the shipped format: in quality per byte and in main-thread work, yes. In total bytes and in raster work, no.**
+**1. More efficient than the shipped format: in quality per byte and in main-thread work, yes. In total bytes and in raster work, no (but see 4 for raster).**
 
 | | shipped `--lqip` | font decoder, smallest tier (`font2-n4`) |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ Nothing in `src/` was changed. The illustrated version is at https://claude.ai/a
 - The 4- and 6-character tiers of the study are the same payload for a 3:2 photo; they only differ at other aspect ratios (5.4 characters on average for `font2-n6`).
 - The font stylesheet is 1.4 kB larger, once. On bytes alone the font never breaks even with the shipped format.
 - Main-thread work is about a fifth of the shipped decoder's. It is not repeated when an ancestor's custom property changes (measured in the study: 8 to 11 ms against 109 to 144 ms for 200 placeholders).
-- The blur filter is the cost. In software raster the 4-character tier takes about three times the shipped decoder's raster CPU (2.5 and 3.4 times in two runs), because the blur radius grows as the cells get larger. At 24 characters it is 1.8 times. There is no GPU here, so this may not transfer to a phone.
+- The blur filter is the cost. In software raster the 4-character tier takes about three times the shipped decoder's raster CPU (2.5 and 3.4 times in two runs), because the blur radius grows as the cells get larger. At 24 characters it is 1.8 times. There is no GPU here, so this may not transfer to a phone. Answer 4 below removes most of it.
 - The conditions from the study still apply: a wrapper element with a definite width, a `data:` font, and a placeholder that can miss the first frame.
 
 **2. A codebook trained for smoothness helps where it was aimed, but the larger blur does not.**
@@ -43,6 +43,31 @@ Nothing in `src/` was changed. The illustrated version is at https://claude.ai/a
 - It renders exactly: every cell is an interpolation node, and glyph masks are shaped so that ordinary source-over text painting gives a bilinear interpolation. Chromium matches the numeric model to 1 to 2 levels in 255.
 - It is much slower, not faster. Software raster takes 85 ms per placeholder against 5.4 ms for the blur font. Compositing inside the glyphs accounts for most of it, but even a plain solid COLRv1 cell costs as much as the whole blur decoder.
 - It looked no better: 5.8 at 24 characters (bilinear creases and streaks), 3.7 at 6.
+
+**4. Rastering the blur small and stretching it works in Chromium, with side effects.** (Added after the first write-up.)
+
+| per placeholder, whole browser | shipped | font as measured above | font, low-res raster |
+| --- | --- | --- | --- |
+| page load, 4 characters: thread CPU | 9.8 ms | 19.5 ms | 1.9 ms |
+| page load, 24 characters: thread CPU | 9.8 ms | 9.7 ms | 3.5 ms |
+| page load: main thread | 488 µs | 120 to 180 µs | 555 to 650 µs |
+| scrolled into view, 4 / 24 characters: thread CPU | 6.7 ms | 5.3 / 3.3 ms | 3.6 / 3.0 ms |
+| dE, held-out, 4 / 24 characters | 16.23 | 12.24 / 8.47 | 12.26 / 8.49 |
+| bytes per image, brotli, 4 characters | 5.2 | 5.5 | 5.1 |
+
+- The payload moves to an inner `<i>` (`<picture><i b="iW.M"></i><img …></picture>`). The `<i>` is the layer that gets scaled; its `::before` holds the text and the blur. Because the blur belongs to a descendant of the layer, it is painted into the layer's own tiles.
+- For its first 60 ms the layer has scale 1, held by a one-step animation of a custom property, so the tiles are made at 8 px per cell. When the scale jumps to its real value, `will-change: transform` makes Chromium keep those tiles and stretch them. The picture is the same to 0.5 levels in 255 on average (8 at most), and dE moves by 0.02.
+- Total CPU at page load falls to a tenth for the smallest tier (a fifth of the shipped decoder's) and to a third for 24 characters. The extra markup compresses away.
+- What it costs:
+  - Every placeholder becomes a compositor layer, and so does the image above it. A scaled photo is then resampled by the compositor: the loaded page is no longer pixel-identical to the page without a decoder (11% of pixels differ, by 0.15 levels on average and 24 at most). I did not measure memory.
+  - Main-thread work rises from about 150 µs to about 600 µs per image, above the shipped decoder. The animation costs two extra style passes.
+  - The placeholder appears 60 ms later.
+- When it silently falls back to the slow path (same picture, no saving): a main thread too busy to paint within the delay (60 ms is borderline at 6x CPU throttling; 30 ms is too short), placeholders that start tens of thousands of pixels below the fold, a placeholder scrolled far away and back, animations disabled by the page, and DevTools device emulation. Real device scale factors of 1.5, 2 and 3 keep the small raster.
+- Tying the jump to a view timeline instead keeps far-away placeholders small, but re-evaluates every placeholder's animation on each scroll frame (878 µs of main thread per placeholder scrolled in, against 95). It is off by default (`view: true` in `lowres.mjs`).
+- Things that did not lower the resolution: `will-change` or `translateZ(0)` on the study's pseudo-element (the blur just moves to the compositor, at screen size), animating `scale` directly (Chromium rasters at the animation's largest scale), `perspective`, and a late scale without `will-change`.
+- This relies on a Chromium heuristic, not on anything specified. Other engines were not run.
+- A measuring trap: element screenshots and clipped screenshots taken through DevTools make Chromium re-raster the layer at full size, so they always show the slow path. The checks here read whole-viewport screenshots.
+- An interactive explanation of the decoder, with both real stylesheets running side by side, is at https://claude.ai/artifact/1HqKaoPyueQ5jKRMjJWze1 (`explainer/`).
 
 ## What was built
 
@@ -143,7 +168,6 @@ Page-load cost, 200 placeholders at 300x200 with a different payload each, threa
 
 ## Not tried
 
-- Rastering the blurred text at a low resolution and scaling it up, which would remove most of the blur cost of the small tiers.
 - Position-dependent glyphs through GSUB, for example a first character that sets a base colour.
 - A codebook between the two: the study's training loss with the 2x2 patch.
 
@@ -172,5 +196,7 @@ Python needs `numpy`, `pillow`, `fonttools` and `brotli`.
 - `mkfont.py`, `nodescss.mjs`: the COLRv1 nodes font and its stylesheet. `v01_check.py` compares Chromium with the model; `p02-raster.mjs` times it.
 - `method.mjs`: harness shim (`bench/methods/lab-font3-*.mjs`).
 - `e01_oracle.py`: what each renderer can do with unquantised colours.
+- `lowres.mjs`: the low-res raster decoder (`bench/methods/lab-font3-lowres-*.mjs`). `p03-lowres.mjs` compares the CSS variants that were tried, `p04-cost.mjs` measures whole-browser cost at load and while scrolling, `p05-lowres-robust.mjs` and `p06-ontop.mjs` test when it holds and what it does to a loaded image; their output is in `out-p0*.txt`.
 - `blind.mjs`, `judged/`: blind sheets, the key, the judges' answers, `collect.py`, wire and cost numbers.
 - `report-sheets.mjs`, `report/`: the labelled sheets and the page of the write-up.
+- `explainer/`: the interactive explainer (`build.mjs` injects the font's codebook and real payloads into `template.html`).

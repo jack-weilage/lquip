@@ -116,7 +116,7 @@ Other limits:
 - A cheaper colour-first decoder. A plain per-node grid decoder cost a third of the style work with a 0.9 kB stylesheet, but was only tried luma-led.
 - Colour-first at one number. Heavier chroma weighting and a chroma-from-luma term at 53 bits did not convince the judges.
 - Tuning against judges instead of dE. Colour error and spurious texture together explain the scores much better than dE does.
-- A smoother font decoder, since judges marked it down for its mosaic look. Built since: see `bench/lab/font3/README.md`. A smoothness-trained codebook on 2x2 patches was ranked above the decoder here at 24 characters; a larger blur was ranked below it; a filter-free COLRv1 font works but rasters 16 times slower.
+- A smoother font decoder, since judges marked it down for its mosaic look. Built since: see `bench/lab/font3/README.md`. A smoothness-trained codebook on 2x2 patches was ranked above the decoder here at 24 characters; a larger blur was ranked below it; a filter-free COLRv1 font works but rasters 16 times slower; rastering the blur small and stretching it cuts the decoder's total CPU to a tenth at 4 characters, at the price of a compositor layer per image.
 
 ## Where things are
 

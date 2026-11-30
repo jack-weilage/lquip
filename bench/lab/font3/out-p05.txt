@@ -1,0 +1,26 @@
+delay 0 ms, CPU 1x                                         diff   0.00/0   edge  55
+delay 16 ms, CPU 1x                                        diff   0.00/0   edge  11
+delay 30 ms, CPU 1x                                        diff   0.53/8   edge  11
+delay 60 ms, CPU 1x                                        diff   0.53/8   edge  11
+delay 120 ms, CPU 1x                                       diff   0.53/8   edge  11
+delay 0 ms, CPU 6x                                         diff   0.20/3   edge  55
+delay 16 ms, CPU 6x                                        diff   0.00/0   edge  55
+delay 30 ms, CPU 6x                                        diff   0.00/0   edge  55
+delay 60 ms, CPU 6x                                        diff   0.00/0   edge  11
+delay 120 ms, CPU 6x                                       diff   0.53/8   edge  11
+cell 4 px                                                  diff   0.64/7   edge   7
+cell 16 px                                                 diff   0.63/7   edge  18
+scrolled 30000 px away and back                            diff   0.00/0   edge  55
+fluid width, viewport resized 1300 -> 900                  diff   0.38/7   edge  79
+fluid width, viewport resized 700 -> 1300                  diff   0.61/8   edge  11
+page zoom 2 (html{zoom:2})                                 diff   0.66/8   edge   0
+*{animation:none!important}                                diff   0.20/3   edge  55
+prefers-reduced-motion rule that zeroes durations          diff   0.53/8   edge  55
+display toggled off and on after load                      diff   0.53/8   edge  11
+below the fold, timer only, wheel 100 px / 30 ms           diff   0.53/8   edge  11
+below the fold, timer + view timeline, wheel 100/30        diff   0.53/8   edge  11
+below the fold, timer only, jump                           diff   0.53/8   edge  11
+30000 px below at load, timer only, wheel in               diff   0.00/0   edge  55
+30000 px below at load, timer + view timeline, wheel in    diff   0.53/8   edge  11
+30000 px below at load, timer + view timeline, jump        diff   0.00/0   edge  55
+opaque image loaded on top, against no decoder             diff  0.00/53

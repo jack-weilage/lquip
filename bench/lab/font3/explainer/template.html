@@ -1,0 +1,430 @@
+<title>lquip Font Decoder Explained</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (44rem). Each step is prose followed by one interactive figure on a raised surface. */
+:root {
+	--bg: #f6f7f9;
+	--surface: #ffffff;
+	--ink: #171a21;
+	--muted: #5a6170;
+	--line: #dde1e8;
+	--grid: #e6e9ee;
+	--accent: #1f6fd0;
+	--wash: #edf3fb;
+	--good: #0f7b2c;
+	--bad: #c2332f;
+	--font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+	--font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+	--font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) {
+		--bg: #111318; --surface: #191c23; --ink: #e9ebf0; --muted: #9aa2b1; --line: #2b303b; --grid: #252a34;
+		--accent: #6aa9f5; --wash: #1b2536; --good: #3fbf5f; --bad: #f0716d;
+		color-scheme: dark;
+	}
+}
+:root[data-theme="dark"] {
+	--bg: #111318; --surface: #191c23; --ink: #e9ebf0; --muted: #9aa2b1; --line: #2b303b; --grid: #252a34;
+	--accent: #6aa9f5; --wash: #1b2536; --good: #3fbf5f; --bad: #f0716d;
+	color-scheme: dark;
+}
+body {
+	background: var(--bg);
+	color: var(--ink);
+	font: 16px/1.6 var(--font-body);
+	padding-block: 2.5rem 4rem;
+	padding-left: max(16px, env(safe-area-inset-left, 0px));
+	padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+main { max-width: 44rem; margin: 0 auto; display: flex; flex-direction: column; gap: 2.75rem; }
+section, header { display: flex; flex-direction: column; gap: 0.9rem; min-width: 0; }
+section > p, header > p, section > ul { margin: 0; }
+h1, h2 { font-family: var(--font-display); font-weight: 600; text-wrap: balance; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(1.9rem, 5vw, 2.7rem); letter-spacing: -0.02em; }
+h2 { font-size: 1.4rem; letter-spacing: -0.01em; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+h2 .step { font: 500 0.78rem var(--font-mono); color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; display: block; margin-bottom: 0.4rem; }
+.eyebrow { font: 500 0.78rem/1 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 1.12rem; line-height: 1.55; }
+a { color: var(--accent); }
+code { font: 0.86em var(--font-mono); background: var(--wash); padding: 0.1em 0.35em; border-radius: 4px; overflow-wrap: anywhere; }
+ul { padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.4rem; }
+.fig { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem; display: flex; flex-direction: column; gap: 0.9rem; min-width: 0; }
+.row { display: flex; flex-wrap: wrap; gap: 0.5rem 0.75rem; align-items: center; }
+.label { font: 500 0.72rem var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.chips button {
+	font: 500 0.82rem var(--font-body); color: var(--ink); background: var(--bg); border: 1px solid var(--line);
+	border-radius: 999px; padding: 0.25rem 0.7rem; cursor: pointer;
+}
+.chips button[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+button:focus-visible, input:focus-visible, canvas:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; }
+.panels.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.panel { display: flex; flex-direction: column; gap: 0.35rem; min-width: 0; }
+.panel > span { font-size: 0.8rem; color: var(--muted); }
+.panel canvas, .panel img, .box { width: 100%; height: auto; display: block; border-radius: 4px; background: var(--grid); }
+@media (max-width: 30rem) { .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } .panels .wide { grid-column: 1 / -1; } }
+.payload { display: flex; align-items: baseline; gap: 0; font: 1rem var(--font-mono); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 0.45rem 0.6rem; min-width: 0; }
+.payload span { color: var(--muted); white-space: nowrap; }
+.payload input { flex: 1; min-width: 4rem; font: inherit; color: var(--ink); background: transparent; border: 0; padding: 0; letter-spacing: 0.06em; }
+.meta { font-size: 0.82rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+#book { width: 100%; height: auto; display: block; cursor: pointer; image-rendering: pixelated; }
+#cells { cursor: pointer; }
+input[type="range"] { flex: 1; min-width: 8rem; accent-color: var(--accent); }
+.val { font: 500 0.85rem var(--font-mono); min-width: 6.5rem; font-variant-numeric: tabular-nums; }
+label.check { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.9rem; cursor: pointer; }
+label.check input { accent-color: var(--accent); width: 1rem; height: 1rem; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+tbody tr:last-child > * { border-bottom: 0; }
+thead th { font: 500 0.72rem/1.3 var(--font-mono); color: var(--muted); vertical-align: bottom; }
+tbody th { font-weight: 500; }
+.r { text-align: right; }
+.num { font-family: var(--font-mono); font-size: 0.82rem; white-space: nowrap; }
+.bar { display: inline-block; width: 6rem; height: 0.5rem; background: var(--grid); border-radius: 2px; vertical-align: middle; overflow: hidden; margin-right: 0.5rem; }
+.bar span { display: block; height: 100%; width: var(--v); background: var(--accent); border-radius: 0 2px 2px 0; }
+pre { margin: 0; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 0.75rem 0.9rem; overflow-x: auto; font: 0.78rem/1.55 var(--font-mono); }
+.box { aspect-ratio: var(--ar, 1.5); }
+.noblur .box::before, .noblur .box > i::before { filter: none !important; }
+.note { font-size: 0.85rem; color: var(--muted); margin: 0; }
+footer { color: var(--muted); font-size: 0.82rem; border-top: 1px solid var(--line); padding-top: 1.25rem; }
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lqk" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncA type="linear" slope="255"/></feComponentTransfer></filter></svg>
+<main>
+<header>
+	<p class="eyebrow">lquip · how the font decoder works</p>
+	<h1>A placeholder you can type</h1>
+	<p class="lede">The font decoder turns four to twenty-four characters in an HTML attribute into a blurred preview of a photo. There is no JavaScript on the page and no arithmetic in the stylesheet. A font does the decoding.</p>
+	<p>This page lets you take it apart in four steps. Everything in steps 1 to 3 is drawn by a small model of the decoder, which matches the browser's output closely. Step 4 runs the real stylesheet.</p>
+</header>
+
+<section>
+	<h2><span class="step">Step 1</span>Each character is a patch of colour</h2>
+	<p>The font has 90 glyphs, one for every character that is safe inside an attribute. Each glyph is a block of 3×2 flat colour cells. The 90 blocks are a codebook learned from photographs, and their colours come from one shared palette of 64.</p>
+	<p>Text set in this font is a mosaic. The attribute's name says how many characters go on a row: <code>b</code> is two, <code>f</code> is six.</p>
+	<div class="fig">
+		<div class="row"><span class="label">Photo</span><div class="chips" id="photos"></div></div>
+		<div class="row"><span class="label">Size</span><div class="chips" id="tiers"></div></div>
+		<div class="panels">
+			<div class="panel"><img id="src" alt="Source photograph" width="360" height="240"><span>The photo</span></div>
+			<div class="panel"><canvas id="cells" tabindex="0" aria-label="The text set in the decoder font. Click a patch to select it."></canvas><span>The text, set in the font</span></div>
+			<div class="panel wide"><canvas id="out" aria-label="The decoded placeholder"></canvas><span>Scaled up and blurred</span></div>
+		</div>
+		<label class="payload"><span id="pre">b="</span><input id="payload" type="text" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Payload characters"><span>"</span></label>
+		<div class="meta" id="meta"></div>
+		<div class="row"><span class="label">The 90 glyphs</span><span class="meta" id="pick">Click a patch above, then a glyph here to swap it.</span></div>
+		<canvas id="book" tabindex="0" aria-label="The codebook: 90 glyphs. Click one to place it at the selected position."></canvas>
+	</div>
+</section>
+
+<section>
+	<h2><span class="step">Step 2</span>A blur turns the mosaic into a picture</h2>
+	<p>The stylesheet prints the attribute as text behind the image, scales it to fill the box, and blurs it by 0.85 of a cell. A blur fades to transparent at the box's edges, so a second filter step makes every pixel opaque again.</p>
+	<p>The encoder works backwards from this. It does not pick the block that looks most like each part of the photo. It picks the blocks whose <em>blurred sum</em> is closest to the photo, trying every glyph in every position until nothing improves. That is why single patches often look wrong on their own.</p>
+	<div class="fig">
+		<div class="row"><span class="label">Blur</span><input id="sigma" type="range" min="0" max="1.6" step="0.05" value="0.85" aria-label="Blur radius in cells"><span class="val" id="sigmaVal"></span></div>
+		<div class="row"><label class="check"><input id="edge" type="checkbox" checked>Make the edges opaque again</label></div>
+		<div class="panels two">
+			<div class="panel"><canvas id="blurOut" aria-label="Placeholder at the chosen blur"></canvas><span id="blurNote">The decoder's setting</span></div>
+			<div class="panel"><img id="src2" alt="Source photograph" width="360" height="240"><span>The photo</span></div>
+		</div>
+	</div>
+</section>
+
+<section>
+	<h2><span class="step">Step 3</span>Raster it small, then stretch it</h2>
+	<p>The blur is the expensive part. For the smallest size its radius is a fifth of the picture, and the browser computes it at screen resolution. But a blurred picture has no fine detail to lose. Drawn with a few pixels per cell and stretched, it looks the same.</p>
+	<div class="fig">
+		<div class="row"><span class="label">Raster</span><input id="ppc" type="range" min="2" max="24" step="1" value="8" aria-label="Raster pixels per cell"><span class="val" id="ppcVal"></span></div>
+		<div class="panels two">
+			<div class="panel"><canvas id="small" aria-label="Placeholder rastered small and stretched"></canvas><span id="smallNote"></span></div>
+			<div class="panel"><canvas id="full" aria-label="Placeholder rastered at screen size"></canvas><span id="fullNote"></span></div>
+		</div>
+		<div class="meta" id="diff"></div>
+	</div>
+	<p>CSS has no way to ask for this. The decoder gets it from how Chromium treats layers:</p>
+	<ul>
+		<li>The payload moves to an inner <code>&lt;i&gt;</code>. That element is promoted to its own layer with <code>will-change: transform</code>. The text and the blur go on its <code>::before</code>, so the blur is painted into the layer's own bitmap.</li>
+		<li>For its first 60 ms the layer has scale 1, so the bitmap is made at 8 pixels per cell.</li>
+		<li>Then the scale jumps to its real value. A layer with <code>will-change: transform</code> keeps the bitmap it has, and the compositor stretches it.</li>
+	</ul>
+<pre>&lt;picture&gt;&lt;i b="iW.M"&gt;&lt;/i&gt;&lt;img src="…"&gt;&lt;/picture&gt;
+
+picture &gt; i {
+  will-change: transform;
+  --s: tan(atan2(100cqw, var(--w) * 24px));   /* fill the box */
+  scale: var(--s);
+  animation: late 60ms steps(1, jump-end);
+}
+@keyframes late { from { --s: 1; opacity: .004 } }
+picture &gt; i::before { content: attr(b); font: 16px/1 q; filter: blur(6.8px) … }</pre>
+	<div class="scroll"><table><thead><tr><th>Page load, 4 characters per image</th><th>Whole-browser CPU per placeholder</th><th class="r">Main thread</th></tr></thead><tbody>
+<tr><th scope="row">Shipped <code>--lqip</code></th><td class="num"><span class="bar" style="--v:50%"><span></span></span>9.8 ms</td><td class="r num">488 µs</td></tr>
+<tr><th scope="row">Font decoder</th><td class="num"><span class="bar" style="--v:100%"><span></span></span>19.5 ms</td><td class="r num">182 µs</td></tr>
+<tr><th scope="row">Font decoder, rastered small</th><td class="num"><span class="bar" style="--v:10%"><span></span></span>1.9 ms</td><td class="r num">573 µs</td></tr>
+</tbody></table></div>
+	<p>It is a trade, not a free win:</p>
+	<ul>
+		<li>Every placeholder becomes a compositor layer, and so does the image above it. A scaled photo is then resampled slightly differently once loaded.</li>
+		<li>Main-thread work goes up to about what the shipped decoder needs.</li>
+		<li>The placeholder appears 60 ms later.</li>
+		<li>If the browser re-rasters anyway, the picture is still right and only the saving is lost. That happens when the main thread is too busy during those 60 ms, for placeholders far below the fold, and when a page disables animations.</li>
+		<li>It rests on a Chromium heuristic. Other engines were not run.</li>
+	</ul>
+</section>
+
+<section id="liveSection">
+	<h2><span class="step">Step 4</span>The real thing</h2>
+	<p>These boxes are not drawn by this page's script. Each is an empty element with the payload from step 1 in an attribute, decoded by the real stylesheet and its 1.3 kB font. The top row is the two decoders as they ship. They should look the same.</p>
+	<p>The bottom row is the same two with the blur removed, which shows what the browser actually rastered. In Chromium the right-hand one is soft, because its cells were drawn at 8 pixels each and stretched.</p>
+	<div class="fig" id="liveFig">
+		<div class="panels two live">
+			<div class="panel"><div class="box" data-live="study"></div><span>Blurred at screen size</span></div>
+			<div class="panel"><div class="box" data-live="low"></div><span>Rastered small, stretched</span></div>
+			<div class="panel noblur"><div class="box" data-live="study"></div><span>Same, blur removed</span></div>
+			<div class="panel noblur"><div class="box" data-live="low"></div><span>Same, blur removed</span></div>
+		</div>
+		<p class="note" id="liveNote" hidden>This browser did not load the decoder font, so the live boxes are hidden.</p>
+	</div>
+</section>
+
+<section>
+	<h2>What it buys</h2>
+	<div class="scroll"><table><thead><tr><th></th><th>Shipped <code>--lqip</code></th><th>Font decoder, 4 characters</th></tr></thead><tbody>
+<tr><th scope="row">Bytes per image, compressed</th><td class="num">5.2</td><td class="num">5.5</td></tr>
+<tr><th scope="row">Stylesheet, compressed</th><td class="num">511 B</td><td class="num">about 2 kB</td></tr>
+<tr><th scope="row">Blind score, same line-up</th><td class="num">1.5 of 10</td><td class="num">7.0 of 10</td></tr>
+<tr><th scope="row">Works on a bare <code>&lt;img&gt;</code></th><td>Yes</td><td>No, it needs a wrapper element</td></tr>
+</tbody></table></div>
+	<p>The measurements, the judging and the variants that did not work are in the <a href="https://claude.ai/artifact/QbDLc6aUPM8PRhf9RJo22R">follow-up report</a> and in <code>bench/lab/font3/README.md</code>.</p>
+</section>
+
+<footer>Photographs from the Kodak test suite. Costs were measured in Chromium 158 with software raster on 100 placeholders of 300×200.</footer>
+</main>
+<script>
+(() => {
+	const D = /*DATA*/null;
+	const $ = (id) => document.getElementById(id);
+	const { alphabet, palette, book, bw, bh } = D;
+	const state = { photo: 0, tier: 4, text: "", perRow: 2, sel: 0, sigma: D.sigma, edge: true, ppc: 8 };
+	const dpr = Math.min(2, window.devicePixelRatio || 1);
+	const OUT_W = 360;
+
+	// ---- the model: hard cells, three box blurs (a Gaussian to within a few percent), edges renormalised ----
+	function boxes(sigma) {
+		const ideal = Math.sqrt((12 * sigma * sigma) / 3 + 1);
+		let lo = Math.floor(ideal);
+		if (lo % 2 === 0) lo--;
+		const m = Math.round((12 * sigma * sigma - 3 * lo * lo - 12 * lo - 9) / (-4 * lo - 4));
+		return [0, 1, 2].map((i) => ((i < m ? lo : lo + 2) - 1) / 2);
+	}
+	function boxBlur(src, dst, w, h, r, horizontal) {
+		const n = horizontal ? w : h, lines = horizontal ? h : w, step = horizontal ? 1 : w, k = 1 / (2 * r + 1);
+		for (let l = 0; l < lines; l++) {
+			const base = horizontal ? l * w : l;
+			let sum = 0;
+			for (let i = 0; i <= r && i < n; i++) sum += src[base + i * step];
+			for (let i = 0; i < n; i++) {
+				dst[base + i * step] = sum * k;
+				const add = i + r + 1, sub = i - r;
+				if (add < n) sum += src[base + add * step];
+				if (sub >= 0) sum -= src[base + sub * step];
+			}
+		}
+	}
+	/** Returns a canvas holding the visible part of the placeholder at `ppc` raster pixels per cell. */
+	function raster(text, perRow, aspect, sigma, ppc, edgeFix) {
+		const idx = [...text].map((c) => alphabet.indexOf(c)).filter((k) => k >= 0);
+		const rows = Math.max(1, Math.ceil(idx.length / perRow));
+		const W = perRow * bw, H = rows * bh;
+		const sPx = sigma * ppc;
+		const pad = sPx > 0.3 ? Math.ceil(3 * sPx) + 1 : 0;
+		const w = W * ppc + 2 * pad, h = H * ppc + 2 * pad;
+		let planes = [0, 1, 2, 3].map(() => new Float32Array(w * h));
+		idx.forEach((k, s) => {
+			const si = s % perRow, sj = Math.floor(s / perRow);
+			for (let b = 0; b < bh; b++) for (let a = 0; a < bw; a++) {
+				const c = palette[book[k][b * bw + a]];
+				const x0 = pad + (si * bw + a) * ppc, y0 = pad + (sj * bh + b) * ppc;
+				for (let y = y0; y < y0 + ppc; y++) for (let x = x0; x < x0 + ppc; x++) { const p = y * w + x; planes[0][p] = c[0]; planes[1][p] = c[1]; planes[2][p] = c[2]; planes[3][p] = 1; }
+			}
+		});
+		if (pad) {
+			const tmp = new Float32Array(w * h);
+			for (const r of boxes(sPx)) for (const pl of planes) { boxBlur(pl, tmp, w, h, r, true); boxBlur(tmp, pl, w, h, r, false); }
+		}
+		const vw = W * ppc, vh = Math.max(1, Math.min(H * ppc, Math.round((W / aspect) * ppc)));
+		const cv = document.createElement("canvas");
+		cv.width = vw; cv.height = vh;
+		const img = cv.getContext("2d").createImageData(vw, vh);
+		for (let y = 0; y < vh; y++) for (let x = 0; x < vw; x++) {
+			const p = (y + pad) * w + x + pad, o = (y * vw + x) * 4, a = planes[3][p];
+			const k = edgeFix ? (a > 1e-4 ? 1 / a : 0) : 1;
+			img.data[o] = planes[0][p] * k; img.data[o + 1] = planes[1][p] * k; img.data[o + 2] = planes[2][p] * k;
+			img.data[o + 3] = edgeFix ? (a > 1e-4 ? 255 : 0) : Math.round(a * 255);
+		}
+		cv.getContext("2d").putImageData(img, 0, 0);
+		return cv;
+	}
+	function show(target, source, aspect, smooth = true) {
+		const w = Math.round(OUT_W * dpr), h = Math.round((OUT_W / aspect) * dpr);
+		if (target.width !== w || target.height !== h) { target.width = w; target.height = h; }
+		const ctx = target.getContext("2d");
+		ctx.clearRect(0, 0, w, h);
+		ctx.imageSmoothingEnabled = smooth;
+		ctx.imageSmoothingQuality = "high";
+		ctx.drawImage(source, 0, 0, w, h);
+		return ctx;
+	}
+	const sample = () => D.samples[state.photo];
+
+	// ---- step 1 ----
+	function drawBook() {
+		const cols = 15, tile = 12, gap = 6, cell = tile;
+		const cv = $("book"), w = cols * (bw * cell + gap) - gap, rowH = bh * cell + 16, h = 6 * rowH;
+		cv.width = w * 2; cv.height = h * 2;
+		const ctx = cv.getContext("2d");
+		ctx.scale(2, 2);
+		ctx.clearRect(0, 0, w, h);
+		const ink = getComputedStyle(document.body).color;
+		const current = alphabet.indexOf([...state.text][state.sel] ?? "");
+		for (let k = 0; k < book.length; k++) {
+			const x0 = (k % cols) * (bw * cell + gap), y0 = Math.floor(k / cols) * rowH;
+			for (let b = 0; b < bh; b++) for (let a = 0; a < bw; a++) { const c = palette[book[k][b * bw + a]]; ctx.fillStyle = `rgb(${c})`; ctx.fillRect(x0 + a * cell, y0 + b * cell, cell, cell); }
+			if (k === current) { ctx.strokeStyle = ink; ctx.lineWidth = 2; ctx.strokeRect(x0 - 1.5, y0 - 1.5, bw * cell + 3, bh * cell + 3); }
+			ctx.fillStyle = ink; ctx.globalAlpha = k === current ? 1 : 0.6;
+			ctx.font = "10px ui-monospace, Menlo, Consolas, monospace"; ctx.textAlign = "center";
+			ctx.fillText(alphabet[k], x0 + (bw * cell) / 2, y0 + bh * cell + 11);
+			ctx.globalAlpha = 1;
+		}
+		cv._geom = { cols, tileW: bw * cell + gap, rowH, w, h };
+	}
+	function drawStep1() {
+		const s = sample(), n = [...state.text].length;
+		const ctx = show($("cells"), raster(state.text, state.perRow, s.aspect, 0, 8, true), s.aspect, false);
+		const W = state.perRow * bw, cellPx = $("cells").width / W;
+		if (state.sel < n) {
+			const si = state.sel % state.perRow, sj = Math.floor(state.sel / state.perRow);
+			ctx.lineWidth = 2 * dpr; ctx.strokeStyle = "#fff"; ctx.strokeRect(si * bw * cellPx + dpr, sj * bh * cellPx + dpr, bw * cellPx - 2 * dpr, bh * cellPx - 2 * dpr);
+			ctx.lineWidth = dpr; ctx.strokeStyle = "#000"; ctx.strokeRect(si * bw * cellPx + 2.5 * dpr, sj * bh * cellPx + 2.5 * dpr, bw * cellPx - 5 * dpr, bh * cellPx - 5 * dpr);
+		}
+		show($("out"), raster(state.text, state.perRow, s.aspect, D.sigma, 12, true), s.aspect);
+		const name = String.fromCharCode(96 + state.perRow);
+		$("pre").textContent = `${name}="`;
+		$("meta").textContent = `${n} character${n === 1 ? "" : "s"}, ${state.perRow} per row · about ${(1.8 + 0.91 * n).toFixed(0)} bytes per image after compression`;
+		const ch = [...state.text][state.sel];
+		$("pick").textContent = ch ? `Position ${state.sel + 1} holds “${ch}”. Click a glyph to swap it.` : "Click a patch above, then a glyph here to swap it.";
+		drawBook();
+	}
+	// ---- step 2 ----
+	function drawStep2() {
+		const s = sample();
+		const cv = raster(state.text, state.perRow, s.aspect, state.sigma, 12, state.edge);
+		const ctx = show($("blurOut"), cv, s.aspect, state.sigma > 0.02);
+		if (!state.edge) { ctx.globalCompositeOperation = "destination-over"; ctx.fillStyle = getComputedStyle(document.body).backgroundColor; ctx.fillRect(0, 0, $("blurOut").width, $("blurOut").height); ctx.globalCompositeOperation = "source-over"; }
+		$("sigmaVal").textContent = `${state.sigma.toFixed(2)} cell`;
+		$("blurNote").textContent = state.sigma === 0 ? "No blur: the mosaic" : Math.abs(state.sigma - D.sigma) < 0.03 ? "The decoder's setting" : state.sigma > 1.1 ? "Cleaner, but the layout goes. Judges ranked this lower." : state.sigma < 0.6 ? "The patches show through" : "Close to the decoder's setting";
+	}
+	// ---- step 3 ----
+	let fullCache = null;
+	function drawStep3(fullToo) {
+		const s = sample(), W = state.perRow * bw;
+		const screenPpc = Math.max(2, Math.round(($("full").width || OUT_W * dpr) / W));
+		if (fullToo || !fullCache) { fullCache = raster(state.text, state.perRow, s.aspect, D.sigma, Math.min(screenPpc, 96), true); show($("full"), fullCache, s.aspect); }
+		const small = raster(state.text, state.perRow, s.aspect, D.sigma, state.ppc, true);
+		const a = show($("small"), small, s.aspect).getImageData(0, 0, $("small").width, $("small").height).data;
+		const b = $("full").getContext("2d").getImageData(0, 0, $("full").width, $("full").height).data;
+		let sum = 0, max = 0;
+		for (let i = 0; i < a.length; i += 4) for (let c = 0; c < 3; c++) { const d = Math.abs(a[i + c] - b[i + c]); sum += d; if (d > max) max = d; }
+		const fullPx = fullCache.width * fullCache.height, smallPx = small.width * small.height;
+		$("ppcVal").textContent = `${state.ppc} px per cell`;
+		$("smallNote").textContent = `Rastered at ${small.width}×${small.height}, stretched`;
+		$("fullNote").textContent = `Rastered at ${fullCache.width}×${fullCache.height}`;
+		$("diff").textContent = `Difference between the two: ${(sum / (a.length * 0.75)).toFixed(2)} of 255 on average, ${max} at most · ${Math.round(fullPx / smallPx)}× fewer pixels to blur`;
+	}
+	// ---- step 4: the real stylesheets ----
+	// The live boxes are (re)made only while step 4 is on screen and the page is idle: the small raster is made in
+	// an element's first 60 ms, and it is lost if the element is far off screen or the main thread is busy then.
+	let liveTimer, liveDirty = true, liveVisible = false;
+	function makeLive() {
+		liveDirty = false;
+		const s = sample(), name = String.fromCharCode(96 + state.perRow);
+		for (const old of document.querySelectorAll(".box[data-live]")) {
+			const box = document.createElement("div");
+			box.className = "box"; box.dataset.live = old.dataset.live;
+			box.style.setProperty("--ar", s.aspect);
+			if (old.dataset.live === "low") { const i = document.createElement("i"); i.setAttribute(name, state.text); box.append(i); } else box.setAttribute(name, state.text);
+			old.replaceWith(box);
+		}
+	}
+	function drawLive() {
+		liveDirty = true;
+		for (const box of document.querySelectorAll(".box[data-live]")) box.style.setProperty("--ar", sample().aspect);
+		clearTimeout(liveTimer);
+		if (liveVisible) liveTimer = setTimeout(makeLive, 600);
+	}
+	if ("IntersectionObserver" in window) new IntersectionObserver((entries) => {
+		liveVisible = entries[entries.length - 1].isIntersecting;
+		clearTimeout(liveTimer);
+		if (liveVisible && liveDirty) liveTimer = setTimeout(makeLive, 300);
+	}, { rootMargin: "200px" }).observe($("liveFig"));
+	else { liveVisible = true; }
+	let timer;
+	function update(full = true) {
+		drawStep1(); drawStep2(); drawLive();
+		clearTimeout(timer);
+		timer = setTimeout(() => drawStep3(full), 60);
+	}
+	function load() {
+		const s = sample(), [perRow, text] = s.payloads[state.tier];
+		state.perRow = perRow; state.text = text; state.sel = 0;
+		$("payload").value = text;
+		for (const id of ["src", "src2"]) { $(id).src = `${s.name}.jpg`; $(id).width = 360; $(id).height = Math.round(360 / s.aspect); $(id).alt = `Source photograph: ${s.label}`; }
+		update();
+	}
+	function chips(host, items, get, set) {
+		for (const [value, label] of items) {
+			const b = document.createElement("button");
+			b.type = "button"; b.textContent = label;
+			b.addEventListener("click", () => { set(value); for (const o of host.children) o.setAttribute("aria-pressed", String(o === b)); load(); });
+			b.setAttribute("aria-pressed", String(get() === value));
+			host.append(b);
+		}
+	}
+	chips($("photos"), D.samples.map((s, i) => [i, s.label]), () => state.photo, (v) => { state.photo = v; });
+	chips($("tiers"), [[4, "4 characters"], [12, "about 12"], [24, "about 24"]], () => state.tier, (v) => { state.tier = v; });
+	$("payload").addEventListener("input", (e) => {
+		const clean = [...e.target.value].filter((c) => alphabet.includes(c)).join("");
+		if (clean !== e.target.value) e.target.value = clean;
+		state.text = clean; state.sel = Math.min(state.sel, Math.max(0, [...clean].length - 1));
+		update();
+	});
+	$("cells").addEventListener("click", (e) => {
+		const r = e.currentTarget.getBoundingClientRect(), W = state.perRow * bw;
+		const cell = r.width / W, si = Math.floor((e.clientX - r.left) / (cell * bw)), sj = Math.floor((e.clientY - r.top) / (cell * bh));
+		const k = sj * state.perRow + si;
+		if (k < [...state.text].length) { state.sel = k; drawStep1(); }
+	});
+	$("book").addEventListener("click", (e) => {
+		const cv = e.currentTarget, g = cv._geom, r = cv.getBoundingClientRect();
+		const x = ((e.clientX - r.left) / r.width) * g.w, y = ((e.clientY - r.top) / r.height) * g.h;
+		const k = Math.floor(y / g.rowH) * g.cols + Math.floor(x / g.tileW);
+		const chars = [...state.text];
+		if (k >= 0 && k < book.length && state.sel < chars.length) { chars[state.sel] = alphabet[k]; state.text = chars.join(""); $("payload").value = state.text; update(); }
+	});
+	$("sigma").addEventListener("input", (e) => { state.sigma = +e.target.value; drawStep2(); });
+	$("edge").addEventListener("change", (e) => { state.edge = e.target.checked; drawStep2(); });
+	$("ppc").addEventListener("input", (e) => { state.ppc = +e.target.value; drawStep3(false); });
+	const style = document.createElement("style");
+	style.textContent = D.cssStudy + D.cssLow;
+	document.head.append(style);
+	load();
+	(document.fonts?.load ? document.fonts.load("32px q", "A").then((f) => f.length > 0, () => false) : Promise.resolve(false)).then((ok) => {
+		if (!ok) { document.querySelector(".live").hidden = true; $("liveNote").hidden = false; }
+	});
+	matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", () => update(false));
+})();
+</script>

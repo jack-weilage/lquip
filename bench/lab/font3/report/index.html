@@ -108,7 +108,7 @@ footer { color: var(--muted); font-size: 0.82rem; border-top: 1px solid var(--li
 		</div>
 		<div>
 			<span class="figure">⅕ <small>main thread</small> · 3× <small>raster</small></span>
-			<p><b>Cheaper to style, dearer to paint.</b> 81 µs of style, layout and paint per image against 467. The blur filter takes 8 to 10 ms of software raster against 3.</p>
+			<p><b>Cheaper to style, dearer to paint.</b> 81 µs of style, layout and paint per image against 467. The blur filter takes 8 to 10 ms of software raster against 3, unless it is rastered small (see below).</p>
 		</div>
 		<div>
 			<span class="figure">7.2 <small>vs</small> 6.8 <small>vs</small> 5.3</span>
@@ -203,12 +203,32 @@ footer { color: var(--muted); font-size: 0.82rem; border-top: 1px solid var(--li
 </section>
 
 <section>
+	<h2>Rastering the blur small</h2>
+	<p>Added after the first version of this page. The blur can be painted into a small bitmap and stretched, which removes most of its cost in Chromium. The payload moves to an inner <code>&lt;i&gt;</code> that is its own compositor layer. For its first 60 ms that layer has scale 1, so its bitmap is made at 8 pixels per cell; then the scale jumps and <code>will-change: transform</code> makes Chromium keep the bitmap and stretch it. The <a href="https://claude.ai/artifact/1HqKaoPyueQ5jKRMjJWze1">interactive explainer</a> shows it running.</p>
+	<div class="scroll"><table><thead><tr><th>Per placeholder, whole browser</th><th class="r">Shipped</th><th class="r">Font as above</th><th class="r">Font, rastered small</th></tr></thead><tbody>
+<tr><th scope="row">Page load, 4 characters<span class="note">thread CPU, all processes</span></th><td class="r num">9.8 ms</td><td class="r num">19.5 ms</td><td class="r num">1.9 ms</td></tr>
+<tr><th scope="row">Page load, 24 characters</th><td class="r num">9.8 ms</td><td class="r num">9.7 ms</td><td class="r num">3.5 ms</td></tr>
+<tr><th scope="row">Page load, main thread</th><td class="r num">488 µs</td><td class="r num">120–180 µs</td><td class="r num">555–650 µs</td></tr>
+<tr><th scope="row">Scrolled into view, 4 / 24 characters</th><td class="r num">6.7 ms</td><td class="r num">5.3 / 3.3 ms</td><td class="r num">3.6 / 3.0 ms</td></tr>
+<tr><th scope="row">dE held-out, 4 / 24 characters</th><td class="r num">16.23</td><td class="r num">12.24 / 8.47</td><td class="r num">12.26 / 8.49</td></tr>
+<tr><th scope="row">Bytes per image, brotli, 4 characters</th><td class="r num">5.2</td><td class="r num">5.5</td><td class="r num">5.1</td></tr>
+</tbody></table></div>
+	<ul>
+		<li><b>The saving is real.</b> Total CPU at page load falls to a tenth for the smallest tier, which is a fifth of the shipped decoder's, with the same picture.</li>
+		<li><b>Every placeholder becomes a compositor layer,</b> and so does the image above it. A scaled photo is then resampled by the compositor, so the loaded page is no longer pixel-identical to the page without a decoder (11% of pixels differ, by 0.15 levels on average and 24 at most). I did not measure memory.</li>
+		<li><b>Main-thread work rises</b> to about 600 µs per image, above the shipped decoder, and the placeholder appears 60 ms later.</li>
+		<li><b>It falls back silently</b> to the slow path, with the same picture, when the main thread is busy during those 60 ms, for placeholders tens of thousands of pixels below the fold, after scrolling far away and back, when a page disables animations, and under DevTools device emulation.</li>
+		<li><b>It rests on a Chromium heuristic,</b> not on anything specified. Real device scale factors of 1.5 to 3 kept the small raster; other engines were not run.</li>
+	</ul>
+</section>
+
+<section>
 	<h2>What I would do with this</h2>
 	<ul>
 		<li><b>If a wrapper element is acceptable,</b> the font decoder is the better format at the shipped format's size. Use the study's codebook at 4 to 12 characters and the smooth 2×2 codebook at 24.</li>
 		<li><b>Do not raise the blur.</b> It trades the layout away, and it makes the raster cost worse.</li>
 		<li><b>Do not pursue the filter-free font</b> unless a GPU measurement says otherwise.</li>
-		<li><b>The raster cost of the small tiers is the open problem.</b> Rastering the blurred text small and scaling it up should remove most of it. I did not try it.</li>
+		<li><b>Rastering small fixes the raster cost,</b> but I would treat it as an opt-in. It trades a compositor layer per image and more main-thread work for a tenth of the CPU.</li>
 		<li><b>For a bare <code>&lt;img&gt;</code></b> nothing here changes the study's advice.</li>
 	</ul>
 </section>

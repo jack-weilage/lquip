@@ -11,3 +11,8 @@ n200 rep0 lab-font2-n14                      style     1.7 (211 el) layout   21.
 n200 rep0 lab-newcss-fngrid-6x4              style   236.0 (207 el) layout    0.9 paint   43.6 rasterVisible  1902 cpu (240 tasks) activate   2070 complete   2070 ok=true
 n200 rep0 lab-tclow-dct-d10                  style   101.8 (207 el) layout    0.6 paint   32.8 rasterVisible   792 cpu (240 tasks) activate    909 complete    909 ok=true
   (lab-colour-s103-blobs-w16: incomplete raster, 232 tasks, quiet 5 ms -> retry with 750 ms)
+n200 rep0 lab-colour-s103-blobs-w16          style   339.5 (207 el) layout    0.6 paint   50.7 rasterVisible  1031 cpu (240 tasks) activate   1224 complete   1224 ok=true
+  (lab-newcss-fngrid-4x3: incomplete raster, 240 tasks, quiet 47 ms -> retry with 750 ms)
+n200 rep0 lab-newcss-fngrid-4x3              style    89.3 (210 el) layout    0.7 paint   16.9 rasterVisible  1027 cpu (240 tasks) activate   1078 complete   1078 ok=true
+n200 rep0 lab-tclow-dct-d16                  style   302.6 (207 el) layout    0.8 paint   73.1 rasterVisible  1047 cpu (240 tasks) activate   1474 complete   1474 ok=true
+n200 rep0 baseline                           style   182.8 (207 el) layout    0.8 paint   22.0 rasterVisible   915 cpu (240 tasks) activate   1164 complete   1164 ok=true

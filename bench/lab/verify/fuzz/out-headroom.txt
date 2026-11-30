@@ -1,0 +1,7 @@
+kodim05      default 173604 dE 9.98 ssim 0.080 | stage1 153187 dE 9.64 | brute-force grid-dE optimum -179037 dE 9.41 ssim 0.170
+kodim19      default 453149 dE 10.53 ssim 0.167 | stage1 453156 dE 10.51 | brute-force grid-dE optimum 173667 dE 10.31 ssim 0.132
+p-wide-3     default 156835 dE 8.92 ssim 0.357 | stage1 156835 dE 8.92 | brute-force grid-dE optimum 156835 dE 8.92 ssim 0.357
+coco-000724  default -416349 dE 14.64 ssim 0.069 | stage1 -416349 dE 14.64 | brute-force grid-dE optimum -420445 dE 13.56 ssim 0.098
+coco-001993  default 481827 dE 11.88 ssim 0.318 | stage1 481827 dE 11.88 | brute-force grid-dE optimum 477731 dE 11.79 ssim 0.322
+coco-003845  default -22938 dE 12.69 ssim 0.215 | stage1 -22938 dE 12.69 | brute-force grid-dE optimum 170598 dE 12.74 ssim 0.110
+mean harness dE over 6 images: default 11.442, stage 1 only 11.381, brute-force optimum 11.123

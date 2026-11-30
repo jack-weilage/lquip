@@ -1,0 +1,7 @@
+digits [14,15] nodes 8x6: 95.9 bits, model-side corpus dE 7.00 ssim 0.559 | raw 35.0 br11 17.3 br5 20.1 gz9 24.0 | css 8176 B
+digits [12,13] nodes 8x6: 82.5 bits, model-side corpus dE 7.24 ssim 0.529 | raw 30.9 br11 15.8 br5 17.6 gz9 21.2 | css 7498 B
+digits [11,12] nodes 8x6: 76.1 bits, model-side corpus dE 7.36 ssim 0.510 | raw 29.0 br11 14.5 br5 16.5 gz9 19.6 | css 6979 B
+digits [10,11] nodes 8x6: 69.3 bits, model-side corpus dE 7.53 ssim 0.495 | raw 27.0 br11 13.8 br5 15.4 gz9 18.1 | css 6588 B
+digits [9,10] nodes 8x6: 62.9 bits, model-side corpus dE 7.66 ssim 0.484 | raw 25.0 br11 12.5 br5 14.1 gz9 16.8 | css 6142 B
+digits [9,10] nodes 6x5: 62.9 bits, model-side corpus dE 7.76 ssim 0.467 | raw 25.0 br11 13.3 br5 14.1 gz9 16.8 | css 5702 B
+digits [8,9] nodes 6x5: 56.0 bits, model-side corpus dE 7.92 ssim 0.446 | raw 23.0 br11 11.7 br5 12.9 gz9 15.2 | css 5235 B

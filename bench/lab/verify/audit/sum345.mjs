@@ -1,0 +1,16 @@
+import { readFileSync } from "node:fs";
+import { SHORT, OUT } from "./lib.mjs";
+import { join } from "node:path";
+const R = JSON.parse(readFileSync(join(OUT, process.argv[2] ?? "check345.json"), "utf8"));
+const pad = (s, n) => String(s).padEnd(n);
+const f = (o) => `${o.m64}/${o.x64}`;
+console.log("== check 3: background (native-size mean/max vs white page, 4 images)");
+for (const [id, r] of Object.entries(R)) console.log(pad(SHORT(id), 24), Object.entries(r.bg).map(([k, v]) => `${k} ${v.mean}/${v.max}`).join("   "));
+console.log("\n== check 4: size/density, diff vs 384 render compared at 64 px long side: mean/max (edge-ring mean)");
+const keys = ["w96-kodim23", "w96-kodim19", "w200-kodim23", "w384-kodim23", "w800-kodim23", "w1400-kodim23", "w1400-kodim19", "dpr2", "dpr3", "dpr1.25", "dpr1.5", "dpr1.1", "dpr0.9", "csszoom1.1", "csszoom0.9", "frac", "fracsize", "ar1x3", "ar9x16", "ar1x1", "ar16x9", "ar3x1"];
+console.log(pad("", 24), keys.map((k) => pad(k.replace("kodim23", "L").replace("kodim19", "P"), 13)).join(""));
+for (const [id, r] of Object.entries(R)) console.log(pad(SHORT(id), 24), keys.map((k) => pad(`${f(r.size[k])} e${r.size[k].edge64}`, 13)).join(""));
+console.log("\n== check 4: seam detector (max |2nd difference| of quarter-segment row / column mean profiles, native px)");
+for (const [id, r] of Object.entries(R)) console.log(pad(SHORT(id), 24), keys.map((k) => pad(`${r.size[k].seam.row}|${r.size[k].seam.col}`, 13)).join(""));
+console.log("\n== check 5: flow layouts vs harness 384x256 render, native-size mean/max (and 64px mean/max)");
+for (const [id, r] of Object.entries(R)) console.log(pad(SHORT(id), 24), Object.entries(r.flow).map(([k, v]) => `${k.replace("n-", "")} ${v.sizeMismatch ?? `${v.mean}/${v.max}`}`).join("  "));

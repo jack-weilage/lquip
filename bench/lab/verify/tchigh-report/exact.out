@@ -1,0 +1,51 @@
+s96-n8x6           sorted 2 words, 42 fields, 95.93 bits of 96.34 available | same digits in the fn carrier 96.25 bits (sorting costs 0.32)
+  ranges: [0, 97468816693247] < 100000000000000  [128994508800000, 902961561599999] < 1000000000000000  ascending by construction: true, inside limits: true
+  browser vs model: 523 payloads (125 edge, 300 random, 98 recorded), 21966 field values, 0 mismatches; word read-back mismatches 0; largest word 902961561599999
+  split: 12/12 raw lists come back in ascending order
+s103-n10x7         sorted 2 words, 46 fields, 102.49 bits of 102.83 available | same digits in the fn carrier 102.77 bits (sorting costs 0.28)
+  ranges: [0, 979879343579135] < 1000000000000000  [1451188224000000, 8707129343999999] < 9007199254740992  ascending by construction: true, inside limits: true
+  browser vs model: 533 payloads (135 edge, 300 random, 98 recorded), 24518 field values, 0 mismatches; word read-back mismatches 0; largest word 8707129343999999
+  split: 12/12 raw lists come back in ascending order
+s129-n10x7         sorted 3 words, 59 fields, 128.86 bits of 129.56 available | same digits in the fn carrier 129.39 bits (sorting costs 0.53)
+  ranges: [0, 984322160639] < 1000000000000  [1000188000000, 9001691999999] < 10000000000000  [15672832819200, 94036996915199] < 100000000000000  ascending by construction: true, inside limits: true
+  browser vs model: 572 payloads (174 edge, 300 random, 98 recorded), 33748 field values, 0 mismatches; word read-back mismatches 0; largest word 94036996915199
+  split of "3,1,2": decoded minus ascending = 0,1,0
+  split of "3,2,1": decoded minus ascending = 0,1,0
+  split of "7,5,5": decoded minus ascending = 0,2,0
+  split of "9007199254740991,9007199254740990,9007199254740989": decoded minus ascending = 0,1,0
+  split of "15672832819200,1000188000000,984322160639": decoded minus ascending = 0,1.46726e+13,0
+  split: 15/20 raw lists come back in ascending order
+s149-n12x8         sorted 3 words, 65 fields, 148.72 bits of 149.34 available | same digits in the fn carrier 149.06 bits (sorting costs 0.34)
+  ranges: [0, 98322481151999] < 100000000000000  [196118530020000, 980592650099999] < 1000000000000000  [1269499458355200, 8886496208486399] < 9007199254740992  ascending by construction: true, inside limits: true
+  browser vs model: 594 payloads (196 edge, 300 random, 98 recorded), 38610 field values, 0 mismatches; word read-back mismatches 0; largest word 8886496208486399
+  split of "3,1,2": decoded minus ascending = 0,1,0
+  split of "3,2,1": decoded minus ascending = 0,1,0
+  split of "7,5,5": decoded minus ascending = 0,2,0
+  split of "9007199254740991,9007199254740990,9007199254740989": decoded minus ascending = 0,1,0
+  split of "1269499458355200,196118530020000,98322481151999": decoded minus ascending = 0,1.07338e+15,0
+  split: 15/20 raw lists come back in ascending order
+s149-n12x8-blobs   sorted 3 words, 65 fields, 148.72 bits of 149.34 available | same digits in the fn carrier 149.06 bits (sorting costs 0.34)
+  ranges: [0, 98322481151999] < 100000000000000  [196118530020000, 980592650099999] < 1000000000000000  [1269499458355200, 8886496208486399] < 9007199254740992  ascending by construction: true, inside limits: true
+  browser vs model: 594 payloads (196 edge, 300 random, 98 recorded), 38610 field values, 0 mismatches; word read-back mismatches 0; largest word 8886496208486399
+  split of "3,1,2": decoded minus ascending = 0,1,0
+  split of "3,2,1": decoded minus ascending = 0,1,0
+  split of "7,5,5": decoded minus ascending = 0,2,0
+  split of "9007199254740991,9007199254740990,9007199254740989": decoded minus ascending = 0,1,0
+  split of "1269499458355200,196118530020000,98322481151999": decoded minus ascending = 0,1.07338e+15,0
+  split: 15/20 raw lists come back in ascending order
+f199-n12x8         fn     4 words, 84 fields, 198.85 bits of 199.32 available
+  ranges: [0, 980995276799999] < 1000000000000000  [0, 975604819230719] < 1000000000000000  [0, 930234374999999] < 1000000000000000  [0, 812479653347327] < 1000000000000000  ascending by construction: n/a, inside limits: true
+  browser vs model: 657 payloads (259 edge, 300 random, 98 recorded), 55188 field values, 0 mismatches; word read-back mismatches 0; largest word 980995276799999
+f265-n12x8         fn     5 words, 101 fields, 264.68 bits of 265.00 available
+  ranges: [0, 8749932871679999] < 9007199254740992  [0, 8334273293279999] < 9007199254740992  [0, 8996976788373503] < 9007199254740992  [0, 8542968749999999] < 9007199254740992  [0, 8463329722367999] < 9007199254740992  ascending by construction: n/a, inside limits: true
+  browser vs model: 729 payloads (331 edge, 300 random, 98 recorded), 73629 field values, 0 mismatches; word read-back mismatches 0; largest word 8996976788373503
+pcm126-n8x6-q4     fn     3 words, 56 fields, 125.95 bits of 159.00 available
+  ranges: [0, 4503599627370495] < 9007199254740992  [0, 4503599627370495] < 9007199254740992  [0, 4055039] < 9007199254740992  ascending by construction: n/a, inside limits: true
+  browser vs model: 574 payloads (176 edge, 300 random, 98 recorded), 32144 field values, 0 mismatches; word read-back mismatches 0; largest word 4503599627370495
+pcm170-n10x7-q4    fn     4 words, 78 fields, 169.95 bits of 212.00 available
+  ranges: [0, 4503599627370495] < 9007199254740992  [0, 3096224743817215] < 9007199254740992  [0, 98956046499839] < 9007199254740992  [0, 1048575] < 9007199254740992  ascending by construction: n/a, inside limits: true
+  browser vs model: 648 payloads (250 edge, 300 random, 98 recorded), 50544 field values, 0 mismatches; word read-back mismatches 0; largest word 4503599627370495
+pcm211-n10x7-q6    fn     5 words, 78 fields, 210.90 bits of 265.00 available
+  ranges: [0, 3656158440062975] < 9007199254740992  [0, 3656158440062975] < 9007199254740992  [0, 3656158440062975] < 9007199254740992  [0, 4184623143714815] < 9007199254740992  [0, 14] < 9007199254740992  ascending by construction: n/a, inside limits: true
+  browser vs model: 664 payloads (266 edge, 300 random, 98 recorded), 51792 field values, 0 mismatches; word read-back mismatches 0; largest word 4184623143714815
+exit 0

@@ -1,0 +1,28 @@
+lab-tchigh-s96-n8x6 corpus: sorted list raw 35.0 br11 17.25 br5 20.08 gz9 24.02 | same words as --q(…) raw 40.0 br11 17.42 br5 20.27 gz9 24.31
+lab-tchigh-s96-n8x6 holdout: sorted list raw 34.9 br11 16.82 br5 20.04 gz9 24.00 | same words as --q(…) raw 39.9 br11 16.98 br5 19.98 gz9 24.30
+lab-tchigh-s149-n12x8 corpus: sorted list raw 52.0 br11 24.98 br5 30.40 gz9 35.77 | same words as --q(…) raw 57.0 br11 24.75 br5 30.48 gz9 36.10
+lab-tchigh-s149-n12x8 holdout: sorted list raw 51.9 br11 24.98 br5 30.08 gz9 35.90 | same words as --q(…) raw 56.9 br11 24.70 br5 30.32 gz9 36.16
+corpus br11 lab-tchigh-pcm126-n8x6-q4: dE 7.03 outside the DCT ladder
+corpus br11 pcm170-n10x7-q4    dE 6.56 at 28.8 B, css 914 | DCT ladder reaches that dE at 21.7 B (between s103-n10x7 and s129-n12x8), css about 2452 | pcm costs +7.1 B/img (33%), page total is smaller with pcm below 218 images
+corpus br11 pcm211-n10x7-q6    dE 6.16 at 34.8 B, css 914 | DCT ladder reaches that dE at 27.3 B (between s149-n12x8 and f199-n12x8), css about 2852 | pcm costs +7.4 B/img (27%), page total is smaller with pcm below 260 images
+corpus br11 pcm222-n12x8-q4    dE 6.21 at 36.3 B, css 979 | DCT ladder reaches that dE at 26.3 B (between s149-n12x8 and f199-n12x8), css about 2794 | pcm costs +10.0 B/img (38%), page total is smaller with pcm below 182 images
+corpus br5 lab-tchigh-pcm126-n8x6-q4: dE 7.03 outside the DCT ladder
+corpus br5  pcm170-n10x7-q4    dE 6.56 at 34.7 B, css 914 | DCT ladder reaches that dE at 25.7 B (between s103-n10x7 and s129-n12x8), css about 2452 | pcm costs +9.0 B/img (35%), page total is smaller with pcm below 170 images
+corpus br5  pcm211-n10x7-q6    dE 6.16 at 42.3 B, css 914 | DCT ladder reaches that dE at 33.5 B (between s149-n12x8 and f199-n12x8), css about 2852 | pcm costs +8.8 B/img (26%), page total is smaller with pcm below 220 images
+corpus br5  pcm222-n12x8-q4    dE 6.21 at 44.0 B, css 979 | DCT ladder reaches that dE at 32.1 B (between s149-n12x8 and f199-n12x8), css about 2794 | pcm costs +11.9 B/img (37%), page total is smaller with pcm below 153 images
+corpus gz9 lab-tchigh-pcm126-n8x6-q4: dE 7.03 outside the DCT ladder
+corpus gz9  pcm170-n10x7-q4    dE 6.56 at 40.6 B, css 914 | DCT ladder reaches that dE at 30.6 B (between s103-n10x7 and s129-n12x8), css about 2452 | pcm costs +10.0 B/img (33%), page total is smaller with pcm below 154 images
+corpus gz9  pcm211-n10x7-q6    dE 6.16 at 49.1 B, css 914 | DCT ladder reaches that dE at 39.3 B (between s149-n12x8 and f199-n12x8), css about 2852 | pcm costs +9.8 B/img (25%), page total is smaller with pcm below 197 images
+corpus gz9  pcm222-n12x8-q4    dE 6.21 at 50.6 B, css 979 | DCT ladder reaches that dE at 37.7 B (between s149-n12x8 and f199-n12x8), css about 2794 | pcm costs +12.9 B/img (34%), page total is smaller with pcm below 141 images
+holdout br11 pcm126-n8x6-q4     dE 8.87 at 21.9 B, css 872 | DCT ladder reaches that dE at 17.6 B (between s96-n8x6 and s103-n10x7), css about 2045 | pcm costs +4.3 B/img (25%), page total is smaller with pcm below 270 images
+holdout br11 pcm170-n10x7-q4    dE 8.14 at 28.4 B, css 914 | DCT ladder reaches that dE at 23.8 B (between s129-n12x8 and s149-n12x8), css about 2640 | pcm costs +4.6 B/img (19%), page total is smaller with pcm below 379 images
+holdout br11 pcm211-n10x7-q6    dE 7.77 at 33.7 B, css 914 | DCT ladder reaches that dE at 28.8 B (between s149-n12x8 and f199-n12x8), css about 2949 | pcm costs +4.8 B/img (17%), page total is smaller with pcm below 423 images
+holdout br11 pcm222-n12x8-q4    dE 7.60 at 35.8 B, css 979 | DCT ladder reaches that dE at 31.3 B (between s149-n12x8 and f199-n12x8), css about 3098 | pcm costs +4.5 B/img (14%), page total is smaller with pcm below 472 images
+holdout br5  pcm126-n8x6-q4     dE 8.87 at 25.8 B, css 872 | DCT ladder reaches that dE at 20.6 B (between s96-n8x6 and s103-n10x7), css about 2045 | pcm costs +5.2 B/img (25%), page total is smaller with pcm below 226 images
+holdout br5  pcm170-n10x7-q4    dE 8.14 at 34.6 B, css 914 | DCT ladder reaches that dE at 28.7 B (between s129-n12x8 and s149-n12x8), css about 2640 | pcm costs +5.9 B/img (21%), page total is smaller with pcm below 293 images
+holdout br5  pcm211-n10x7-q6    dE 7.77 at 42.0 B, css 914 | DCT ladder reaches that dE at 35.1 B (between s149-n12x8 and f199-n12x8), css about 2949 | pcm costs +6.9 B/img (20%), page total is smaller with pcm below 294 images
+holdout br5  pcm222-n12x8-q4    dE 7.60 at 43.7 B, css 979 | DCT ladder reaches that dE at 38.3 B (between s149-n12x8 and f199-n12x8), css about 3098 | pcm costs +5.3 B/img (14%), page total is smaller with pcm below 396 images
+holdout gz9  pcm126-n8x6-q4     dE 8.87 at 30.7 B, css 872 | DCT ladder reaches that dE at 25.1 B (between s96-n8x6 and s103-n10x7), css about 2045 | pcm costs +5.6 B/img (22%), page total is smaller with pcm below 211 images
+holdout gz9  pcm170-n10x7-q4    dE 8.14 at 40.6 B, css 914 | DCT ladder reaches that dE at 34.2 B (between s129-n12x8 and s149-n12x8), css about 2640 | pcm costs +6.4 B/img (19%), page total is smaller with pcm below 268 images
+holdout gz9  pcm211-n10x7-q6    dE 7.77 at 48.5 B, css 914 | DCT ladder reaches that dE at 41.4 B (between s149-n12x8 and f199-n12x8), css about 2949 | pcm costs +7.1 B/img (17%), page total is smaller with pcm below 288 images
+holdout gz9  pcm222-n12x8-q4    dE 7.60 at 50.0 B, css 979 | DCT ladder reaches that dE at 45.0 B (between s149-n12x8 and f199-n12x8), css about 3098 | pcm costs +5.0 B/img (11%), page total is smaller with pcm below 427 images

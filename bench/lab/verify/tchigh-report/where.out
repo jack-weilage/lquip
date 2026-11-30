@@ -1,0 +1,4 @@
+s149-n12x8         384x256, 24 corpus payloads: outer half-cell band mean 0.87 max 7.0 | interior mean 0.71 max 7.9 | all mean 0.74
+s149-n12x8-blobs   384x256, 24 corpus payloads: outer half-cell band mean 0.69 max 3.8 | interior mean 0.81 max 4.1 | all mean 0.78
+f265-n12x8         384x256, 24 corpus payloads: outer half-cell band mean 0.94 max 8.8 | interior mean 0.80 max 8.7 | all mean 0.83
+pcm170-n10x7-q4    384x256, 24 corpus payloads: outer half-cell band mean 1.09 max 9.5 | interior mean 0.99 max 8.3 | all mean 1.02

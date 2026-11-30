@@ -1,0 +1,898 @@
+{
+	"s96-n8x6": {
+		"carrier": "sorted",
+		"words": 2,
+		"fields": 42,
+		"bits": 95.9292714448384,
+		"capBits": 96.3359147517335,
+		"fnBits": 96.25119953972577,
+		"lo": [
+			0,
+			128994508800000
+		],
+		"hi": [
+			97468816693247,
+			902961561599999
+		],
+		"limits": [
+			100000000000000,
+			1000000000000000
+		],
+		"ascending": true,
+		"inRange": true,
+		"exprNotInCss": [],
+		"exact": {
+			"payloads": 523,
+			"edge": 125,
+			"random": 300,
+			"recorded": 98,
+			"fieldValues": 21966,
+			"fieldMismatches": 0,
+			"wordMismatches": 0,
+			"firstBad": null,
+			"maxWord": 902961561599999
+		},
+		"split": [
+			{
+				"list": "1,2",
+				"expected": "1,2",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "2,1",
+				"expected": "1,2",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "5,5",
+				"expected": "5,5",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "0,0",
+				"expected": "0,0",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "0,9007199254740991",
+				"expected": "0,9007199254740991",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740991,0",
+				"expected": "0,9007199254740991",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740990,9007199254740991",
+				"expected": "9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740991,9007199254740990",
+				"expected": "9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740991,9007199254740991",
+				"expected": "9007199254740991,9007199254740991",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740991,9007199254740992",
+				"expected": "9007199254740991,9007199254740992",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "97468816693247,128994508800000",
+				"expected": "97468816693247,128994508800000",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "128994508800000,97468816693247",
+				"expected": "97468816693247,128994508800000",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			}
+		]
+	},
+	"s103-n10x7": {
+		"carrier": "sorted",
+		"words": 2,
+		"fields": 46,
+		"bits": 102.48768161598234,
+		"capBits": 102.82892142331043,
+		"fnBits": 102.76904784458839,
+		"lo": [
+			0,
+			1451188224000000
+		],
+		"hi": [
+			979879343579135,
+			8707129343999999
+		],
+		"limits": [
+			1000000000000000,
+			9007199254740992
+		],
+		"ascending": true,
+		"inRange": true,
+		"exprNotInCss": [],
+		"exact": {
+			"payloads": 533,
+			"edge": 135,
+			"random": 300,
+			"recorded": 98,
+			"fieldValues": 24518,
+			"fieldMismatches": 0,
+			"wordMismatches": 0,
+			"firstBad": null,
+			"maxWord": 8707129343999999
+		},
+		"split": [
+			{
+				"list": "1,2",
+				"expected": "1,2",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "2,1",
+				"expected": "1,2",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "5,5",
+				"expected": "5,5",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "0,0",
+				"expected": "0,0",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "0,9007199254740991",
+				"expected": "0,9007199254740991",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740991,0",
+				"expected": "0,9007199254740991",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740990,9007199254740991",
+				"expected": "9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740991,9007199254740990",
+				"expected": "9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740991,9007199254740991",
+				"expected": "9007199254740991,9007199254740991",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740991,9007199254740992",
+				"expected": "9007199254740991,9007199254740992",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "979879343579135,1451188224000000",
+				"expected": "979879343579135,1451188224000000",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "1451188224000000,979879343579135",
+				"expected": "979879343579135,1451188224000000",
+				"cssMinusExpected": "0,0",
+				"sortedOk": true
+			}
+		]
+	},
+	"s129-n10x7": {
+		"carrier": "sorted",
+		"words": 3,
+		"fields": 59,
+		"bits": 128.85900725355214,
+		"capBits": 129.55519570060713,
+		"fnBits": 129.38507606521972,
+		"lo": [
+			0,
+			1000188000000,
+			15672832819200
+		],
+		"hi": [
+			984322160639,
+			9001691999999,
+			94036996915199
+		],
+		"limits": [
+			1000000000000,
+			10000000000000,
+			100000000000000
+		],
+		"ascending": true,
+		"inRange": true,
+		"exprNotInCss": [],
+		"exact": {
+			"payloads": 572,
+			"edge": 174,
+			"random": 300,
+			"recorded": 98,
+			"fieldValues": 33748,
+			"fieldMismatches": 0,
+			"wordMismatches": 0,
+			"firstBad": null,
+			"maxWord": 94036996915199
+		},
+		"split": [
+			{
+				"list": "1,2,3",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "1,3,2",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "2,1,3",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "2,3,1",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "3,1,2",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,1,0",
+				"sortedOk": false
+			},
+			{
+				"list": "3,2,1",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,1,0",
+				"sortedOk": false
+			},
+			{
+				"list": "5,5,5",
+				"expected": "5,5,5",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "5,5,7",
+				"expected": "5,5,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "5,7,5",
+				"expected": "5,5,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "7,5,5",
+				"expected": "5,5,7",
+				"cssMinusExpected": "0,2,0",
+				"sortedOk": false
+			},
+			{
+				"list": "5,7,7",
+				"expected": "5,7,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "7,5,7",
+				"expected": "5,7,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "7,7,5",
+				"expected": "5,7,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "0,0,0",
+				"expected": "0,0,0",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740989,9007199254740990,9007199254740991",
+				"expected": "9007199254740989,9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740991,9007199254740990,9007199254740989",
+				"expected": "9007199254740989,9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,1,0",
+				"sortedOk": false
+			},
+			{
+				"list": "9007199254740990,9007199254740991,9007199254740989",
+				"expected": "9007199254740989,9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "984322160639,1000188000000,15672832819200",
+				"expected": "984322160639,1000188000000,15672832819200",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "1000188000000,984322160639,15672832819200",
+				"expected": "984322160639,1000188000000,15672832819200",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "15672832819200,1000188000000,984322160639",
+				"expected": "984322160639,1000188000000,15672832819200",
+				"cssMinusExpected": "0,1.46726e+13,0",
+				"sortedOk": false
+			}
+		]
+	},
+	"s149-n12x8": {
+		"carrier": "sorted",
+		"words": 3,
+		"fields": 65,
+		"bits": 148.71944944103336,
+		"capBits": 149.3359147517335,
+		"fnBits": 149.0640976124208,
+		"lo": [
+			0,
+			196118530020000,
+			1269499458355200
+		],
+		"hi": [
+			98322481151999,
+			980592650099999,
+			8886496208486399
+		],
+		"limits": [
+			100000000000000,
+			1000000000000000,
+			9007199254740992
+		],
+		"ascending": true,
+		"inRange": true,
+		"exprNotInCss": [],
+		"exact": {
+			"payloads": 594,
+			"edge": 196,
+			"random": 300,
+			"recorded": 98,
+			"fieldValues": 38610,
+			"fieldMismatches": 0,
+			"wordMismatches": 0,
+			"firstBad": null,
+			"maxWord": 8886496208486399
+		},
+		"split": [
+			{
+				"list": "1,2,3",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "1,3,2",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "2,1,3",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "2,3,1",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "3,1,2",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,1,0",
+				"sortedOk": false
+			},
+			{
+				"list": "3,2,1",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,1,0",
+				"sortedOk": false
+			},
+			{
+				"list": "5,5,5",
+				"expected": "5,5,5",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "5,5,7",
+				"expected": "5,5,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "5,7,5",
+				"expected": "5,5,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "7,5,5",
+				"expected": "5,5,7",
+				"cssMinusExpected": "0,2,0",
+				"sortedOk": false
+			},
+			{
+				"list": "5,7,7",
+				"expected": "5,7,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "7,5,7",
+				"expected": "5,7,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "7,7,5",
+				"expected": "5,7,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "0,0,0",
+				"expected": "0,0,0",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740989,9007199254740990,9007199254740991",
+				"expected": "9007199254740989,9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740991,9007199254740990,9007199254740989",
+				"expected": "9007199254740989,9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,1,0",
+				"sortedOk": false
+			},
+			{
+				"list": "9007199254740990,9007199254740991,9007199254740989",
+				"expected": "9007199254740989,9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "98322481151999,196118530020000,1269499458355200",
+				"expected": "98322481151999,196118530020000,1269499458355200",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "196118530020000,98322481151999,1269499458355200",
+				"expected": "98322481151999,196118530020000,1269499458355200",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "1269499458355200,196118530020000,98322481151999",
+				"expected": "98322481151999,196118530020000,1269499458355200",
+				"cssMinusExpected": "0,1.07338e+15,0",
+				"sortedOk": false
+			}
+		]
+	},
+	"s149-n12x8-blobs": {
+		"carrier": "sorted",
+		"words": 3,
+		"fields": 65,
+		"bits": 148.71944944103336,
+		"capBits": 149.3359147517335,
+		"fnBits": 149.0640976124208,
+		"lo": [
+			0,
+			196118530020000,
+			1269499458355200
+		],
+		"hi": [
+			98322481151999,
+			980592650099999,
+			8886496208486399
+		],
+		"limits": [
+			100000000000000,
+			1000000000000000,
+			9007199254740992
+		],
+		"ascending": true,
+		"inRange": true,
+		"exprNotInCss": [],
+		"exact": {
+			"payloads": 594,
+			"edge": 196,
+			"random": 300,
+			"recorded": 98,
+			"fieldValues": 38610,
+			"fieldMismatches": 0,
+			"wordMismatches": 0,
+			"firstBad": null,
+			"maxWord": 8886496208486399
+		},
+		"split": [
+			{
+				"list": "1,2,3",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "1,3,2",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "2,1,3",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "2,3,1",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "3,1,2",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,1,0",
+				"sortedOk": false
+			},
+			{
+				"list": "3,2,1",
+				"expected": "1,2,3",
+				"cssMinusExpected": "0,1,0",
+				"sortedOk": false
+			},
+			{
+				"list": "5,5,5",
+				"expected": "5,5,5",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "5,5,7",
+				"expected": "5,5,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "5,7,5",
+				"expected": "5,5,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "7,5,5",
+				"expected": "5,5,7",
+				"cssMinusExpected": "0,2,0",
+				"sortedOk": false
+			},
+			{
+				"list": "5,7,7",
+				"expected": "5,7,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "7,5,7",
+				"expected": "5,7,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "7,7,5",
+				"expected": "5,7,7",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "0,0,0",
+				"expected": "0,0,0",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740989,9007199254740990,9007199254740991",
+				"expected": "9007199254740989,9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "9007199254740991,9007199254740990,9007199254740989",
+				"expected": "9007199254740989,9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,1,0",
+				"sortedOk": false
+			},
+			{
+				"list": "9007199254740990,9007199254740991,9007199254740989",
+				"expected": "9007199254740989,9007199254740990,9007199254740991",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "98322481151999,196118530020000,1269499458355200",
+				"expected": "98322481151999,196118530020000,1269499458355200",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "196118530020000,98322481151999,1269499458355200",
+				"expected": "98322481151999,196118530020000,1269499458355200",
+				"cssMinusExpected": "0,0,0",
+				"sortedOk": true
+			},
+			{
+				"list": "1269499458355200,196118530020000,98322481151999",
+				"expected": "98322481151999,196118530020000,1269499458355200",
+				"cssMinusExpected": "0,1.07338e+15,0",
+				"sortedOk": false
+			}
+		]
+	},
+	"f199-n12x8": {
+		"carrier": "fn",
+		"words": 4,
+		"fields": 84,
+		"bits": 198.84844232608313,
+		"capBits": 199.31568569324173,
+		"fnBits": null,
+		"lo": [
+			0,
+			0,
+			0,
+			0
+		],
+		"hi": [
+			980995276799999,
+			975604819230719,
+			930234374999999,
+			812479653347327
+		],
+		"limits": [
+			1000000000000000,
+			1000000000000000,
+			1000000000000000,
+			1000000000000000
+		],
+		"ascending": false,
+		"inRange": true,
+		"exprNotInCss": [],
+		"exact": {
+			"payloads": 657,
+			"edge": 259,
+			"random": 300,
+			"recorded": 98,
+			"fieldValues": 55188,
+			"fieldMismatches": 0,
+			"wordMismatches": 0,
+			"firstBad": null,
+			"maxWord": 980995276799999
+		}
+	},
+	"f265-n12x8": {
+		"carrier": "fn",
+		"words": 5,
+		"fields": 101,
+		"bits": 264.67833865384927,
+		"capBits": 265,
+		"fnBits": null,
+		"lo": [
+			0,
+			0,
+			0,
+			0,
+			0
+		],
+		"hi": [
+			8749932871679999,
+			8334273293279999,
+			8996976788373503,
+			8542968749999999,
+			8463329722367999
+		],
+		"limits": [
+			9007199254740992,
+			9007199254740992,
+			9007199254740992,
+			9007199254740992,
+			9007199254740992
+		],
+		"ascending": false,
+		"inRange": true,
+		"exprNotInCss": [],
+		"exact": {
+			"payloads": 729,
+			"edge": 331,
+			"random": 300,
+			"recorded": 98,
+			"fieldValues": 73629,
+			"fieldMismatches": 0,
+			"wordMismatches": 0,
+			"firstBad": null,
+			"maxWord": 8996976788373503
+		}
+	},
+	"pcm126-n8x6-q4": {
+		"carrier": "fn",
+		"words": 3,
+		"fields": 56,
+		"bits": 125.95128471496697,
+		"capBits": 159,
+		"fnBits": null,
+		"lo": [
+			0,
+			0,
+			0
+		],
+		"hi": [
+			4503599627370495,
+			4503599627370495,
+			4055039
+		],
+		"limits": [
+			9007199254740992,
+			9007199254740992,
+			9007199254740992
+		],
+		"ascending": false,
+		"inRange": true,
+		"exprNotInCss": [],
+		"exact": {
+			"payloads": 574,
+			"edge": 176,
+			"random": 300,
+			"recorded": 98,
+			"fieldValues": 32144,
+			"fieldMismatches": 0,
+			"wordMismatches": 0,
+			"firstBad": null,
+			"maxWord": 4503599627370495
+		}
+	},
+	"pcm170-n10x7-q4": {
+		"carrier": "fn",
+		"words": 4,
+		"fields": 78,
+		"bits": 169.95128471496696,
+		"capBits": 212,
+		"fnBits": null,
+		"lo": [
+			0,
+			0,
+			0,
+			0
+		],
+		"hi": [
+			4503599627370495,
+			3096224743817215,
+			98956046499839,
+			1048575
+		],
+		"limits": [
+			9007199254740992,
+			9007199254740992,
+			9007199254740992,
+			9007199254740992
+		],
+		"ascending": false,
+		"inRange": true,
+		"exprNotInCss": [],
+		"exact": {
+			"payloads": 648,
+			"edge": 250,
+			"random": 300,
+			"recorded": 98,
+			"fieldValues": 50544,
+			"fieldMismatches": 0,
+			"wordMismatches": 0,
+			"firstBad": null,
+			"maxWord": 4503599627370495
+		}
+	},
+	"pcm211-n10x7-q6": {
+		"carrier": "fn",
+		"words": 5,
+		"fields": 78,
+		"bits": 210.89865976544792,
+		"capBits": 265,
+		"fnBits": null,
+		"lo": [
+			0,
+			0,
+			0,
+			0,
+			0
+		],
+		"hi": [
+			3656158440062975,
+			3656158440062975,
+			3656158440062975,
+			4184623143714815,
+			14
+		],
+		"limits": [
+			9007199254740992,
+			9007199254740992,
+			9007199254740992,
+			9007199254740992,
+			9007199254740992
+		],
+		"ascending": false,
+		"inRange": true,
+		"exprNotInCss": [],
+		"exact": {
+			"payloads": 664,
+			"edge": 266,
+			"random": 300,
+			"recorded": 98,
+			"fieldValues": 51792,
+			"fieldMismatches": 0,
+			"wordMismatches": 0,
+			"firstBad": null,
+			"maxWord": 4184623143714815
+		}
+	}
+}

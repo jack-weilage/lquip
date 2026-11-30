@@ -1,0 +1,1952 @@
+{
+ "A": [
+  {
+   "image": "kodim05",
+   "resampleMaxDiff": 4.440892098500626e-16,
+   "bruteArg": 153187,
+   "stage1": 153187,
+   "same": true,
+   "energyBrute": 2.6872221947275974,
+   "energyStage1": 2.6872221947275974,
+   "stage1Rank": 1,
+   "defaultEncoder": 173604,
+   "dE_default": 8.57230281829834,
+   "dE_stage1": 8.045443534851074,
+   "dE_bestPossible": 7.822947978973389,
+   "bestDEPayload": -179037,
+   "defaultRankByDE": 24,
+   "seconds": 25.816906449
+  },
+  {
+   "image": "kodim19",
+   "resampleMaxDiff": 5.551115123125783e-16,
+   "bruteArg": 453156,
+   "stage1": 453156,
+   "same": true,
+   "energyBrute": 4.329716359731391,
+   "energyStage1": 4.329716359731391,
+   "stage1Rank": 1,
+   "defaultEncoder": 453149,
+   "dE_default": 9.624035835266113,
+   "dE_stage1": 9.602566719055176,
+   "dE_bestPossible": 9.50013542175293,
+   "bestDEPayload": 173667,
+   "defaultRankByDE": 4,
+   "seconds": 23.639375643
+  },
+  {
+   "image": "p-wide-3",
+   "resampleMaxDiff": 4.440892098500626e-16,
+   "bruteArg": 156835,
+   "stage1": 156835,
+   "same": true,
+   "energyBrute": 2.861799816996547,
+   "energyStage1": 2.861799816996547,
+   "stage1Rank": 1,
+   "defaultEncoder": 156835,
+   "dE_default": 8.399044036865234,
+   "dE_stage1": 8.399044036865234,
+   "dE_bestPossible": 8.399044036865234,
+   "bestDEPayload": 156835,
+   "defaultRankByDE": 1,
+   "seconds": 23.619652652000003
+  },
+  {
+   "image": "coco-000724",
+   "resampleMaxDiff": 3.3306690738754696e-16,
+   "bruteArg": -416349,
+   "stage1": -416349,
+   "same": true,
+   "energyBrute": 7.283533700515033,
+   "energyStage1": 7.283533700515033,
+   "stage1Rank": 1,
+   "defaultEncoder": -416349,
+   "dE_default": 12.990056991577148,
+   "dE_stage1": 12.990056991577148,
+   "dE_bestPossible": 12.067307472229004,
+   "bestDEPayload": -420445,
+   "defaultRankByDE": 31,
+   "seconds": 23.241914693
+  },
+  {
+   "image": "coco-001993",
+   "resampleMaxDiff": 4.440892098500626e-16,
+   "bruteArg": 481827,
+   "stage1": 481827,
+   "same": true,
+   "energyBrute": 4.41324716591836,
+   "energyStage1": 4.41324716591836,
+   "stage1Rank": 1,
+   "defaultEncoder": 481827,
+   "dE_default": 10.650996208190918,
+   "dE_stage1": 10.650996208190918,
+   "dE_bestPossible": 10.500262260437012,
+   "bestDEPayload": 477731,
+   "defaultRankByDE": 2,
+   "seconds": 23.173388441999997
+  },
+  {
+   "image": "coco-003845",
+   "resampleMaxDiff": 5.551115123125783e-16,
+   "bruteArg": -22938,
+   "stage1": -22938,
+   "same": true,
+   "energyBrute": 5.804219929860203,
+   "energyStage1": 5.804219929860203,
+   "stage1Rank": 1,
+   "defaultEncoder": -22938,
+   "dE_default": 10.65257453918457,
+   "dE_stage1": 10.65257453918457,
+   "dE_bestPossible": 10.632168769836426,
+   "bestDEPayload": 170598,
+   "defaultRankByDE": 3,
+   "seconds": 23.868378760000006
+  }
+ ],
+ "B": [
+  {
+   "file": "flat-black.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 96,
+   "height": 64,
+   "payload": -524253,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 12.765873908996582,
+   "dE_grid_best": 11.96701717376709,
+   "bestPayload": -524251,
+   "rankByDE": 5,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     7,
+     7,
+     7
+    ],
+    "min": [
+     4,
+     4,
+     4
+    ],
+    "max": [
+     15,
+     15,
+     15
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     7,
+     7,
+     7
+    ],
+    "min": [
+     4,
+     4,
+     4
+    ],
+    "max": [
+     15,
+     15,
+     15
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     7,
+     7,
+     7
+    ],
+    "min": [
+     4,
+     4,
+     4
+    ],
+    "max": [
+     15,
+     15,
+     15
+    ]
+   },
+   "sourceMeanOverWhite": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "file": "flat-white.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 96,
+   "height": 64,
+   "payload": 524259,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 6.29924201965332,
+   "dE_grid_best": 6.29924201965332,
+   "bestPayload": 524259,
+   "rankByDE": 1,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     234,
+     234,
+     234
+    ],
+    "min": [
+     211,
+     211,
+     211
+    ],
+    "max": [
+     243,
+     243,
+     243
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     234,
+     234,
+     234
+    ],
+    "min": [
+     211,
+     211,
+     211
+    ],
+    "max": [
+     243,
+     243,
+     243
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     234,
+     234,
+     234
+    ],
+    "min": [
+     211,
+     211,
+     211
+    ],
+    "max": [
+     243,
+     243,
+     243
+    ]
+   },
+   "sourceMeanOverWhite": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "file": "flat-grey.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 96,
+   "height": 64,
+   "payload": 104867,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 2.9585373401641846,
+   "dE_grid_best": 2.9585373401641846,
+   "bestPayload": 104867,
+   "rankByDE": 1,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     128,
+     128,
+     128
+    ],
+    "min": [
+     106,
+     106,
+     106
+    ],
+    "max": [
+     151,
+     151,
+     151
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     128,
+     128,
+     128
+    ],
+    "min": [
+     106,
+     106,
+     106
+    ],
+    "max": [
+     151,
+     151,
+     151
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     128,
+     128,
+     128
+    ],
+    "min": [
+     106,
+     106,
+     106
+    ],
+    "max": [
+     151,
+     151,
+     151
+    ]
+   },
+   "sourceMeanOverWhite": [
+    128,
+    128,
+    128
+   ]
+  },
+  {
+   "file": "flat-red.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 96,
+   "height": 64,
+   "payload": 109239,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 5.16269588470459,
+   "dE_grid_best": 5.1313276290893555,
+   "bestPayload": 173751,
+   "rankByDE": 7,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     241,
+     56,
+     56
+    ],
+    "min": [
+     204,
+     11,
+     11
+    ],
+    "max": [
+     255,
+     82,
+     82
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     241,
+     56,
+     56
+    ],
+    "min": [
+     204,
+     11,
+     11
+    ],
+    "max": [
+     255,
+     82,
+     82
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     241,
+     56,
+     56
+    ],
+    "min": [
+     204,
+     11,
+     11
+    ],
+    "max": [
+     255,
+     82,
+     82
+    ]
+   },
+   "sourceMeanOverWhite": [
+    255,
+    0,
+    0
+   ]
+  },
+  {
+   "file": "flat-green.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 96,
+   "height": 64,
+   "payload": 174789,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 3.454542636871338,
+   "dE_grid_best": 3.454542636871338,
+   "bestPayload": 174789,
+   "rankByDE": 1,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     70,
+     252,
+     70
+    ],
+    "min": [
+     28,
+     249,
+     28
+    ],
+    "max": [
+     99,
+     253,
+     99
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     70,
+     252,
+     70
+    ],
+    "min": [
+     28,
+     249,
+     28
+    ],
+    "max": [
+     99,
+     253,
+     99
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     70,
+     252,
+     70
+    ],
+    "min": [
+     28,
+     249,
+     28
+    ],
+    "max": [
+     99,
+     253,
+     99
+    ]
+   },
+   "sourceMeanOverWhite": [
+    0,
+    255,
+    0
+   ]
+  },
+  {
+   "file": "flat-blue.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 96,
+   "height": 64,
+   "payload": -104872,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 12.354724884033203,
+   "dE_grid_best": 12.338946342468262,
+   "bestPayload": 104792,
+   "rankByDE": 2,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     35,
+     65,
+     188
+    ],
+    "min": [
+     0,
+     34,
+     170
+    ],
+    "max": [
+     54,
+     82,
+     219
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     35,
+     65,
+     188
+    ],
+    "min": [
+     0,
+     34,
+     170
+    ],
+    "max": [
+     54,
+     82,
+     219
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     35,
+     65,
+     188
+    ],
+    "min": [
+     0,
+     34,
+     170
+    ],
+    "max": [
+     54,
+     82,
+     219
+    ]
+   },
+   "sourceMeanOverWhite": [
+    0,
+    0,
+    255
+   ]
+  },
+  {
+   "file": "flat-cyan.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 96,
+   "height": 64,
+   "payload": 174786,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 1.934529423713684,
+   "dE_grid_best": 1.934529423713684,
+   "bestPayload": 174786,
+   "rankByDE": 1,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     70,
+     250,
+     255
+    ],
+    "min": [
+     28,
+     246,
+     253
+    ],
+    "max": [
+     99,
+     252,
+     255
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     70,
+     250,
+     255
+    ],
+    "min": [
+     28,
+     246,
+     253
+    ],
+    "max": [
+     99,
+     252,
+     255
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     70,
+     250,
+     255
+    ],
+    "min": [
+     28,
+     246,
+     253
+    ],
+    "max": [
+     99,
+     252,
+     255
+    ]
+   },
+   "sourceMeanOverWhite": [
+    0,
+    255,
+    255
+   ]
+  },
+  {
+   "file": "flat-magenta.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 96,
+   "height": 64,
+   "payload": 174777,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 7.594681739807129,
+   "dE_grid_best": 7.594681739807129,
+   "bestPayload": 174777,
+   "rankByDE": 1,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     225,
+     70,
+     232
+    ],
+    "min": [
+     217,
+     28,
+     226
+    ],
+    "max": [
+     230,
+     99,
+     237
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     225,
+     70,
+     232
+    ],
+    "min": [
+     217,
+     28,
+     226
+    ],
+    "max": [
+     230,
+     99,
+     237
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     225,
+     70,
+     232
+    ],
+    "min": [
+     217,
+     28,
+     226
+    ],
+    "max": [
+     230,
+     99,
+     237
+    ]
+   },
+   "sourceMeanOverWhite": [
+    255,
+    0,
+    255
+   ]
+  },
+  {
+   "file": "flat-yellow.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 96,
+   "height": 64,
+   "payload": 174807,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 11.93401050567627,
+   "dE_grid_best": 11.340523719787598,
+   "bestPayload": 195287,
+   "rankByDE": 44,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     203,
+     221,
+     70
+    ],
+    "min": [
+     191,
+     212,
+     28
+    ],
+    "max": [
+     212,
+     228,
+     99
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     203,
+     221,
+     70
+    ],
+    "min": [
+     191,
+     212,
+     28
+    ],
+    "max": [
+     212,
+     228,
+     99
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     203,
+     221,
+     70
+    ],
+    "min": [
+     191,
+     212,
+     28
+    ],
+    "max": [
+     212,
+     228,
+     99
+    ]
+   },
+   "sourceMeanOverWhite": [
+    255,
+    255,
+    0
+   ]
+  },
+  {
+   "file": "1x1-orange.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 1,
+   "height": 1,
+   "payload": 174838,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 1,
+    "height": 1,
+    "channels": 4,
+    "bytes": 4,
+    "expectedBytes": 4
+   },
+   "dE_grid_encoder": 3.991220235824585,
+   "dE_grid_best": 3.991220235824585,
+   "bestPayload": 174838,
+   "rankByDE": 1,
+   "box": [
+    128,
+    128
+   ],
+   "render_cast": {
+    "mean": [
+     255,
+     143,
+     70
+    ],
+    "min": [
+     253,
+     117,
+     28
+    ],
+    "max": [
+     255,
+     161,
+     99
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     255,
+     143,
+     70
+    ],
+    "min": [
+     253,
+     117,
+     28
+    ],
+    "max": [
+     255,
+     161,
+     99
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     255,
+     143,
+     70
+    ],
+    "min": [
+     253,
+     117,
+     28
+    ],
+    "max": [
+     255,
+     161,
+     99
+    ]
+   },
+   "sourceMeanOverWhite": [
+    255,
+    128,
+    0
+   ]
+  },
+  {
+   "file": "3000x10.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 3000,
+   "height": 10,
+   "payload": -124508,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 1,
+    "channels": 4,
+    "bytes": 256,
+    "expectedBytes": 256
+   },
+   "dE_grid_encoder": 8.93521499633789,
+   "dE_grid_best": 8.629286766052246,
+   "bestPayload": 158308,
+   "rankByDE": 5,
+   "box": [
+    128,
+    1
+   ],
+   "render_cast": {
+    "mean": [
+     115,
+     102,
+     66
+    ],
+    "min": [
+     70,
+     59,
+     30
+    ],
+    "max": [
+     161,
+     147,
+     108
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     115,
+     102,
+     66
+    ],
+    "min": [
+     70,
+     59,
+     30
+    ],
+    "max": [
+     161,
+     147,
+     108
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     115,
+     102,
+     66
+    ],
+    "min": [
+     70,
+     59,
+     30
+    ],
+    "max": [
+     161,
+     147,
+     108
+    ]
+   },
+   "sourceMeanOverWhite": [
+    123,
+    111,
+    78
+   ]
+  },
+  {
+   "file": "10x3000.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 10,
+   "height": 3000,
+   "payload": -109148,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 1,
+    "height": 64,
+    "channels": 4,
+    "bytes": 256,
+    "expectedBytes": 256
+   },
+   "dE_grid_encoder": 4.894785404205322,
+   "dE_grid_best": 4.093428611755371,
+   "bestPayload": 173662,
+   "rankByDE": 3,
+   "box": [
+    1,
+    128
+   ],
+   "render_cast": {
+    "mean": [
+     133,
+     117,
+     73
+    ],
+    "min": [
+     110,
+     93,
+     47
+    ],
+    "max": [
+     158,
+     141,
+     93
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     133,
+     117,
+     73
+    ],
+    "min": [
+     110,
+     93,
+     47
+    ],
+    "max": [
+     158,
+     141,
+     93
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     133,
+     117,
+     73
+    ],
+    "min": [
+     110,
+     93,
+     47
+    ],
+    "max": [
+     158,
+     141,
+     93
+    ]
+   },
+   "sourceMeanOverWhite": [
+    122,
+    113,
+    76
+   ]
+  },
+  {
+   "file": "alpha-half.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 4,
+   "hasAlpha": true,
+   "width": 192,
+   "height": 128,
+   "payload": 440863,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 10.313535690307617,
+   "dE_grid_best": 10.313535690307617,
+   "bestPayload": 440863,
+   "rankByDE": 1,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     136,
+     115,
+     107
+    ],
+    "min": [
+     74,
+     41,
+     30
+    ],
+    "max": [
+     201,
+     192,
+     188
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     136,
+     115,
+     107
+    ],
+    "min": [
+     74,
+     41,
+     30
+    ],
+    "max": [
+     201,
+     192,
+     188
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     136,
+     115,
+     107
+    ],
+    "min": [
+     74,
+     41,
+     30
+    ],
+    "max": [
+     201,
+     192,
+     188
+    ]
+   },
+   "sourceMeanOverWhite": [
+    188,
+    172,
+    163
+   ]
+  },
+  {
+   "file": "alpha-all-transparent.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 4,
+   "hasAlpha": true,
+   "width": 192,
+   "height": 128,
+   "payload": -104861,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     87,
+     87,
+     87
+    ],
+    "min": [
+     59,
+     59,
+     59
+    ],
+    "max": [
+     105,
+     105,
+     105
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     87,
+     87,
+     87
+    ],
+    "min": [
+     59,
+     59,
+     59
+    ],
+    "max": [
+     105,
+     105,
+     105
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     87,
+     87,
+     87
+    ],
+    "min": [
+     59,
+     59,
+     59
+    ],
+    "max": [
+     105,
+     105,
+     105
+    ]
+   },
+   "sourceMeanOverWhite": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "file": "alpha-gradient.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 4,
+   "hasAlpha": true,
+   "width": 192,
+   "height": 128,
+   "payload": 178277,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 12.27289867401123,
+   "dE_grid_best": 11.301158905029297,
+   "bestPayload": 440862,
+   "rankByDE": 85,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     141,
+     114,
+     80
+    ],
+    "min": [
+     52,
+     30,
+     0
+    ],
+    "max": [
+     204,
+     187,
+     165
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     141,
+     114,
+     80
+    ],
+    "min": [
+     52,
+     30,
+     0
+    ],
+    "max": [
+     204,
+     187,
+     165
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     141,
+     114,
+     80
+    ],
+    "min": [
+     52,
+     30,
+     0
+    ],
+    "max": [
+     204,
+     187,
+     165
+    ]
+   },
+   "sourceMeanOverWhite": [
+    188,
+    177,
+    165
+   ]
+  },
+  {
+   "file": "rgb16.png",
+   "format": "png",
+   "space": "rgb16",
+   "depth": "ushort",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 192,
+   "height": 128,
+   "payload": -108380,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 12.02780818939209,
+   "dE_grid_best": 11.621552467346191,
+   "bestPayload": 174436,
+   "rankByDE": 6,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     122,
+     107,
+     66
+    ],
+    "min": [
+     61,
+     52,
+     27
+    ],
+    "max": [
+     164,
+     149,
+     110
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     122,
+     107,
+     66
+    ],
+    "min": [
+     61,
+     52,
+     27
+    ],
+    "max": [
+     164,
+     149,
+     110
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     122,
+     107,
+     66
+    ],
+    "min": [
+     61,
+     52,
+     27
+    ],
+    "max": [
+     164,
+     149,
+     110
+    ]
+   },
+   "sourceMeanOverWhite": [
+    122,
+    110,
+    76
+   ]
+  },
+  {
+   "file": "grey16.png",
+   "format": "png",
+   "space": "grey16",
+   "depth": "ushort",
+   "channels": 1,
+   "hasAlpha": false,
+   "width": 192,
+   "height": 128,
+   "payload": 174435,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 8.508208274841309,
+   "dE_grid_best": 8.508208274841309,
+   "bestPayload": 174435,
+   "rankByDE": 1,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     112,
+     112,
+     112
+    ],
+    "min": [
+     59,
+     59,
+     59
+    ],
+    "max": [
+     143,
+     143,
+     143
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     112,
+     112,
+     112
+    ],
+    "min": [
+     59,
+     59,
+     59
+    ],
+    "max": [
+     143,
+     143,
+     143
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     112,
+     112,
+     112
+    ],
+    "min": [
+     59,
+     59,
+     59
+    ],
+    "max": [
+     143,
+     143,
+     143
+    ]
+   },
+   "sourceMeanOverWhite": [
+    113,
+    113,
+    113
+   ]
+  },
+  {
+   "file": "grey.jpg",
+   "format": "jpeg",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 192,
+   "height": 128,
+   "payload": 174435,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 8.462828636169434,
+   "dE_grid_best": 8.462828636169434,
+   "bestPayload": 174435,
+   "rankByDE": 1,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     112,
+     112,
+     112
+    ],
+    "min": [
+     59,
+     59,
+     59
+    ],
+    "max": [
+     143,
+     143,
+     143
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     112,
+     112,
+     112
+    ],
+    "min": [
+     59,
+     59,
+     59
+    ],
+    "max": [
+     143,
+     143,
+     143
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     112,
+     112,
+     112
+    ],
+    "min": [
+     59,
+     59,
+     59
+    ],
+    "max": [
+     143,
+     143,
+     143
+    ]
+   },
+   "sourceMeanOverWhite": [
+    113,
+    113,
+    113
+   ]
+  },
+  {
+   "file": "cmyk.jpg",
+   "format": "jpeg",
+   "space": "cmyk",
+   "depth": "uchar",
+   "channels": 4,
+   "hasAlpha": false,
+   "width": 192,
+   "height": 128,
+   "payload": 174180,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 12.713600158691406,
+   "dE_grid_best": 12.463432312011719,
+   "bestPayload": 158052,
+   "rankByDE": 6,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     118,
+     104,
+     60
+    ],
+    "min": [
+     44,
+     34,
+     0
+    ],
+    "max": [
+     154,
+     141,
+     98
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     118,
+     104,
+     60
+    ],
+    "min": [
+     44,
+     34,
+     0
+    ],
+    "max": [
+     154,
+     141,
+     98
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     118,
+     104,
+     60
+    ],
+    "min": [
+     44,
+     34,
+     0
+    ],
+    "max": [
+     154,
+     141,
+     98
+    ]
+   },
+   "sourceMeanOverWhite": [
+    116,
+    103,
+    67
+   ]
+  },
+  {
+   "file": "rgb-reference.jpg",
+   "format": "jpeg",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 192,
+   "height": 128,
+   "payload": -108380,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 12.024632453918457,
+   "dE_grid_best": 11.624513626098633,
+   "bestPayload": 174436,
+   "rankByDE": 6,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     122,
+     107,
+     66
+    ],
+    "min": [
+     61,
+     52,
+     26
+    ],
+    "max": [
+     164,
+     149,
+     110
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     122,
+     107,
+     66
+    ],
+    "min": [
+     61,
+     52,
+     26
+    ],
+    "max": [
+     164,
+     149,
+     110
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     122,
+     107,
+     66
+    ],
+    "min": [
+     61,
+     52,
+     26
+    ],
+    "max": [
+     164,
+     149,
+     110
+    ]
+   },
+   "sourceMeanOverWhite": [
+    121,
+    110,
+    76
+   ]
+  },
+  {
+   "file": "rotated-exif6.jpg",
+   "format": "jpeg",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 192,
+   "height": 128,
+   "payload": 170596,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 43,
+    "height": 64,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 11.940680503845215,
+   "dE_grid_best": 11.940680503845215,
+   "bestPayload": 170596,
+   "rankByDE": 1,
+   "box": [
+    85,
+    128
+   ],
+   "render_cast": {
+    "mean": [
+     124,
+     109,
+     59
+    ],
+    "min": [
+     74,
+     57,
+     0
+    ],
+    "max": [
+     154,
+     141,
+     98
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     124,
+     109,
+     59
+    ],
+    "min": [
+     74,
+     57,
+     0
+    ],
+    "max": [
+     154,
+     141,
+     98
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     124,
+     109,
+     59
+    ],
+    "min": [
+     74,
+     57,
+     0
+    ],
+    "max": [
+     154,
+     141,
+     98
+    ]
+   },
+   "sourceMeanOverWhite": [
+    121,
+    110,
+    76
+   ]
+  },
+  {
+   "file": "p3.png",
+   "format": "png",
+   "space": "srgb",
+   "depth": "uchar",
+   "channels": 3,
+   "hasAlpha": false,
+   "width": 192,
+   "height": 128,
+   "payload": -108380,
+   "integerInRange": true,
+   "sameAcrossCarriers": true,
+   "raw": {
+    "width": 64,
+    "height": 43,
+    "channels": 4,
+    "bytes": 11008,
+    "expectedBytes": 11008
+   },
+   "dE_grid_encoder": 12.028883934020996,
+   "dE_grid_best": 11.62526798248291,
+   "bestPayload": 174436,
+   "rankByDE": 6,
+   "box": [
+    128,
+    85
+   ],
+   "render_cast": {
+    "mean": [
+     122,
+     107,
+     66
+    ],
+    "min": [
+     61,
+     52,
+     27
+    ],
+    "max": [
+     164,
+     149,
+     110
+    ]
+   },
+   "render_fn": {
+    "mean": [
+     122,
+     107,
+     66
+    ],
+    "min": [
+     61,
+     52,
+     27
+    ],
+    "max": [
+     164,
+     149,
+     110
+    ]
+   },
+   "render_attr": {
+    "mean": [
+     122,
+     107,
+     66
+    ],
+    "min": [
+     61,
+     52,
+     27
+    ],
+    "max": [
+     164,
+     149,
+     110
+    ]
+   },
+   "sourceMeanOverWhite": [
+    121,
+    109,
+    76
+   ]
+  }
+ ]
+}

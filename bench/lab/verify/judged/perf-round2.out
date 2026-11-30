@@ -1,0 +1,13 @@
+n200 rep0 flat                               style     1.2 (207 el) layout    0.8 paint    2.6 rasterVisible    42 cpu (240 tasks) activate     88 complete     88 ok=true
+  (lab-colour-s149-blobs-w16: incomplete raster, 240 tasks, quiet 30 ms -> retry with 750 ms)
+n200 rep0 lab-colour-s149-blobs-w16          style   543.4 (207 el) layout    0.7 paint   75.2 rasterVisible  1000 cpu (240 tasks) activate   1667 complete   1667 ok=true
+  (lab-tchigh-s103-n8x6-blobs: incomplete raster, 240 tasks, quiet 82 ms -> retry with 750 ms)
+n200 rep0 lab-tchigh-s103-n8x6-blobs         style   296.4 (207 el) layout    0.6 paint   53.8 rasterVisible   959 cpu (240 tasks) activate   1272 complete   1272 ok=true
+n200 rep0 lab-chromahi-s149-n12x8-p4x3-w16   style   703.1 (207 el) layout    1.0 paint   23.9 rasterVisible   803 cpu (240 tasks) activate   1495 complete   1495 ok=true
+  (lab-chroma-d16-cfl-mix: incomplete raster, 240 tasks, quiet 82 ms -> retry with 750 ms)
+n200 rep0 lab-chroma-d16-cfl-mix             style   359.1 (207 el) layout    0.9 paint   78.2 rasterVisible   979 cpu (240 tasks) activate   1374 complete   1374 ok=true
+n200 rep0 lab-font2-n14                      style     1.7 (211 el) layout   21.5 paint    3.0 rasterVisible  1377 cpu (240 tasks) activate    782 complete    782 ok=true
+  (lab-newcss-fngrid-6x4: incomplete raster, 227 tasks, quiet 4 ms -> retry with 750 ms)
+n200 rep0 lab-newcss-fngrid-6x4              style   236.0 (207 el) layout    0.9 paint   43.6 rasterVisible  1902 cpu (240 tasks) activate   2070 complete   2070 ok=true
+n200 rep0 lab-tclow-dct-d10                  style   101.8 (207 el) layout    0.6 paint   32.8 rasterVisible   792 cpu (240 tasks) activate    909 complete    909 ok=true
+  (lab-colour-s103-blobs-w16: incomplete raster, 232 tasks, quiet 5 ms -> retry with 750 ms)

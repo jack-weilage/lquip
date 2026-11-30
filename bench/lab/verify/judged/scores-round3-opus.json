@@ -1,0 +1,242 @@
+[
+ {
+  "id": "lab-carriers-blob4x3",
+  "tier": "all",
+  "label": "A",
+  "judges": 3,
+  "score": 4.666666666666667,
+  "scores": [
+   4.5,
+   5.5,
+   4
+  ],
+  "colour": 6.333333333333333,
+  "structure": 3.8333333333333335,
+  "cleanliness": 6.833333333333333,
+  "artefacts": [
+   "Very low detail: soft rectangular blob grid; colour regions roughly right but smeared and offset; lower contrast",
+   "Very smooth with a low-frequency blob layout and little structure. Odd lilac blob in the marsh sky. Soft square patches.",
+   "Very low detail with soft blocky patches; muddy, desaturated mid-tones."
+  ]
+ },
+ {
+  "id": "lab-chromahi-f265-n12x8-p5x4-w24",
+  "tier": "all",
+  "label": "B",
+  "judges": 3,
+  "score": 7.7,
+  "scores": [
+   8,
+   7.5,
+   7.6
+  ],
+  "colour": 8.166666666666666,
+  "structure": 8.666666666666666,
+  "cleanliness": 6.5,
+  "artefacts": [
+   "Blotchy, blob-like shapes with a few hard-ish edges (vertical edge on the bus); a bright blue blob in the snow sky; somewhat high contrast in places",
+   "Sharpest of all, with some blocky or hard-edged lumps. Slight pink shift on the red parrot. The bright cyan blob in the snow-sky row is a bit hard.",
+   "Blotchy, high-contrast blobs; spurious bright cyan disc in the snow sky; slightly harsh dark smudges."
+  ]
+ },
+ {
+  "id": "lab-colour-f199-blobs",
+  "tier": "all",
+  "label": "C",
+  "judges": 3,
+  "score": 7.666666666666667,
+  "scores": [
+   7.5,
+   8,
+   7.5
+  ],
+  "colour": 7.833333333333333,
+  "structure": 8.166666666666666,
+  "cleanliness": 7.333333333333333,
+  "artefacts": [
+   "Mild streaking; hat and parrot colours a little muted compared with E; slight greenish tint in the bedroom",
+   "Visible concentric ring or arc ringing (onion top-left, girl). Mild vertical streaking on the lighthouse.",
+   "Slight desaturation compared with E; faint wavy ringing in the onion and snow images."
+  ]
+ },
+ {
+  "id": "lab-colour-s129-blobs",
+  "tier": "all",
+  "label": "D",
+  "judges": 3,
+  "score": 6.766666666666667,
+  "scores": [
+   6.5,
+   7,
+   6.8
+  ],
+  "colour": 6.666666666666667,
+  "structure": 7.166666666666667,
+  "cleanliness": 7.833333333333333,
+  "artefacts": [
+   "Smooth and clean but desaturated; olive/brown tint; parrots lose their yellow and red",
+   "Smooth and clean but slightly muddy. Hats and parrots are desaturated toward olive. Mild ringing.",
+   "Very smooth and clean, but muted: the onion turns brown and the hats turn orange-brown."
+  ]
+ },
+ {
+  "id": "lab-colour-f265-blobs-w24",
+  "tier": "all",
+  "label": "E",
+  "judges": 3,
+  "score": 8.433333333333334,
+  "scores": [
+   8.5,
+   8.5,
+   8.3
+  ],
+  "colour": 8.833333333333334,
+  "structure": 8.666666666666666,
+  "cleanliness": 7.666666666666667,
+  "artefacts": [
+   "Slightly busy, with mottled detail at small scale; a few faint ringing streaks above the subject (hats, lighthouse); minor patchiness in the crowd shot",
+   "Faint ring or arc halos around high-contrast objects (onion, parrots). Slight blockiness on busy scenes (motocross, raft).",
+   "Mild ringing or blob edges in high-detail regions (motocross, kitchen); otherwise clean."
+  ]
+ },
+ {
+  "id": "lab-font2-n24",
+  "tier": "all",
+  "label": "F",
+  "judges": 3,
+  "score": 3.8333333333333335,
+  "scores": [
+   4.5,
+   3.5,
+   3.5
+  ],
+  "colour": 4.333333333333333,
+  "structure": 5.833333333333333,
+  "cleanliness": 2.3333333333333335,
+  "artefacts": [
+   "Blocky, patchy mosaic; invented false-colour spots (red/blue noise in the field, yellow/red patches in the surfer image, yellow window in the bedroom); blue-grey cast on the bus; kitchen fridge goes orange-grey",
+   "Strong chroma blotches and blocks: blue, orange and red patches on the grey sea and the cloudy marsh, and yellow/green patches on the surfer. Hard-edged blocky shapes. Blue-teal cast on the purple bus.",
+   "Blocky tiles, colour speckle, hard edges, wrong hues (cyan bus, red and blue noise in the field, yellow in the surf, garbled lighthouse)."
+  ]
+ },
+ {
+  "id": "lab-colour-s96-n6x5-blobs",
+  "tier": "all",
+  "label": "G",
+  "judges": 3,
+  "score": 5.266666666666667,
+  "scores": [
+   5,
+   5,
+   5.8
+  ],
+  "colour": 5.333333333333333,
+  "structure": 5.833333333333333,
+  "cleanliness": 7.333333333333333,
+  "artefacts": [
+   "Very smooth but washed out with a sepia/olive tint; little object colour; faint streaks",
+   "Soft and somewhat greyed. Faint horizontal smearing. Main colour areas are present but muted.",
+   "Soft; grey and desaturated cast; detail lost."
+  ]
+ },
+ {
+  "id": "lab-colour-s149-blobs-w16",
+  "tier": "all",
+  "label": "H",
+  "judges": 3,
+  "score": 7.166666666666667,
+  "scores": [
+   7,
+   7.5,
+   7
+  ],
+  "colour": 6.833333333333333,
+  "structure": 8.166666666666666,
+  "cleanliness": 6.666666666666667,
+  "artefacts": [
+   "Horizontal and vertical streak patterns (lighthouse, parrots); colours desaturated (parrot red faint, hats lost); slight halos",
+   "Ringing arcs (onion, girl). Vertical striation on the lighthouse and kitchen. Slightly less saturated than E (hats lose their yellow-green).",
+   "Some streaky vertical ringing and halos; moderately desaturated."
+  ]
+ },
+ {
+  "id": "lab-tclow-dct-d16",
+  "tier": "all",
+  "label": "I",
+  "judges": 3,
+  "score": 2.8333333333333335,
+  "scores": [
+   3,
+   2.5,
+   3
+  ],
+  "colour": 2.6666666666666665,
+  "structure": 4.5,
+  "cleanliness": 3.6666666666666665,
+  "artefacts": [
+   "Heavy desaturation to grey, with pink/grey casts; prominent horizontal streak banding; muddy",
+   "Washed-out grey or pinkish cast. Horizontal streak or banding pattern (girl's left side, parrots). Cyan cast on the skateboard. Darks and lights flattened.",
+   "Strong grey and beige desaturation cast; horizontal banding; pink smears."
+  ]
+ },
+ {
+  "id": "lab-colour-s103-blobs-w16",
+  "tier": "all",
+  "label": "J",
+  "judges": 3,
+  "score": 6.166666666666667,
+  "scores": [
+   6,
+   6,
+   6.5
+  ],
+  "colour": 6.0,
+  "structure": 7.0,
+  "cleanliness": 6.666666666666667,
+  "artefacts": [
+   "Olive/yellow tint (parrots, bedroom window yellow-cream); vertical-stripe streaks; strong dark/light contrast that sometimes overshoots",
+   "Soft. Mild desaturation with a warm or yellow tint. Some faint horizontal or vertical banding.",
+   "Slight yellow and grey cast; mild ringing."
+  ]
+ },
+ {
+  "id": "lab-tchigh-s103-n10x7",
+  "tier": "all",
+  "label": "K",
+  "judges": 3,
+  "score": 4.266666666666667,
+  "scores": [
+   4.5,
+   3.5,
+   4.8
+  ],
+  "colour": 3.8333333333333335,
+  "structure": 6.0,
+  "cleanliness": 5.0,
+  "artefacts": [
+   "Strong desaturation with a grey-olive tint; streaky banded patterns (rafting has wavy stripes, parrots have vertical bars); halos",
+   "Heavy desaturation with a beige or sepia cast. Ringing or halos. Light and dark are kept but colour is lost.",
+   "Visible horizontal and vertical streak banding; greenish and yellowish casts; dark smears."
+  ]
+ },
+ {
+  "id": "oracle-grid-4x3",
+  "tier": "all",
+  "label": "L",
+  "judges": 3,
+  "score": 4.166666666666667,
+  "scores": [
+   3.5,
+   4.5,
+   4.5
+  ],
+  "colour": 6.166666666666667,
+  "structure": 2.8333333333333335,
+  "cleanliness": 7.5,
+  "artefacts": [
+   "Almost a plain gradient with a couple of colour blobs; nearly all structure lost; slight greyish haze",
+   "Extremely smooth gradient-like fields with almost no layout. Coarse blocky colour zones (parrots). Low contrast that misses darks and lights.",
+   "No artefacts, but only a broad gradient with almost no structure; slightly muddy."
+  ]
+ }
+]

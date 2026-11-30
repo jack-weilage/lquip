@@ -3,6 +3,7 @@
   "id": "lab-tclow-dct-d10",
   "tier": "low",
   "label": "A",
+  "judges": 2,
   "score": 4.2,
   "scores": [
    4.4,
@@ -20,6 +21,7 @@
   "id": "lab-font2-n12",
   "tier": "low",
   "label": "B",
+  "judges": 2,
   "score": 6.15,
   "scores": [
    6.3,
@@ -37,6 +39,7 @@
   "id": "lab-critic-prog-p16-l15-f19",
   "tier": "low",
   "label": "C",
+  "judges": 2,
   "score": 4.4,
   "scores": [
    4.8,
@@ -54,6 +57,7 @@
   "id": "lab-priorart-lumagrid-4x3-attr",
   "tier": "low",
   "label": "D",
+  "judges": 2,
   "score": 3.65,
   "scores": [
    3.8,
@@ -71,6 +75,7 @@
   "id": "lab-tclow-dct-d16",
   "tier": "low",
   "label": "E",
+  "judges": 2,
   "score": 4.85,
   "scores": [
    5.2,
@@ -88,6 +93,7 @@
   "id": "lab-tclow-sep-d6",
   "tier": "low",
   "label": "F",
+  "judges": 2,
   "score": 3.05,
   "scores": [
    3.6,
@@ -105,6 +111,7 @@
   "id": "lab-enc20-cast",
   "tier": "low",
   "label": "G",
+  "judges": 2,
   "score": 1.75,
   "scores": [
    2,
@@ -122,6 +129,7 @@
   "id": "lab-font2-n14",
   "tier": "low",
   "label": "H",
+  "judges": 2,
   "score": 7.0,
   "scores": [
    7.5,
@@ -139,6 +147,7 @@
   "id": "lab-tclow-dct-d8",
   "tier": "low",
   "label": "I",
+  "judges": 2,
   "score": 3.9,
   "scores": [
    4.3,
@@ -156,6 +165,7 @@
   "id": "oracle-grid-4x3",
   "tier": "low",
   "label": "J",
+  "judges": 2,
   "score": 7.15,
   "scores": [
    6.8,
@@ -173,6 +183,7 @@
   "id": "lab-font2-n6",
   "tier": "low",
   "label": "K",
+  "judges": 2,
   "score": 5.4,
   "scores": [
    5.3,
@@ -190,6 +201,7 @@
   "id": "baseline",
   "tier": "low",
   "label": "L",
+  "judges": 2,
   "score": 1.15,
   "scores": [
    1.3,
@@ -207,6 +219,7 @@
   "id": "lab-font2-n96",
   "tier": "high",
   "label": "A",
+  "judges": 2,
   "score": 4.65,
   "scores": [
    4.5,
@@ -224,6 +237,7 @@
   "id": "lab-priorart-lumagrid-6x4-84b",
   "tier": "high",
   "label": "B",
+  "judges": 2,
   "score": 1.75,
   "scores": [
    2,
@@ -241,6 +255,7 @@
   "id": "lab-font2-n48",
   "tier": "high",
   "label": "C",
+  "judges": 2,
   "score": 5.3,
   "scores": [
    5.5,
@@ -258,6 +273,7 @@
   "id": "lab-tchigh-s149-n12x8",
   "tier": "high",
   "label": "D",
+  "judges": 2,
   "score": 4.7,
   "scores": [
    5,
@@ -275,6 +291,7 @@
   "id": "lab-tchigh-pcm170-n10x7-q4",
   "tier": "high",
   "label": "E",
+  "judges": 2,
   "score": 3.7,
   "scores": [
    4,
@@ -292,6 +309,7 @@
   "id": "lab-priorart-lumagrid-8x6-180b",
   "tier": "high",
   "label": "F",
+  "judges": 2,
   "score": 4.8,
   "scores": [
    4.5,
@@ -309,6 +327,7 @@
   "id": "lab-tchigh-f265-n12x8",
   "tier": "high",
   "label": "G",
+  "judges": 2,
   "score": 4.85,
   "scores": [
    4.8,
@@ -326,6 +345,7 @@
   "id": "lab-priorart-lumagrid-5x4-51b",
   "tier": "high",
   "label": "H",
+  "judges": 2,
   "score": 2.25,
   "scores": [
    2.5,
@@ -343,6 +363,7 @@
   "id": "lab-font2-n24",
   "tier": "high",
   "label": "I",
+  "judges": 2,
   "score": 5.9,
   "scores": [
    6,
@@ -360,6 +381,7 @@
   "id": "lab-priorart-ref-datauri-webp-16",
   "tier": "high",
   "label": "J",
+  "judges": 2,
   "score": 6.6,
   "scores": [
    6.5,
@@ -377,6 +399,7 @@
   "id": "oracle-grid-8x6",
   "tier": "high",
   "label": "K",
+  "judges": 2,
   "score": 8.25,
   "scores": [
    8,
@@ -394,6 +417,7 @@
   "id": "lab-priorart-lumagrid-12x8-227b",
   "tier": "high",
   "label": "L",
+  "judges": 2,
   "score": 3.25,
   "scores": [
    3.5,
@@ -411,6 +435,7 @@
   "id": "lab-tchigh-f199-n12x8",
   "tier": "high",
   "label": "M",
+  "judges": 2,
   "score": 4.8,
   "scores": [
    5,
@@ -428,6 +453,7 @@
   "id": "lab-tchigh-s103-n10x7",
   "tier": "high",
   "label": "N",
+  "judges": 2,
   "score": 4.5,
   "scores": [
    4.8,
@@ -445,6 +471,7 @@
   "id": "lab-tchigh-s149-n12x8-blobs",
   "tier": "high",
   "label": "O",
+  "judges": 2,
   "score": 4.2,
   "scores": [
    4.5,

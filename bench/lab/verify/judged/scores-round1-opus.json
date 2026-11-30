@@ -1,0 +1,488 @@
+[
+ {
+  "id": "lab-tclow-dct-d10",
+  "tier": "low",
+  "label": "A",
+  "judges": 2,
+  "score": 4.0,
+  "scores": [
+   4.5,
+   3.5
+  ],
+  "colour": 3.5,
+  "structure": 4.5,
+  "cleanliness": 5.5,
+  "artefacts": [
+   "Smooth but strong desaturation toward grey-beige/mauve; mild horizontal banding; lacks object placement",
+   "Heavy desaturation toward beige, brown or mauve, with horizontal banding. Saturated subjects vanish. Fairly smooth otherwise."
+  ]
+ },
+ {
+  "id": "lab-font2-n12",
+  "tier": "low",
+  "label": "B",
+  "judges": 2,
+  "score": 8.0,
+  "scores": [
+   8,
+   8
+  ],
+  "colour": 8.5,
+  "structure": 8.0,
+  "cleanliness": 7.75,
+  "artefacts": [
+   "Very soft; colours slightly less saturated than H; occasional grey cast on low-chroma scenes",
+   "Smooth blur and saturation mostly faithful. Slight soft blockiness in places, and fine detail is lost."
+  ]
+ },
+ {
+  "id": "lab-critic-prog-p16-l15-f19",
+  "tier": "low",
+  "label": "C",
+  "judges": 2,
+  "score": 3.75,
+  "scores": [
+   4.5,
+   3
+  ],
+  "colour": 3.5,
+  "structure": 4.75,
+  "cleanliness": 3.5,
+  "artefacts": [
+   "Horizontal/cross streaks, blotchy ringing, desaturated beige cast",
+   "Desaturated sepia, plus rippled, wobbly texture, cross-hatched banding and a watery look."
+  ]
+ },
+ {
+  "id": "lab-priorart-lumagrid-4x3-attr",
+  "tier": "low",
+  "label": "D",
+  "judges": 2,
+  "score": 3.5,
+  "scores": [
+   4,
+   3
+  ],
+  "colour": 3.25,
+  "structure": 3.75,
+  "cleanliness": 4.5,
+  "artefacts": [
+   "Organic blob shapes, grey/desaturated cast, misplaced dark masses (sunset girl, bus)",
+   "Desaturated, with wavy blob or swirl shapes that don't match the image. Grey cast in some rows (hats, lighthouse)."
+  ]
+ },
+ {
+  "id": "lab-tclow-dct-d16",
+  "tier": "low",
+  "label": "E",
+  "judges": 2,
+  "score": 4.75,
+  "scores": [
+   5,
+   4.5
+  ],
+  "colour": 4.25,
+  "structure": 5.5,
+  "cleanliness": 3.75,
+  "artefacts": [
+   "Horizontal streak banding, ringing halos around bright areas, desaturated beige/mauve cast, occasional wrong tints (teal top on hats, blue-grey band on cake)",
+   "Desaturated brownish cast and strong horizontal streak or ringing banding. Gets some layout and contrast but never the saturated subjects. Smeared bright streaks."
+  ]
+ },
+ {
+  "id": "lab-tclow-sep-d6",
+  "tier": "low",
+  "label": "F",
+  "judges": 2,
+  "score": 3.25,
+  "scores": [
+   3.5,
+   3
+  ],
+  "colour": 3.25,
+  "structure": 2.75,
+  "cleanliness": 4.5,
+  "artefacts": [
+   "Very flat horizontal banding, plaid/grid pattern (food bowl), spurious mint-green corner on sunset, desaturated",
+   "Flat, horizontally banded gradients in a brown or mauve cast. Little layout beyond a vertical gradient. Plaid banding in places, and a green tint in the woman/sunset row."
+  ]
+ },
+ {
+  "id": "lab-enc20-cast",
+  "tier": "low",
+  "label": "G",
+  "judges": 2,
+  "score": 2.25,
+  "scores": [
+   2.5,
+   2
+  ],
+  "colour": 1.75,
+  "structure": 2.5,
+  "cleanliness": 5.0,
+  "artefacts": [
+   "Single soft blob/vignette, strong wrong casts: yellow-olive (hats, river, parrots, kitchen), pink (bus), grey (lighthouse, tennis)",
+   "Strong wrong casts (yellow on hats, river and parrots; pink on the bus; grey on the lighthouse and tennis group). Symmetric blob or vertical-pillar patterns."
+  ]
+ },
+ {
+  "id": "lab-font2-n14",
+  "tier": "low",
+  "label": "H",
+  "judges": 2,
+  "score": 8.25,
+  "scores": [
+   8.5,
+   8
+  ],
+  "colour": 8.75,
+  "structure": 8.5,
+  "cleanliness": 7.0,
+  "artefacts": [
+   "Slightly mottled, high-contrast patches; some hard-ish dark/light transitions (cake table, kitchen people); otherwise clean, no banding",
+   "The most detailed column, but it shows mild blocky or mosaic patches and some hard-ish patch edges (lighthouse corpus-2, cake table, motocross)."
+  ]
+ },
+ {
+  "id": "lab-tclow-dct-d8",
+  "tier": "low",
+  "label": "I",
+  "judges": 2,
+  "score": 4.0,
+  "scores": [
+   4.5,
+   3.5
+  ],
+  "colour": 3.5,
+  "structure": 4.0,
+  "cleanliness": 5.5,
+  "artefacts": [
+   "Nearly identical to A: desaturated beige, horizontal bands, very little structure",
+   "Nearly the same as A: a desaturated sepia or mauve cast and horizontal stripe banding."
+  ]
+ },
+ {
+  "id": "oracle-grid-4x3",
+  "tier": "low",
+  "label": "J",
+  "judges": 2,
+  "score": 6.5,
+  "scores": [
+   6.5,
+   6.5
+  ],
+  "colour": 7.25,
+  "structure": 6.0,
+  "cleanliness": 5.25,
+  "artefacts": [
+   "Blotchy block patches, faint grid/plaid on food bowl and bus, smudgy colour bleed, slight pink/magenta cast",
+   "Colours mostly right, but the layout is coarse, with faint grid or block patterning (parrots, bus, food). Some colours are slightly washed or shifted, for example the red spot in the food row and the pinkish kid row."
+  ]
+ },
+ {
+  "id": "lab-font2-n6",
+  "tier": "low",
+  "label": "K",
+  "judges": 2,
+  "score": 6.0,
+  "scores": [
+   6.5,
+   5.5
+  ],
+  "colour": 6.25,
+  "structure": 5.5,
+  "cleanliness": 6.0,
+  "artefacts": [
+   "Coarse left/right column splits, vertical hard-ish seams; wrong hues on some (orange-terracotta bank in river scene, brownish bus, cool grey on child); misses small features",
+   "Very coarse layout, with vertical or horizontal band blocks and hard-ish seams. Colour is sometimes right (parrots, bus, red table) but sometimes grey or desaturated (bear, kid, food)."
+  ]
+ },
+ {
+  "id": "baseline",
+  "tier": "low",
+  "label": "L",
+  "judges": 2,
+  "score": 1.25,
+  "scores": [
+   1.5,
+   1
+  ],
+  "colour": 1.0,
+  "structure": 1.25,
+  "cleanliness": 4.5,
+  "artefacts": [
+   "Mostly grey radial blob or uniform wrong-hue fill (olive-yellow, purple, periwinkle); no subject structure",
+   "Mostly a flat grey or tinted radial vignette blob, sometimes with an unrelated cast (purple kid, yellow party room and river). No real layout."
+  ]
+ },
+ {
+  "id": "lab-font2-n96",
+  "tier": "high",
+  "label": "A",
+  "judges": 2,
+  "score": 5.75,
+  "scores": [
+   5,
+   6.5
+  ],
+  "colour": 8.25,
+  "structure": 7.5,
+  "cleanliness": 3.75,
+  "artefacts": [
+   "Like C but blockier, with harder pixel-grid edges and a repeated dark-dot pattern in flat sky. Mosaic look on the girl, bear and bus. Faint stripes on the girl's background.",
+   "Strong pixel blockiness with checkerboard-like tiles, and speckle in skies (lighthouse clouds and aerial-skier sky dotted with dark blocks). Colour is accurate."
+  ]
+ },
+ {
+  "id": "lab-priorart-lumagrid-6x4-84b",
+  "tier": "high",
+  "label": "B",
+  "judges": 2,
+  "score": 1.5,
+  "scores": [
+   1.5,
+   1.5
+  ],
+  "colour": 2.0,
+  "structure": 1.75,
+  "cleanliness": 7.5,
+  "artefacts": [
+   "Like H: a single smooth blurry blob with a strong grey/beige cast. Even the blue skies are dulled. Structure largely absent.",
+   "Blur nearly as heavy as H, with a strong grey or beige cast. Desaturated, and colour is wrong on the hats, parrots and bus."
+  ]
+ },
+ {
+  "id": "lab-font2-n48",
+  "tier": "high",
+  "label": "C",
+  "judges": 2,
+  "score": 6.5,
+  "scores": [
+   6,
+   7
+  ],
+  "colour": 8.25,
+  "structure": 7.75,
+  "cleanliness": 4.75,
+  "artefacts": [
+   "Correct hues and good layout, but a regular grid of dark blobs/blocks (aerial skier sky shows a lattice of dark spots). Blocky macro-pixels on bikes, houses and surfer.",
+   "Good colour and layout, but a visible pixel-block grid with hard-edged square tiles (bus, bowl, hats). Lightly blurred blocks, so less harsh than A."
+  ]
+ },
+ {
+  "id": "lab-tchigh-s149-n12x8",
+  "tier": "high",
+  "label": "D",
+  "judges": 2,
+  "score": 4.0,
+  "scores": [
+   3.5,
+   4.5
+  ],
+  "colour": 3.5,
+  "structure": 5.75,
+  "cleanliness": 7.0,
+  "artefacts": [
+   "Strong grey/khaki desaturation; all colour areas lost. Smooth and fairly clean, with soft blob structure.",
+   "Smooth but desaturated. Red bus becomes pinkish grey, parrots olive. Soft blobs."
+  ]
+ },
+ {
+  "id": "lab-tchigh-pcm170-n10x7-q4",
+  "tier": "high",
+  "label": "E",
+  "judges": 2,
+  "score": 3.5,
+  "scores": [
+   3,
+   4
+  ],
+  "colour": 3.5,
+  "structure": 6.25,
+  "cleanliness": 5.0,
+  "artefacts": [
+   "Desaturated grey-pink. Blotchy cross-hatched blob pattern (lioness, girl, skier sky shows diagonal blotches).",
+   "Desaturated, plus a diagonal checker and scalloped blob pattern (bowl, lioness, bus rows)."
+  ]
+ },
+ {
+  "id": "lab-priorart-lumagrid-8x6-180b",
+  "tier": "high",
+  "label": "F",
+  "judges": 2,
+  "score": 4.5,
+  "scores": [
+   4,
+   5
+  ],
+  "colour": 4.75,
+  "structure": 6.25,
+  "cleanliness": 6.75,
+  "artefacts": [
+   "Desaturated, but keeps a little more hue than the other washed-out columns (parrots show green/brown, girl's shirt faintly red). Reds become brown/mauve. Soft blotches.",
+   "Smooth, and keeps some hue (green parrot side, teal on child) but desaturated. Saturated reds are lost (bus mauve, hats beige). Mild soft scallops."
+  ]
+ },
+ {
+  "id": "lab-tchigh-f265-n12x8",
+  "tier": "high",
+  "label": "G",
+  "judges": 2,
+  "score": 4.25,
+  "scores": [
+   3.5,
+   5
+  ],
+  "colour": 4.0,
+  "structure": 6.75,
+  "cleanliness": 5.75,
+  "artefacts": [
+   "Desaturated toward grey-mauve/beige. Fairly good light-dark layout, but blotchy diagonal blob texture and some halos (food bowl, lioness).",
+   "Good light/dark structure but a grey-brown cast. Reds and yellows vanish. Some blotchy scalloped texture."
+  ]
+ },
+ {
+  "id": "lab-priorart-lumagrid-5x4-51b",
+  "tier": "high",
+  "label": "H",
+  "judges": 2,
+  "score": 1.75,
+  "scores": [
+   1.5,
+   2
+  ],
+  "colour": 2.25,
+  "structure": 2.25,
+  "cleanliness": 7.5,
+  "artefacts": [
+   "Extremely blurred blob with grey/brown cast. Nearly all layout lost apart from global brightness. No sharp artefacts.",
+   "Very blurry, with a strong grey-beige cast. Only the coarsest light/dark layout."
+  ]
+ },
+ {
+  "id": "lab-font2-n24",
+  "tier": "high",
+  "label": "I",
+  "judges": 2,
+  "score": 7.25,
+  "scores": [
+   7,
+   7.5
+  ],
+  "colour": 7.75,
+  "structure": 7.0,
+  "cleanliness": 7.75,
+  "artefacts": [
+   "Good saturated colours, but a cyan/teal cast in places (aerial-skier sky turns teal, tennis court too cyan). Visible soft block boundaries and some blotches on the bus.",
+   "Smooth, colours mostly right, slightly darker and lower contrast. Some soft blocky smearing. Fine structure such as the house facades is lost."
+  ]
+ },
+ {
+  "id": "lab-priorart-ref-datauri-webp-16",
+  "tier": "high",
+  "label": "J",
+  "judges": 2,
+  "score": 8.0,
+  "scores": [
+   8,
+   8
+  ],
+  "colour": 9.0,
+  "structure": 9.0,
+  "cleanliness": 6.25,
+  "artefacts": [
+   "Most detailed and most saturated. Shows some fine blocky/ringing texture and small hard edges (surfer, food bowl rim, parrots). On the lioness it goes greyish with horizontal streaks, losing the tawny colour. Slight purple tint on the pug.",
+   "Highest detail and saturation, but faint cross-hatch or grid lines and ringing at edges, plus cyan and magenta fringing (surfer, motocross, tennis kids). Slight oversharpened 'jpeg at low quality' look. The tennis background goes a bit cyan."
+  ]
+ },
+ {
+  "id": "oracle-grid-8x6",
+  "tier": "high",
+  "label": "K",
+  "judges": 2,
+  "score": 7.5,
+  "scores": [
+   7.5,
+   7.5
+  ],
+  "colour": 8.5,
+  "structure": 7.0,
+  "cleanliness": 8.5,
+  "artefacts": [
+   "Smooth and clean with correct hues (bus red, parrot yellow/red, broccoli green). Softer and less layout detail than J. Bus slightly magenta. A few soft square blocks.",
+   "Smooth and clean with correct hues (bus red, parrots, broccoli green, hats). Detail is softer, so small subjects blur away, e.g. a vague figure in the lighthouse sky and the skier. Slight bleed of colour blobs."
+  ]
+ },
+ {
+  "id": "lab-priorart-lumagrid-12x8-227b",
+  "tier": "high",
+  "label": "L",
+  "judges": 2,
+  "score": 2.5,
+  "scores": [
+   2,
+   3
+  ],
+  "colour": 3.5,
+  "structure": 5.0,
+  "cleanliness": 2.25,
+  "artefacts": [
+   "Desaturated, with high-frequency speckle, checkerboard and blotch patterns everywhere (houses, bikes, lioness, skier). Very noisy and distracting.",
+   "Heavy blotchy noise and blob patterns, checker-like texture everywhere, high-contrast mottling. Desaturated."
+  ]
+ },
+ {
+  "id": "lab-tchigh-f199-n12x8",
+  "tier": "high",
+  "label": "M",
+  "judges": 2,
+  "score": 3.75,
+  "scores": [
+   3,
+   4.5
+  ],
+  "colour": 3.5,
+  "structure": 6.0,
+  "cleanliness": 6.25,
+  "artefacts": [
+   "Desaturated beige/mauve. Faint vertical/horizontal streak banding. Girl gets a warm yellow cast.",
+   "Smooth luminance layout with a desaturated beige/pink cast. A mild warm shift on the child."
+  ]
+ },
+ {
+  "id": "lab-tchigh-s103-n10x7",
+  "tier": "high",
+  "label": "N",
+  "judges": 2,
+  "score": 3.0,
+  "scores": [
+   2.5,
+   3.5
+  ],
+  "colour": 3.0,
+  "structure": 4.25,
+  "cleanliness": 7.25,
+  "artefacts": [
+   "Very smooth but heavily washed out and low detail. Mild horizontal smearing. Subjects mostly disappear.",
+   "Very smooth and clean but low detail and desaturated. Subjects dissolve (lighthouse, skier, lioness)."
+  ]
+ },
+ {
+  "id": "lab-tchigh-s149-n12x8-blobs",
+  "tier": "high",
+  "label": "O",
+  "judges": 2,
+  "score": 3.25,
+  "scores": [
+   2.5,
+   4
+  ],
+  "colour": 3.5,
+  "structure": 5.5,
+  "cleanliness": 4.5,
+  "artefacts": [
+   "Desaturated. Pronounced horizontal and vertical streaky banding (lioness and girl show stripes, parrots smeared).",
+   "Desaturated. Horizontal banding and stripes (parrots, lioness, bus) and a vertical streak on the surfer. Grey cast."
+  ]
+ }
+]

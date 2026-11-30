@@ -1,0 +1,30 @@
+{
+ "small": {
+  "A": "lab-font2-n14",
+  "B": "lab-chroma-d16-cfl-w12",
+  "C": "lab-tchigh-s103-n10x7",
+  "D": "lab-chromahi-s103-n10x7-p4x3-w16",
+  "E": "lab-tclow-dct-d16",
+  "F": "lab-colour-s103-blobs-w16",
+  "G": "lab-font2-n24",
+  "H": "lab-newcss-fngrid-4x3",
+  "I": "lab-colour-d16-w24",
+  "J": "lab-carriers-blob4x3",
+  "K": "oracle-grid-4x3"
+ },
+ "large": {
+  "A": "lab-colour-s149-cells-w40",
+  "B": "lab-chromahi-f265-n12x8-p4x3-w16",
+  "C": "lab-font2-n48",
+  "D": "lab-tchigh-f265-n12x8",
+  "E": "lab-colour-s149-blobs-w16",
+  "F": "lab-chromahi-s149-n12x8-p4x3-w16",
+  "G": "lab-newcss-fngrid-6x4",
+  "H": "lab-chromahi-f265-n12x8-p5x4-w24",
+  "I": "lab-font2-n96",
+  "J": "oracle-grid-8x6",
+  "K": "lab-tchigh-s149-n12x8",
+  "L": "lab-priorart-ref-datauri-webp-16",
+  "M": "lab-colour-s149-blobs-w40"
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "low": [
+  {
+   "summary": "Twelve columns judged by eye over all 24 rows of the four sheets, with eight rows checked at 2x enlargement (corpus-1 hats, river, face-paint girl; corpus-2 parrots, sunset; holdout-1 bus; holdout-2 ski jump, food bowl). The columns fall into four clear tiers. Top tier (H, J, B): the only ones that keep both local colour and the 2-D layout, so the red bus, the parrots, the hats and the red jumper are recognisable as coloured areas in the right place. H is the most complete; J has the truest hues but a visible blocky patchwork; B has H's luminance layout but goes grey on several images. Middle (K, E): K is smooth with good light/dark layout but very coarse colour that often drops to grey; E carries more colour than its band-like siblings but has ripples and mirrored cross-shaped ghosts. Lower-middle (C, A, I, then D, F): mostly horizontal bands of a single muted brown/olive average, clean but with almost no hue information, so saturated subjects would visibly pop in; D is blotchy and near-grey, F adds a plaid grid and stray colour corners. Bottom (G, L): strong global casts (khaki, pink, purple or plain grey) and almost no usable structure. Common failure across the top tier: the deep blue ski-jump sky comes out teal in B, H and K, and the warm sunset loses its warmth in B, H and K (grey/black left half). Crops are in /home/user/lquip/bench/lab/verify/judge-low-1/ (script crop.mjs; note sharp had to be imported from node_modules/sharp/dist/index.cjs, the lib/index.js path given does not exist). No numeric metric was computed and the key was not opened.",
+   "ranking": [
+    "lab-font2-n14",
+    "oracle-grid-4x3",
+    "lab-font2-n12",
+    "lab-font2-n6",
+    "lab-tclow-dct-d16",
+    "lab-critic-prog-p16-l15-f19",
+    "lab-tclow-dct-d10",
+    "lab-tclow-dct-d8",
+    "lab-priorart-lumagrid-4x3-attr",
+    "lab-tclow-sep-d6",
+    "lab-enc20-cast",
+    "baseline"
+   ],
+   "nearTies": "A and I are indistinguishable in practice (same bands, same muted colour; A placed first only for I's pink sunset sky and flatter ski jump). C sits just above them and is hard to separate: more detail but more streaks. J vs B is a close call that depends on taste: J wins on hue fidelity, B on light/dark layout and smoothness; I put J ahead because B's grey sunset, teal sky and grey girl would jump on load. E vs K is also close (E more colour but patterned, K cleaner but greyer). D vs F is a near-tie at the low end. G and L are clearly last, with L slightly worse."
+  },
+  {
+   "summary": "Judged all 24 rows on the four sheets by eye, then re-checked 20 of them at 2x enlargement (crops in /home/user/lquip/bench/lab/verify/judge-low-2/). No metrics computed, no key or other files opened. One deviation: the sharp path given in the task does not exist; I imported /home/user/lquip/node_modules/sharp/dist/index.cjs instead.\n\nFour tiers emerged.\n\n1. J is the best placeholder. It is the only column that reliably carries the right hue per region (teal background and red jumper on the child, green/red parrots, warm sunset, blue sky, red skier on snow) while staying smooth. It has the least structure of the top group and its worst case is the food bowl.\n\n2. H and B are the most structured (bus, bear, pug, surfer, burger are recognisable), but their chroma is patchy and unreliable. Blue sky shifts to cyan, the sunset sky turns grey/white with a black blob, and the food bowl loses all its red and purple to grey plus yellow. H is more colourful and blockier, B is smoother and greyer. K is a smoother, simpler relative of the same look that drops colour to grey more often (child, bowl, bear, wine shop).\n\n3. E, A, C, I and D mostly show an averaged muddy colour (brown, mauve, olive) with horizontal banding. Saturated subjects (bus, parrots, hats) get smeared into a global cast. E has the most local colour but streak artefacts; A and I are clean but nearly flat; C adds detail as streaks and blocks; D is desaturated with blobby, swirled shapes.\n\n4. F, G and L are poor. F shows hard horizontal bands and a visible plaid grid plus colour casts. G shows a symmetric two-lobe pattern with yellow, pink or grey casts. L is essentially a grey or single-hue vignette with a blob that often sits in the wrong place.",
+   "ranking": [
+    "oracle-grid-4x3",
+    "lab-font2-n14",
+    "lab-font2-n12",
+    "lab-font2-n6",
+    "lab-tclow-dct-d16",
+    "lab-tclow-dct-d10",
+    "lab-critic-prog-p16-l15-f19",
+    "lab-tclow-dct-d8",
+    "lab-priorart-lumagrid-4x3-attr",
+    "lab-tclow-sep-d6",
+    "lab-enc20-cast",
+    "baseline"
+   ],
+   "nearTies": "H and B: same look; H wins on colour and detail, B on smoothness, and I would not defend the order strongly. A, C and I: same muddy banded palette; A and I are almost identical on many rows (A keeps slightly more colour), C trades cleanliness for detail. E sits only marginally above that group (more colour, more streaks). D and I are close. G and L are both failures and hard to order; G is placed higher only because it is less often plain grey. J is clearly first and K clearly fourth; F is clearly below D and above G/L."
+  }
+ ],
+ "high": [
+  {
+   "summary": "Judged all 24 rows on the four sheets by eye, first at sheet scale and then on 2x-3x enlargements of every row (crops in /home/user/lquip/bench/lab/verify/judge-high-1/), plus side-by-side family montages on 15+ rows. No numeric metric was computed and no key or method file was opened.\n\nThe columns fall into four visible families:\n1) Full-colour, smooth: K, I. K is the clear winner: hue and saturation land right almost everywhere (yellow/orange hats, red bus, red sweater on mint background, parrots, purple plate background, neutral B/W image) with no texture of its own. It pays with the least detail of the colour group. I is similarly smooth but makes outright colour errors (cyan-shifted blue sky, a blue patch on the B/W photo, green-yellow patch on the lioness, yellow patch on the lighthouse fence, grey instead of warm sunset sky).\n2) Full-colour, detailed: J, C, A. J has the most recognisable structure of any column (bear face, plate ring, bun) and mostly good colour, but shows faint grid lines / hard rectangular edges and occasional purple/magenta casts. C and A are colour-correct on saturated objects but visibly blocky, with a regular grid of dark blobs in flat blue sky and multicoloured chroma noise on low-saturation subjects (pug); A is the blockier of the two.\n3) Luma-detailed, chroma only very coarse: D, M, N, O, F, G, E, L. Light/dark layout is right, but every saturated object loses its colour (bus becomes pink-grey, hats beige, parrots green/brown, red sweater brown, bear head pale green, plate has no green or red) and the whole frame often takes a pinkish or olive cast. That is a large colour jump on load. On low-saturation photos (sunset, snow, room, B/W) they are fine. Within the family the difference is cleanliness: N/D/M are smooth, O adds horizontal banding, F oblique ripples, G diagonal mottle, E polka-dot mottle in flat areas, L strong scallop/honeycomb patterns (a row of dark blobs across the sky).\n4) Very low detail: H, B. Swirly blobs with little correspondence to the layout; B is additionally near-grey on most photos.\n\nRanking logic: correct colour with a smooth surface (K) beats everything; detailed colour with mild artefacts (J) and smooth colour with hue errors (I) come next; C is held back by blocks and the sky dot grid; the clean luma-family members (M, D, N) land mid-table because they are pleasant but colour-wrong on any saturated subject; noisy luma members and the blocky A below them; H and B last.",
+   "ranking": [
+    "oracle-grid-8x6",
+    "lab-priorart-ref-datauri-webp-16",
+    "lab-font2-n24",
+    "lab-font2-n48",
+    "lab-tchigh-f199-n12x8",
+    "lab-tchigh-s149-n12x8",
+    "lab-tchigh-s103-n10x7",
+    "lab-tchigh-f265-n12x8",
+    "lab-font2-n96",
+    "lab-priorart-lumagrid-8x6-180b",
+    "lab-tchigh-s149-n12x8-blobs",
+    "lab-tchigh-pcm170-n10x7-q4",
+    "lab-priorart-lumagrid-12x8-227b",
+    "lab-priorart-lumagrid-5x4-51b",
+    "lab-priorart-lumagrid-6x4-84b"
+   ],
+   "nearTies": "J vs I: close; J has better structure and fewer wrong-hue patches, I is smoother; order could flip depending on how much grid lines are penalised versus local hue errors. M / D / N: could not really separate; they trade detail for smoothness (M most detail, N smoothest) with identical colour loss. G / A / F / O: near-tie band around 4.5-4.8; A is the odd one (correct colour but heavy blocks and sky dot grid) against three colour-poor but smoother columns, so its position in this band depends on how colour is weighted against blockiness. H vs B: both clearly last; H only marginally better because it keeps a little hue. Clear separations: K above everything; L, H, B below everything else; C above A."
+  },
+  {
+   "summary": "Judged by eye on all 24 rows (4 sheets), with 3x enlarged per-row montages of 9 rows (hats, girl, both lighthouses' corpus-2 one, parrots, lioness, skier, bus, aerial-ski blue sky, plate) written as JPEG to /home/user/lquip/bench/lab/verify/judge-high-2/ (the first 2x PNG crops were posterised by the viewer, so smoothness was judged only on the JPEG zooms and the original sheets).\n\nThe 15 columns fall into four visibly different families:\n1. K alone: smooth, artefact-free AND correct hue/saturation on every row (yellow/orange/pink hats, yellow+blue+red parrots, red bus, red ski jacket, green/red plate, mint background). Least spatial detail of the coloured methods but nothing would jump on swap. Clear winner.\n2. Coloured but flawed: J (most detail of all and usually right colours, but hard-edged horizontal/vertical bars, rectangular grids and several hue shifts: red bus -> pink, red jacket -> magenta, mint/purple casts), I (smooth-ish, but hues wander: sky -> cyan, warm sunset sky -> white-grey, yellow hat -> green, skier's red lost entirely, orange/green blotches on dark or neutral images), A and C (saturated and structurally detailed but blocky everywhere, with a polka-dot grid of dark/light spots in flat areas, cyan-shifted blue sky and chroma blotches on neutral subjects).\n3. Luma-led with weak or missing chroma: F, G, M, D, N, O, E, L. Light/dark layout is fine, but saturated objects vanish: the red bus is mauve-brown mush, hats are pale blobs, the red parrot is brown or olive, the skier is grey. Within the family they differ mainly in cleanliness: F/D/N smooth, G/M moderately busy, O has horizontal ripple banding, E has a diamond/checker pattern in flat regions, L is the noisiest (woven checkerboard in skies, a row of dark scallop blobs along the top edge).\n4. B and H: almost no structure, grey/brown cast, effectively a tinted average with faint swirl lines. Worst.\n\nFamily 2's A/C versus family 3's F/G is a genuine trade-off (colour-right-but-noisy vs clean-but-colourless): each fails badly on roughly a third of the images, just different ones, so I could not separate them with confidence.",
+   "ranking": [
+    "oracle-grid-8x6",
+    "lab-priorart-ref-datauri-webp-16",
+    "lab-font2-n24",
+    "lab-font2-n48",
+    "lab-priorart-lumagrid-8x6-180b",
+    "lab-tchigh-f265-n12x8",
+    "lab-font2-n96",
+    "lab-tchigh-f199-n12x8",
+    "lab-tchigh-s149-n12x8",
+    "lab-tchigh-s103-n10x7",
+    "lab-tchigh-s149-n12x8-blobs",
+    "lab-tchigh-pcm170-n10x7-q4",
+    "lab-priorart-lumagrid-12x8-227b",
+    "lab-priorart-lumagrid-5x4-51b",
+    "lab-priorart-lumagrid-6x4-84b"
+   ],
+   "nearTies": "A and C: same look (blocky, dot grid, cyan sky); C is marginally softer, A marginally more faithful in shape, and I could not reliably separate them. C / F / G / A as a group: colour-right-but-noisy (A, C) versus clean-but-colourless (F, G) fail on different images in roughly equal number, so their relative order is a judgement call rather than a clear difference. F and G: F cleaner, G more detailed, effectively tied. D and N: both smooth and desaturated, N slightly cleaner but emptier. N and O are close, O lower only for its ripple banding. B and H: both near-useless, H ahead only by a slight tint. K is clearly first and J clearly second; I is clearly third only if smoothness is weighted over its hue errors; E and L are clearly below the rest of their family; B/H are clearly last."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "all": {
+  "A": "lab-carriers-blob4x3",
+  "B": "lab-chromahi-f265-n12x8-p5x4-w24",
+  "C": "lab-colour-f199-blobs",
+  "D": "lab-colour-s129-blobs",
+  "E": "lab-colour-f265-blobs-w24",
+  "F": "lab-font2-n24",
+  "G": "lab-colour-s96-n6x5-blobs",
+  "H": "lab-colour-s149-blobs-w16",
+  "I": "lab-tclow-dct-d16",
+  "J": "lab-colour-s103-blobs-w16",
+  "K": "lab-tchigh-s103-n10x7",
+  "L": "oracle-grid-4x3"
+ }
+}

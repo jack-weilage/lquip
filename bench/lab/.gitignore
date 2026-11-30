@@ -12,3 +12,4 @@ verify/**/*.png
 verify/**/*.jpg
 verify/**/*.webp
 verify/*/cache/
+__pycache__/

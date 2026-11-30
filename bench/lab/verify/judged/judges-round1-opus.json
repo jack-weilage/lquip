@@ -1,0 +1,84 @@
+{
+ "low": [
+  {
+   "summary": "Three clear tiers. H and B are the only methods that consistently get the main colour areas right: the red bus, the parrots' green, yellow and red, the plate on dark ground, the blue sky over trees. They also put the subject's dark mass in the right place, and both are clean. H is a little sharper and more saturated; B is slightly softer. K and J come next: they get colour right more often than the rest, but each has its own failure. K works in coarse two-tone left/right splits and sometimes picks the wrong hue (an orange bank in the river scene, a brown bus). J has blotchy, blocky colour patches and a faint grid on the food bowl. The middle group is A, C, E and I. They share a desaturated beige/mauve cast that loses every saturated object (no red bus, no parrots, no red tablecloth), plus horizontal streak banding; E and C add more luminance detail but also more streak and halo artefacts. D is blobby and greyish with misplaced dark masses. F is very flat, with plaid/grid banding and a spurious mint-green patch on the sunset photo. G is a single soft blob with wrong casts (yellow on the hats, river and parrots; pink on the bus). L is the worst: mostly grey, or purple/olive/yellow casts with no structure. I checked the ranking against enlarged crops of 6 rows (hats, parrots, sunset girl, bus, tennis kids, food bowl, cake table, painted-face child). Enlargements are in /home/user/lquip/bench/lab/verify/judge-opus-blind-low-1/ and were made with crop.ts in that directory.",
+   "ranking": [
+    "lab-font2-n14",
+    "lab-font2-n12",
+    "lab-font2-n6",
+    "oracle-grid-4x3",
+    "lab-tclow-dct-d16",
+    "lab-critic-prog-p16-l15-f19",
+    "lab-tclow-dct-d10",
+    "lab-tclow-dct-d8",
+    "lab-priorart-lumagrid-4x3-attr",
+    "lab-tclow-sep-d6",
+    "lab-enc20-cast",
+    "baseline"
+   ],
+   "nearTies": "H and B are close (H slightly crisper and more saturated). K and J are tied overall, for different failure modes. A and I are nearly indistinguishable, and C sits with them. D and F are close."
+  },
+  {
+   "summary": "Two columns clearly lead: B and H keep the saturated local colours (red bus, parrots, red jacket, blue court, orange hat) and the main light/dark layout. H holds slightly more detail but sometimes looks a little blocky. B is smoother. J comes next: the colours are right but the layout is coarse, with some grid patterning. K gets the dominant hues right but its structure is crude and sometimes wrong. A bad middle group (E, A, I, C, F, D) turns everything into desaturated beige, brown or mauve and adds horizontal streak or ripple banding. These columns miss every saturated subject: the parrots come out khaki, the bus mauve-brown and the hats olive. G adds strong yellow or pink casts and blob patterns. L is mostly a grey or tinted vignette with almost no structure. I checked the ranking against 7 enlarged rows: kid with face paint, parrots, bus, food bowl, red table, hats, and tennis group. Enlargements are in /home/user/lquip/bench/lab/verify/judge-opus-blind-low-2/.",
+   "ranking": [
+    "lab-font2-n12",
+    "lab-font2-n14",
+    "oracle-grid-4x3",
+    "lab-font2-n6",
+    "lab-tclow-dct-d16",
+    "lab-tclow-dct-d10",
+    "lab-tclow-dct-d8",
+    "lab-critic-prog-p16-l15-f19",
+    "lab-tclow-sep-d6",
+    "lab-priorart-lumagrid-4x3-attr",
+    "lab-enc20-cast",
+    "baseline"
+   ],
+   "nearTies": "B and H are effectively tied: H is sharper, B cleaner. A and I are near-identical. C, F and D can't be separated in the low-3 range. A/I sit barely above C/F/D."
+  }
+ ],
+ "high": [
+  {
+   "summary": "The columns fall into three groups. J, K and I keep the true hue and saturation: red bus, red and blue-yellow macaws, green and red food, red shirts on the girl and the tennis kids. They are clearly the best placeholders. C and A also keep colour but show a strong block or grid pattern, most visibly the regular dark-blob lattice in the blue sky of the aerial-skier image. The remaining columns (D, E, F, G, L, M, N, O and the very blurry B and H) wash colour out to a grey, beige or pinkish tone. On the bus, parrots and food-bowl rows they replace saturated reds and greens with grey-mauve and khaki, which would cause a large jump when the real image loads. Within that washed-out group, F and G keep a little more hue. L is noisy with checker patterns, O and M have streaky banding, and B and H are near-featureless blobs.\n\nI checked the ranking at 2x enlargement on 8 rows: bikes, girl with face paint, parrots, lioness, skier on snow, tennis kids, bus, food bowl and aerial skier.",
+   "ranking": [
+    "lab-priorart-ref-datauri-webp-16",
+    "oracle-grid-8x6",
+    "lab-font2-n24",
+    "lab-font2-n48",
+    "lab-font2-n96",
+    "lab-priorart-lumagrid-8x6-180b",
+    "lab-tchigh-f265-n12x8",
+    "lab-tchigh-s149-n12x8",
+    "lab-tchigh-pcm170-n10x7-q4",
+    "lab-tchigh-f199-n12x8",
+    "lab-tchigh-s149-n12x8-blobs",
+    "lab-tchigh-s103-n10x7",
+    "lab-priorart-lumagrid-12x8-227b",
+    "lab-priorart-lumagrid-5x4-51b",
+    "lab-priorart-lumagrid-6x4-84b"
+   ],
+   "nearTies": "J/K: J has more detail, K is cleaner. K/I are close. G/D/E/M are hard to separate (all washed out, differing mostly in blotch texture). O/N are close. H/B are essentially indistinguishable."
+  },
+  {
+   "summary": "The 15 columns fall into three tiers. The top tier is J, K, I, C and A. These carry real chroma: red bus, yellow and red parrots, green broccoli, red hats, blue sky. They also get the layout of the main colour areas right. J has the most structure and saturation but adds faint grid and ringing lines. K and I are the cleanest smooth placeholders with correct colour. C and A have good colour but visibly blocky, pixel-grid tiles. The middle tier is D, E, F, G, L, M, N and O. These capture light and dark structure reasonably well but lose most of the chroma. Saturated subjects fade into a grey-brown or pinkish wash: the bus becomes mauve-grey, the parrots olive, the bowl pink-beige and the hats beige. F and G hold slightly more colour. L, E and O add their own artefacts: blotchy patterns, checker scallops and horizontal banding. The bottom tier is B and H: heavy blur with a strong grey or beige cast and almost no structure. All rows on all four sheets were viewed, plus enlargements of 10 rows (hats, motocross, child, parrots, pug, bear, tennis, bus, bowl, surfer, houses, lighthouse).",
+   "ranking": [
+    "lab-priorart-ref-datauri-webp-16",
+    "oracle-grid-8x6",
+    "lab-font2-n24",
+    "lab-font2-n48",
+    "lab-font2-n96",
+    "lab-priorart-lumagrid-8x6-180b",
+    "lab-tchigh-f265-n12x8",
+    "lab-tchigh-f199-n12x8",
+    "lab-tchigh-s149-n12x8",
+    "lab-tchigh-pcm170-n10x7-q4",
+    "lab-tchigh-s149-n12x8-blobs",
+    "lab-tchigh-s103-n10x7",
+    "lab-priorart-lumagrid-12x8-227b",
+    "lab-priorart-lumagrid-5x4-51b",
+    "lab-priorart-lumagrid-6x4-84b"
+   ],
+   "nearTies": "{K, I}; {C, A}; {F, G}; {M, D}; {E, O}; {H, B}"
+  }
+ ]
+}

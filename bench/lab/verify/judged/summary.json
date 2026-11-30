@@ -1,0 +1,2151 @@
+[
+ {
+  "id": "baseline",
+  "label": "Shipped decoder and encoder",
+  "family": "shipped",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 13.6,
+   "ssim": 0.23,
+   "bytes": 21.1,
+   "br11": 5.2,
+   "gz9": 5.7,
+   "raw": 22.1
+  },
+  "cssBrotli": 511,
+  "cssRaw": 5581,
+  "holdout": {
+   "dE": 16.23,
+   "ssim": 0.152,
+   "bytes": 21.3,
+   "br11": 5.2,
+   "gz9": 7,
+   "raw": 22.3
+  },
+  "cost": {
+   "recalc": 533.0,
+   "main4x": 0.61,
+   "memKB": 44.2,
+   "recalc2": 735.25,
+   "raster2": 4.077500000000001
+  },
+  "judged": {
+   "round1-first-low": {
+    "score": 1.15,
+    "colour": 1.25,
+    "structure": 1.5,
+    "cleanliness": 5.0,
+    "scores": [
+     1.3,
+     1
+    ]
+   },
+   "round1-opus-low": {
+    "score": 1.25,
+    "colour": 1.0,
+    "structure": 1.25,
+    "cleanliness": 4.5,
+    "scores": [
+     1.5,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-enc20-cast",
+  "label": "Shipped format, new encoder",
+  "family": "shipped",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 10.89,
+   "ssim": 0.276,
+   "bytes": 21.4,
+   "br11": 4.6,
+   "gz9": 6,
+   "raw": 22.4
+  },
+  "cssBrotli": 511,
+  "cssRaw": 5581,
+  "holdout": {
+   "dE": 13.72,
+   "ssim": 0.192,
+   "bytes": 21.3
+  },
+  "cost": {
+   "recalc": 533.0,
+   "main4x": 0.61,
+   "memKB": 44.2
+  },
+  "judged": {
+   "round1-first-low": {
+    "score": 1.75,
+    "colour": 1.75,
+    "structure": 2.25,
+    "cleanliness": 4.0,
+    "scores": [
+     2,
+     1.5
+    ]
+   },
+   "round1-opus-low": {
+    "score": 2.25,
+    "colour": 1.75,
+    "structure": 2.5,
+    "cleanliness": 5.0,
+    "scores": [
+     2.5,
+     2
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-tclow-sep-d6",
+  "label": "Crossed gradients, 6 digits",
+  "family": "one",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 9.92,
+   "ssim": 0.303,
+   "bytes": 10,
+   "br11": 4.7,
+   "gz9": 6.1,
+   "raw": 11
+  },
+  "cssBrotli": 608,
+  "cssRaw": 2610,
+  "holdout": {
+   "dE": 12.83,
+   "ssim": 0.22,
+   "bytes": 10,
+   "br11": 5.0,
+   "gz9": 6.6,
+   "raw": 11
+  },
+  "cost": {
+   "recalc": 215.0,
+   "main4x": 0.19,
+   "memKB": 22.6
+  },
+  "judged": {
+   "round1-first-low": {
+    "score": 3.05,
+    "colour": 3.25,
+    "structure": 2.5,
+    "cleanliness": 4.0,
+    "scores": [
+     3.6,
+     2.5
+    ]
+   },
+   "round1-opus-low": {
+    "score": 3.25,
+    "colour": 3.25,
+    "structure": 2.75,
+    "cleanliness": 4.5,
+    "scores": [
+     3.5,
+     3
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-tclow-dct-d8",
+  "label": "Transform codec, 8 digits",
+  "family": "one",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 9.34,
+   "ssim": 0.336,
+   "bytes": 12.0,
+   "br11": 6.3,
+   "gz9": 7.6,
+   "raw": 13.0
+  },
+  "cssBrotli": 767,
+  "cssRaw": 3044,
+  "holdout": {
+   "dE": 12.04,
+   "ssim": 0.262,
+   "bytes": 12.0,
+   "br11": 6.0,
+   "gz9": 8.1,
+   "raw": 13.0
+  },
+  "cost": {
+   "recalc": 429.0,
+   "main4x": 0.57,
+   "memKB": 48.2
+  },
+  "judged": {
+   "round1-first-low": {
+    "score": 3.9,
+    "colour": 3.75,
+    "structure": 3.25,
+    "cleanliness": 7.0,
+    "scores": [
+     4.3,
+     3.5
+    ]
+   },
+   "round1-opus-low": {
+    "score": 4.0,
+    "colour": 3.5,
+    "structure": 4.0,
+    "cleanliness": 5.5,
+    "scores": [
+     4.5,
+     3.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-tclow-dct-d10",
+  "label": "Transform codec, 10 digits",
+  "family": "one",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 8.86,
+   "ssim": 0.367,
+   "bytes": 14.0,
+   "br11": 7.5,
+   "gz9": 9.3,
+   "raw": 15.0
+  },
+  "cssBrotli": 894,
+  "cssRaw": 3652,
+  "holdout": {
+   "dE": 11.48,
+   "ssim": 0.294,
+   "bytes": 13.9,
+   "br11": 7.2,
+   "gz9": 9.6,
+   "raw": 14.9
+  },
+  "cost": {
+   "recalc": 504.0,
+   "main4x": 0.66,
+   "memKB": 51.8,
+   "recalc2": 530.5,
+   "raster2": 3.7175000000000002
+  },
+  "judged": {
+   "round1-first-low": {
+    "score": 4.2,
+    "colour": 4.0,
+    "structure": 3.5,
+    "cleanliness": 6.75,
+    "scores": [
+     4.4,
+     4
+    ]
+   },
+   "round1-opus-low": {
+    "score": 4.0,
+    "colour": 3.5,
+    "structure": 4.5,
+    "cleanliness": 5.5,
+    "scores": [
+     4.5,
+     3.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-critic-prog-p16-l15-f19",
+  "label": "Transform codec, variable length",
+  "family": "one",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 8.48,
+   "ssim": 0.4,
+   "bytes": 14.2,
+   "br11": 7.7,
+   "gz9": 9.1,
+   "raw": 15.2
+  },
+  "cssBrotli": 1332,
+  "cssRaw": 6212,
+  "holdout": {
+   "dE": 10.63,
+   "ssim": 0.36,
+   "bytes": 16.6,
+   "br11": 9.2,
+   "gz9": 11.8,
+   "raw": 17.6
+  },
+  "cost": {
+   "recalc": 1028.0,
+   "main4x": 1.19,
+   "memKB": 56.8
+  },
+  "judged": {
+   "round1-first-low": {
+    "score": 4.4,
+    "colour": 4.0,
+    "structure": 4.5,
+    "cleanliness": 5.0,
+    "scores": [
+     4.8,
+     4
+    ]
+   },
+   "round1-opus-low": {
+    "score": 3.75,
+    "colour": 3.5,
+    "structure": 4.75,
+    "cleanliness": 3.5,
+    "scores": [
+     4.5,
+     3
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-tclow-dct-d16",
+  "label": "Transform codec, 16 digits",
+  "family": "one",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 8.05,
+   "ssim": 0.447,
+   "bytes": 20.0,
+   "br11": 10.3,
+   "gz9": 13.7,
+   "raw": 21.0
+  },
+  "cssBrotli": 1290,
+  "cssRaw": 5910,
+  "holdout": {
+   "dE": 10.39,
+   "ssim": 0.384,
+   "bytes": 19.9,
+   "br11": 10.7,
+   "gz9": 14.1,
+   "raw": 20.9
+  },
+  "cost": {
+   "recalc": 1357.0,
+   "main4x": 1.21,
+   "memKB": 57.1,
+   "recalc2": 1245.5,
+   "raster2": 5.0425
+  },
+  "judged": {
+   "round1-first-low": {
+    "score": 4.85,
+    "colour": 5.25,
+    "structure": 5.25,
+    "cleanliness": 4.25,
+    "scores": [
+     5.2,
+     4.5
+    ]
+   },
+   "round1-opus-low": {
+    "score": 4.75,
+    "colour": 4.25,
+    "structure": 5.5,
+    "cleanliness": 3.75,
+    "scores": [
+     5,
+     4.5
+    ]
+   },
+   "round2-opus-small": {
+    "score": 3.25,
+    "colour": 3.25,
+    "structure": 4.25,
+    "cleanliness": 3.25,
+    "scores": [
+     3,
+     3.5
+    ]
+   },
+   "round3-opus-all": {
+    "score": 2.8333333333333335,
+    "colour": 2.6666666666666665,
+    "structure": 4.5,
+    "cleanliness": 3.6666666666666665,
+    "scores": [
+     3,
+     2.5,
+     3
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-chroma-d16-cfl-mix",
+  "label": "16 digits + chroma-from-luma",
+  "family": "one",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 8.06,
+   "ssim": 0.437,
+   "bytes": 20.0,
+   "br11": 10.2,
+   "gz9": 13.6,
+   "raw": 21.0
+  },
+  "cssBrotli": 1321,
+  "cssRaw": 6096,
+  "holdout": {
+   "dE": 10.45,
+   "ssim": 0.381,
+   "bytes": 19.9
+  },
+  "cost": {
+   "recalc2": 1156.75,
+   "raster2": 4.755
+  },
+  "judged": {}
+ },
+ {
+  "id": "lab-chroma-d16-cfl-w12",
+  "label": "16 digits + chroma-from-luma, chroma-weighted",
+  "family": "one",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 8.13,
+   "ssim": 0.431,
+   "bytes": 20.0,
+   "br11": 10.4,
+   "gz9": 13.5,
+   "raw": 21.0
+  },
+  "cssBrotli": 1307,
+  "cssRaw": 6355,
+  "holdout": {
+   "dE": 10.64,
+   "ssim": 0.361,
+   "bytes": 20.0
+  },
+  "cost": {},
+  "judged": {
+   "round2-opus-small": {
+    "score": 3.25,
+    "colour": 3.25,
+    "structure": 4.0,
+    "cleanliness": 4.25,
+    "scores": [
+     2.5,
+     4
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-colour-d16-w24",
+  "label": "16 digits, colour-first allocation",
+  "family": "one",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 8.58,
+   "ssim": 0.379,
+   "bytes": 20.0,
+   "br11": 10.4,
+   "gz9": 13.7,
+   "raw": 21.0
+  },
+  "cssBrotli": 1280,
+  "cssRaw": 6118,
+  "holdout": {
+   "dE": 11.2,
+   "ssim": 0.307,
+   "bytes": 20.0
+  },
+  "cost": {},
+  "judged": {
+   "round2-opus-small": {
+    "score": 3.5,
+    "colour": 3.75,
+    "structure": 3.75,
+    "cleanliness": 4.25,
+    "scores": [
+     3.5,
+     3.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-tchigh-s103-n10x7",
+  "label": "2 numbers, 103 bits (filter)",
+  "family": "multi",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 6.85,
+   "ssim": 0.585,
+   "bytes": 35.9,
+   "br11": 18.1,
+   "gz9": 25.3,
+   "raw": 36.9
+  },
+  "cssBrotli": 2094,
+  "cssRaw": 9224,
+  "holdout": {
+   "dE": 8.79,
+   "ssim": 0.531,
+   "bytes": 35.9,
+   "br11": 17.9,
+   "gz9": 25.6,
+   "raw": 36.9
+  },
+  "cost": {
+   "recalc": 1614.0,
+   "main4x": 1.74,
+   "memKB": 120.2
+  },
+  "judged": {
+   "round1-first-high": {
+    "score": 4.5,
+    "colour": 3.75,
+    "structure": 4.75,
+    "cleanliness": 7.75,
+    "scores": [
+     4.8,
+     4.2
+    ]
+   },
+   "round1-opus-high": {
+    "score": 3.0,
+    "colour": 3.0,
+    "structure": 4.25,
+    "cleanliness": 7.25,
+    "scores": [
+     2.5,
+     3.5
+    ]
+   },
+   "round2-opus-small": {
+    "score": 4.75,
+    "colour": 3.75,
+    "structure": 6.75,
+    "cleanliness": 4.5,
+    "scores": [
+     4.5,
+     5
+    ]
+   },
+   "round3-opus-all": {
+    "score": 4.266666666666667,
+    "colour": 3.8333333333333335,
+    "structure": 6.0,
+    "cleanliness": 5.0,
+    "scores": [
+     4.5,
+     3.5,
+     4.8
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-tchigh-s149-n12x8",
+  "label": "3 numbers, 149 bits (filter)",
+  "family": "multi",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 6.28,
+   "ssim": 0.647,
+   "bytes": 51.0,
+   "br11": 25.0,
+   "gz9": 35.8,
+   "raw": 52.0
+  },
+  "cssBrotli": 2719,
+  "cssRaw": 12920,
+  "holdout": {
+   "dE": 8.03,
+   "ssim": 0.606,
+   "bytes": 50.9,
+   "br11": 25.0,
+   "gz9": 35.9,
+   "raw": 51.9
+  },
+  "cost": {
+   "recalc": 2694.0,
+   "main4x": 2.68,
+   "memKB": 166.3
+  },
+  "judged": {
+   "round1-first-high": {
+    "score": 4.7,
+    "colour": 3.75,
+    "structure": 5.5,
+    "cleanliness": 7.25,
+    "scores": [
+     5,
+     4.4
+    ]
+   },
+   "round1-opus-high": {
+    "score": 4.0,
+    "colour": 3.5,
+    "structure": 5.75,
+    "cleanliness": 7.0,
+    "scores": [
+     3.5,
+     4.5
+    ]
+   },
+   "round2-opus-large": {
+    "score": 4.0,
+    "colour": 3.25,
+    "structure": 6.5,
+    "cleanliness": 6.75,
+    "scores": [
+     4,
+     4
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-tchigh-s149-n12x8-blobs",
+  "label": "3 numbers, 149 bits (gradients)",
+  "family": "multi",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 6.29,
+   "ssim": 0.648,
+   "bytes": 51.0,
+   "br11": 25.2,
+   "gz9": 35.9,
+   "raw": 52.0
+  },
+  "cssBrotli": 2644,
+  "cssRaw": 13166,
+  "holdout": {
+   "dE": 8.1,
+   "ssim": 0.599,
+   "bytes": 50.9,
+   "br11": 24.6,
+   "gz9": 36.0,
+   "raw": 51.9
+  },
+  "cost": {
+   "recalc": 4345.0,
+   "main4x": 3.74,
+   "memKB": 109.5
+  },
+  "judged": {
+   "round1-first-high": {
+    "score": 4.2,
+    "colour": 3.75,
+    "structure": 5.5,
+    "cleanliness": 5.25,
+    "scores": [
+     4.5,
+     3.9
+    ]
+   },
+   "round1-opus-high": {
+    "score": 3.25,
+    "colour": 3.5,
+    "structure": 5.5,
+    "cleanliness": 4.5,
+    "scores": [
+     2.5,
+     4
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-tchigh-f199-n12x8",
+  "label": "4 numbers, 199 bits (filter)",
+  "family": "multi",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 5.91,
+   "ssim": 0.692,
+   "bytes": 71.8,
+   "br11": 32.4,
+   "gz9": 46.8,
+   "raw": 72.8
+  },
+  "cssBrotli": 3140,
+  "cssRaw": 15573,
+  "holdout": {
+   "dE": 7.56,
+   "ssim": 0.66,
+   "bytes": 71.9,
+   "br11": 32.0,
+   "gz9": 46.0,
+   "raw": 72.9
+  },
+  "cost": {},
+  "judged": {
+   "round1-first-high": {
+    "score": 4.8,
+    "colour": 4.0,
+    "structure": 6.5,
+    "cleanliness": 6.0,
+    "scores": [
+     5,
+     4.6
+    ]
+   },
+   "round1-opus-high": {
+    "score": 3.75,
+    "colour": 3.5,
+    "structure": 6.0,
+    "cleanliness": 6.25,
+    "scores": [
+     3,
+     4.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-tchigh-f265-n12x8",
+  "label": "5 numbers, 265 bits (filter)",
+  "family": "multi",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 5.6,
+   "ssim": 0.731,
+   "bytes": 92.7,
+   "br11": 41.3,
+   "gz9": 59.5,
+   "raw": 93.7
+  },
+  "cssBrotli": 3502,
+  "cssRaw": 18039,
+  "holdout": {
+   "dE": 7.18,
+   "ssim": 0.69,
+   "bytes": 92.7,
+   "br11": 40.9,
+   "gz9": 58.8,
+   "raw": 93.7
+  },
+  "cost": {
+   "recalc": 3488.0,
+   "main4x": 3.51,
+   "memKB": 150.7
+  },
+  "judged": {
+   "round1-first-high": {
+    "score": 4.85,
+    "colour": 4.5,
+    "structure": 6.75,
+    "cleanliness": 5.25,
+    "scores": [
+     4.8,
+     4.9
+    ]
+   },
+   "round1-opus-high": {
+    "score": 4.25,
+    "colour": 4.0,
+    "structure": 6.75,
+    "cleanliness": 5.75,
+    "scores": [
+     3.5,
+     5
+    ]
+   },
+   "round2-opus-large": {
+    "score": 5.25,
+    "colour": 4.75,
+    "structure": 7.5,
+    "cleanliness": 5.5,
+    "scores": [
+     5.5,
+     5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-tchigh-pcm170-n10x7-q4",
+  "label": "Plain node grid, 170 bits (filter)",
+  "family": "multi",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 6.56,
+   "ssim": 0.654,
+   "bytes": 63.6,
+   "br11": 28.8,
+   "gz9": 40.6,
+   "raw": 64.6
+  },
+  "cssBrotli": 914,
+  "cssRaw": 3432,
+  "holdout": {
+   "dE": 8.14,
+   "ssim": 0.626,
+   "bytes": 63.4,
+   "br11": 28.4,
+   "gz9": 40.6,
+   "raw": 64.4
+  },
+  "cost": {
+   "recalc": 922.0,
+   "main4x": 0.95,
+   "memKB": 105.9
+  },
+  "judged": {
+   "round1-first-high": {
+    "score": 3.7,
+    "colour": 3.75,
+    "structure": 6.0,
+    "cleanliness": 3.75,
+    "scores": [
+     4,
+     3.4
+    ]
+   },
+   "round1-opus-high": {
+    "score": 3.5,
+    "colour": 3.5,
+    "structure": 6.25,
+    "cleanliness": 5.0,
+    "scores": [
+     3,
+     4
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-colour-s96-n6x5-blobs",
+  "label": "96 bits, colour-first (gradients)",
+  "family": "colour",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 7.76,
+   "ssim": 0.437,
+   "bytes": 34.0,
+   "br11": 17.2,
+   "gz9": 23.8,
+   "raw": 35.0
+  },
+  "cssBrotli": 1606,
+  "cssRaw": 7321,
+  "holdout": {
+   "dE": 10.21,
+   "ssim": 0.368,
+   "bytes": 33.9
+  },
+  "cost": {},
+  "judged": {
+   "round3-opus-all": {
+    "score": 5.266666666666667,
+    "colour": 5.333333333333333,
+    "structure": 5.833333333333333,
+    "cleanliness": 7.333333333333333,
+    "scores": [
+     5,
+     5,
+     5.8
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-chromahi-s103-n10x7-p4x3-w16",
+  "label": "103 bits, colour-first (filter)",
+  "family": "colour",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 7.18,
+   "ssim": 0.512,
+   "bytes": 36.0,
+   "br11": 18.4,
+   "gz9": 25.0,
+   "raw": 37.0
+  },
+  "cssBrotli": 2146,
+  "cssRaw": 9734,
+  "holdout": {
+   "dE": 9.31,
+   "ssim": 0.458,
+   "bytes": 35.9
+  },
+  "cost": {},
+  "judged": {
+   "round2-opus-small": {
+    "score": 6.0,
+    "colour": 6.5,
+    "structure": 6.75,
+    "cleanliness": 5.5,
+    "scores": [
+     5.5,
+     6.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-colour-s103-blobs-w16",
+  "label": "103 bits, colour-first (gradients)",
+  "family": "colour",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 7.35,
+   "ssim": 0.492,
+   "bytes": 36.0,
+   "br11": 18.2,
+   "gz9": 24.9,
+   "raw": 37.0
+  },
+  "cssBrotli": 1884,
+  "cssRaw": 8729,
+  "holdout": {
+   "dE": 9.63,
+   "ssim": 0.43,
+   "bytes": 35.9
+  },
+  "cost": {
+   "recalc2": 2203.25,
+   "raster2": 5.7875
+  },
+  "judged": {
+   "round2-opus-small": {
+    "score": 6.0,
+    "colour": 6.25,
+    "structure": 7.0,
+    "cleanliness": 5.25,
+    "scores": [
+     5.5,
+     6.5
+    ]
+   },
+   "round3-opus-all": {
+    "score": 6.166666666666667,
+    "colour": 6.0,
+    "structure": 7.0,
+    "cleanliness": 6.666666666666667,
+    "scores": [
+     6,
+     6,
+     6.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-colour-s129-blobs",
+  "label": "129 bits, colour-first (gradients)",
+  "family": "colour",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 7.11,
+   "ssim": 0.518,
+   "bytes": 45,
+   "br11": 22.7,
+   "gz9": 31.4,
+   "raw": 46
+  },
+  "cssBrotli": 2145,
+  "cssRaw": 10491,
+  "holdout": {
+   "dE": 9.3,
+   "ssim": 0.456,
+   "bytes": 44.9
+  },
+  "cost": {},
+  "judged": {
+   "round3-opus-all": {
+    "score": 6.766666666666667,
+    "colour": 6.666666666666667,
+    "structure": 7.166666666666667,
+    "cleanliness": 7.833333333333333,
+    "scores": [
+     6.5,
+     7,
+     6.8
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-chromahi-s149-n12x8-p4x3-w16",
+  "label": "149 bits, colour-first (filter)",
+  "family": "colour",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 6.47,
+   "ssim": 0.597,
+   "bytes": 51.0,
+   "br11": 24.7,
+   "gz9": 35.8,
+   "raw": 52.0
+  },
+  "cssBrotli": 2741,
+  "cssRaw": 13276,
+  "holdout": {
+   "dE": 8.4,
+   "ssim": 0.547,
+   "bytes": 50.9
+  },
+  "cost": {
+   "recalc2": 3219.5,
+   "raster2": 4.414999999999999
+  },
+  "judged": {
+   "round2-opus-large": {
+    "score": 5.25,
+    "colour": 5.75,
+    "structure": 5.75,
+    "cleanliness": 6.5,
+    "scores": [
+     5.5,
+     5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-colour-s149-blobs-w16",
+  "label": "149 bits, colour-first (gradients)",
+  "family": "colour",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 6.64,
+   "ssim": 0.585,
+   "bytes": 51.0,
+   "br11": 25.1,
+   "gz9": 36.1,
+   "raw": 52.0
+  },
+  "cssBrotli": 2513,
+  "cssRaw": 12398,
+  "holdout": {
+   "dE": 8.63,
+   "ssim": 0.523,
+   "bytes": 50.9
+  },
+  "cost": {
+   "recalc2": 3049.25,
+   "raster2": 5.3625
+  },
+  "judged": {
+   "round2-opus-large": {
+    "score": 5.5,
+    "colour": 6.0,
+    "structure": 5.75,
+    "cleanliness": 6.75,
+    "scores": [
+     6,
+     5
+    ]
+   },
+   "round3-opus-all": {
+    "score": 7.166666666666667,
+    "colour": 6.833333333333333,
+    "structure": 8.166666666666666,
+    "cleanliness": 6.666666666666667,
+    "scores": [
+     7,
+     7.5,
+     7
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-colour-s149-blobs-w40",
+  "label": "149 bits, strongly colour-first (gradients)",
+  "family": "colour",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 7.01,
+   "ssim": 0.518,
+   "bytes": 51,
+   "br11": 25.0,
+   "gz9": 35.9,
+   "raw": 52
+  },
+  "cssBrotli": 2484,
+  "cssRaw": 12452,
+  "holdout": {
+   "dE": 9.15,
+   "ssim": 0.461,
+   "bytes": 50.9
+  },
+  "cost": {},
+  "judged": {
+   "round2-opus-large": {
+    "score": 4.5,
+    "colour": 6.75,
+    "structure": 3.75,
+    "cleanliness": 8.0,
+    "scores": [
+     4.5,
+     4.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-colour-s149-cells-w40",
+  "label": "149 bits, strongly colour-first (filter)",
+  "family": "colour",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 6.95,
+   "ssim": 0.523,
+   "bytes": 51,
+   "br11": 24.8,
+   "gz9": 36.0,
+   "raw": 52
+  },
+  "cssBrotli": 2600,
+  "cssRaw": 12675,
+  "holdout": {
+   "dE": 9.04,
+   "ssim": 0.465,
+   "bytes": 50.9
+  },
+  "cost": {},
+  "judged": {
+   "round2-opus-large": {
+    "score": 4.25,
+    "colour": 6.0,
+    "structure": 3.75,
+    "cleanliness": 8.0,
+    "scores": [
+     4.5,
+     4
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-colour-f199-blobs",
+  "label": "199 bits, colour-first (gradients)",
+  "family": "colour",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 6.41,
+   "ssim": 0.593,
+   "bytes": 71.8,
+   "br11": 32.3,
+   "gz9": 46.8,
+   "raw": 72.8
+  },
+  "cssBrotli": 2983,
+  "cssRaw": 15823,
+  "holdout": {
+   "dE": 8.41,
+   "ssim": 0.536,
+   "bytes": 71.8
+  },
+  "cost": {},
+  "judged": {
+   "round3-opus-all": {
+    "score": 7.666666666666667,
+    "colour": 7.833333333333333,
+    "structure": 8.166666666666666,
+    "cleanliness": 7.333333333333333,
+    "scores": [
+     7.5,
+     8,
+     7.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-colour-f265-blobs-w24",
+  "label": "265 bits, colour-first (gradients)",
+  "family": "colour",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 6.03,
+   "ssim": 0.633,
+   "bytes": 92.8,
+   "br11": 41.3,
+   "gz9": 59.6,
+   "raw": 93.8
+  },
+  "cssBrotli": 3453,
+  "cssRaw": 18475,
+  "holdout": {
+   "dE": 7.95,
+   "ssim": 0.578,
+   "bytes": 92.8
+  },
+  "cost": {},
+  "judged": {
+   "round3-opus-all": {
+    "score": 8.433333333333334,
+    "colour": 8.833333333333334,
+    "structure": 8.666666666666666,
+    "cleanliness": 7.666666666666667,
+    "scores": [
+     8.5,
+     8.5,
+     8.3
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-chromahi-f265-n12x8-p4x3-w16",
+  "label": "265 bits, colour-first (filter)",
+  "family": "colour",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 5.61,
+   "ssim": 0.698,
+   "bytes": 92.8,
+   "br11": 41.9,
+   "gz9": 59.9,
+   "raw": 93.8
+  },
+  "cssBrotli": 3733,
+  "cssRaw": 19240,
+  "holdout": {
+   "dE": 7.24,
+   "ssim": 0.661,
+   "bytes": 92.9
+  },
+  "cost": {},
+  "judged": {
+   "round2-opus-large": {
+    "score": 6.0,
+    "colour": 5.5,
+    "structure": 7.5,
+    "cleanliness": 7.0,
+    "scores": [
+     6.5,
+     5.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-chromahi-f265-n12x8-p5x4-w24",
+  "label": "265 bits, strongly colour-first (filter)",
+  "family": "colour",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 5.74,
+   "ssim": 0.669,
+   "bytes": 92.8,
+   "br11": 41.8,
+   "gz9": 60,
+   "raw": 93.8
+  },
+  "cssBrotli": 3776,
+  "cssRaw": 19885,
+  "holdout": {
+   "dE": 7.46,
+   "ssim": 0.633,
+   "bytes": 92.7
+  },
+  "cost": {},
+  "judged": {
+   "round2-opus-large": {
+    "score": 7.75,
+    "colour": 8.0,
+    "structure": 7.75,
+    "cleanliness": 7.75,
+    "scores": [
+     8,
+     7.5
+    ]
+   },
+   "round3-opus-all": {
+    "score": 7.7,
+    "colour": 8.166666666666666,
+    "structure": 8.666666666666666,
+    "cleanliness": 6.5,
+    "scores": [
+     8,
+     7.5,
+     7.6
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-carriers-blob4x3",
+  "label": "4x3 colour grid, 12-bit colours",
+  "family": "grid",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 8.62,
+   "ssim": 0.368,
+   "bytes": 53.3,
+   "br11": 26,
+   "gz9": 37.2,
+   "raw": 54.3
+  },
+  "cssBrotli": 363,
+  "cssRaw": 1289,
+  "holdout": {
+   "dE": 11.41,
+   "ssim": 0.288,
+   "bytes": 53.1,
+   "br11": 25.7,
+   "gz9": 36.7,
+   "raw": 54.1
+  },
+  "cost": {
+   "recalc2": 837.5,
+   "raster2": 6.6775
+  },
+  "judged": {
+   "round2-opus-small": {
+    "score": 6.5,
+    "colour": 7.25,
+    "structure": 6.25,
+    "cleanliness": 7.5,
+    "scores": [
+     7,
+     6
+    ]
+   },
+   "round3-opus-all": {
+    "score": 4.666666666666667,
+    "colour": 6.333333333333333,
+    "structure": 3.8333333333333335,
+    "cleanliness": 6.833333333333333,
+    "scores": [
+     4.5,
+     5.5,
+     4
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-newcss-fngrid-4x3",
+  "label": "4x3 colour grid, 10-bit colours",
+  "family": "grid",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 9.28,
+   "ssim": 0.35,
+   "bytes": 53.1,
+   "br11": 23.7,
+   "gz9": 32.2,
+   "raw": 54.1
+  },
+  "cssBrotli": 244,
+  "cssRaw": 757,
+  "holdout": {
+   "dE": 11.97,
+   "ssim": 0.272,
+   "bytes": 53.0
+  },
+  "cost": {
+   "recalc2": 639.25,
+   "raster2": 5.535
+  },
+  "judged": {
+   "round2-opus-small": {
+    "score": 3.25,
+    "colour": 2.25,
+    "structure": 5.0,
+    "cleanliness": 5.0,
+    "scores": [
+     3.5,
+     3
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-newcss-fngrid-6x4",
+  "label": "6x4 colour grid, 10-bit colours",
+  "family": "grid",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 7.97,
+   "ssim": 0.483,
+   "bytes": 99.4,
+   "br11": 43.3,
+   "gz9": 58.0,
+   "raw": 100.4
+  },
+  "cssBrotli": 264,
+  "cssRaw": 1045,
+  "holdout": {
+   "dE": 10.31,
+   "ssim": 0.422,
+   "bytes": 99.4
+  },
+  "cost": {
+   "recalc2": 739.5,
+   "raster2": 9.4775
+  },
+  "judged": {
+   "round2-opus-large": {
+    "score": 1.5,
+    "colour": 1.0,
+    "structure": 3.0,
+    "cleanliness": 4.0,
+    "scores": [
+     1.5,
+     1.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-priorart-lumagrid-4x3-attr",
+  "label": "Luma grid 4x3 + one colour",
+  "family": "lumagrid",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 9.13,
+   "ssim": 0.34,
+   "bytes": 18.5,
+   "br11": 9.7,
+   "gz9": 12.4,
+   "raw": 19.5
+  },
+  "cssBrotli": 473,
+  "cssRaw": 3029,
+  "holdout": {
+   "dE": 11.68,
+   "ssim": 0.265,
+   "bytes": 18.5,
+   "br11": 9.7,
+   "gz9": 12.7,
+   "raw": 19.5
+  },
+  "cost": {
+   "recalc": 318.0,
+   "main4x": 0.35,
+   "memKB": 34.0
+  },
+  "judged": {
+   "round1-first-low": {
+    "score": 3.65,
+    "colour": 3.25,
+    "structure": 4.0,
+    "cleanliness": 5.0,
+    "scores": [
+     3.8,
+     3.5
+    ]
+   },
+   "round1-opus-low": {
+    "score": 3.5,
+    "colour": 3.25,
+    "structure": 3.75,
+    "cleanliness": 4.5,
+    "scores": [
+     4,
+     3
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-priorart-lumagrid-5x4-51b",
+  "label": "Luma grid 5x4 + one colour",
+  "family": "lumagrid",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 8.93,
+   "ssim": 0.406,
+   "bytes": 27.4,
+   "br11": 10.1,
+   "gz9": 13.4,
+   "raw": 28.4
+  },
+  "cssBrotli": 545,
+  "cssRaw": 4611,
+  "holdout": {
+   "dE": 11.09,
+   "ssim": 0.347,
+   "bytes": 27.4
+  },
+  "cost": {},
+  "judged": {
+   "round1-first-high": {
+    "score": 2.25,
+    "colour": 3.0,
+    "structure": 2.25,
+    "cleanliness": 6.0,
+    "scores": [
+     2.5,
+     2
+    ]
+   },
+   "round1-opus-high": {
+    "score": 1.75,
+    "colour": 2.25,
+    "structure": 2.25,
+    "cleanliness": 7.5,
+    "scores": [
+     1.5,
+     2
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-priorart-lumagrid-6x4-84b",
+  "label": "Luma grid 6x4 + one colour",
+  "family": "lumagrid",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 7.99,
+   "ssim": 0.457,
+   "bytes": 42.8,
+   "br11": 16.5,
+   "gz9": 22.2,
+   "raw": 43.8
+  },
+  "cssBrotli": 610,
+  "cssRaw": 5573,
+  "holdout": {
+   "dE": 10.25,
+   "ssim": 0.397,
+   "bytes": 42.3,
+   "br11": 16.4,
+   "gz9": 22.2,
+   "raw": 43.3
+  },
+  "cost": {},
+  "judged": {
+   "round1-first-high": {
+    "score": 1.75,
+    "colour": 2.0,
+    "structure": 2.25,
+    "cleanliness": 6.0,
+    "scores": [
+     2,
+     1.5
+    ]
+   },
+   "round1-opus-high": {
+    "score": 1.5,
+    "colour": 2.0,
+    "structure": 1.75,
+    "cleanliness": 7.5,
+    "scores": [
+     1.5,
+     1.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-priorart-lumagrid-8x6-180b",
+  "label": "Luma grid 8x6 + 2x2 colour",
+  "family": "lumagrid",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 6.48,
+   "ssim": 0.618,
+   "bytes": 82,
+   "br11": 32.9,
+   "gz9": 44.7,
+   "raw": 83
+  },
+  "cssBrotli": 2524,
+  "cssRaw": 42391,
+  "holdout": {
+   "dE": 8.39,
+   "ssim": 0.565,
+   "bytes": 81.6,
+   "br11": 32.5,
+   "gz9": 44.4,
+   "raw": 82.6
+  },
+  "cost": {
+   "recalc": 4647.0,
+   "main4x": 4.96,
+   "memKB": 162.8
+  },
+  "judged": {
+   "round1-first-high": {
+    "score": 4.8,
+    "colour": 4.5,
+    "structure": 5.5,
+    "cleanliness": 6.25,
+    "scores": [
+     4.5,
+     5.1
+    ]
+   },
+   "round1-opus-high": {
+    "score": 4.5,
+    "colour": 4.75,
+    "structure": 6.25,
+    "cleanliness": 6.75,
+    "scores": [
+     4,
+     5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-priorart-lumagrid-12x8-227b",
+  "label": "Luma grid 12x8 + 2x2 colour",
+  "family": "lumagrid",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 6.31,
+   "ssim": 0.684,
+   "bytes": 100.7,
+   "br11": 40.1,
+   "gz9": 54.7,
+   "raw": 101.7
+  },
+  "cssBrotli": 4381,
+  "cssRaw": 83822,
+  "holdout": {
+   "dE": 7.72,
+   "ssim": 0.668,
+   "bytes": 100.5,
+   "br11": 39.3,
+   "gz9": 54.6,
+   "raw": 101.5
+  },
+  "cost": {},
+  "judged": {
+   "round1-first-high": {
+    "score": 3.25,
+    "colour": 4.0,
+    "structure": 6.5,
+    "cleanliness": 2.25,
+    "scores": [
+     3.5,
+     3
+    ]
+   },
+   "round1-opus-high": {
+    "score": 2.5,
+    "colour": 3.5,
+    "structure": 5.0,
+    "cleanliness": 2.25,
+    "scores": [
+     2,
+     3
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-font2-n6",
+  "label": "Font decoder, 6 characters",
+  "family": "font",
+  "needs": "wrapper",
+  "corpus": {
+   "dE": 9.29,
+   "ssim": 0.344,
+   "bytes": 9.4,
+   "br11": 7.0,
+   "gz9": 8.1,
+   "raw": 10.4
+  },
+  "cssBrotli": 1923,
+  "cssRaw": 3895,
+  "holdout": {
+   "dE": 11.6,
+   "ssim": 0.28,
+   "bytes": 10.6,
+   "br11": 8.4,
+   "gz9": 9.4,
+   "raw": 11.6
+  },
+  "cost": {},
+  "judged": {
+   "round1-first-low": {
+    "score": 5.4,
+    "colour": 4.75,
+    "structure": 6.25,
+    "cleanliness": 7.25,
+    "scores": [
+     5.3,
+     5.5
+    ]
+   },
+   "round1-opus-low": {
+    "score": 6.0,
+    "colour": 6.25,
+    "structure": 5.5,
+    "cleanliness": 6.0,
+    "scores": [
+     6.5,
+     5.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-font2-n12",
+  "label": "Font decoder, 12 characters",
+  "family": "font",
+  "needs": "wrapper",
+  "corpus": {
+   "dE": 8.19,
+   "ssim": 0.438,
+   "bytes": 13.8,
+   "br11": 11.0,
+   "gz9": 12.9,
+   "raw": 14.8
+  },
+  "cssBrotli": 1923,
+  "cssRaw": 3895,
+  "holdout": {
+   "dE": 10.22,
+   "ssim": 0.396,
+   "bytes": 15.2,
+   "br11": 13.4,
+   "gz9": 14.2,
+   "raw": 16.2
+  },
+  "cost": {},
+  "judged": {
+   "round1-first-low": {
+    "score": 6.15,
+    "colour": 5.5,
+    "structure": 7.75,
+    "cleanliness": 6.25,
+    "scores": [
+     6.3,
+     6
+    ]
+   },
+   "round1-opus-low": {
+    "score": 8.0,
+    "colour": 8.5,
+    "structure": 8.0,
+    "cleanliness": 7.75,
+    "scores": [
+     8,
+     8
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-font2-n14",
+  "label": "Font decoder, about 18 characters",
+  "family": "font",
+  "needs": "wrapper",
+  "corpus": {
+   "dE": 7.46,
+   "ssim": 0.522,
+   "bytes": 19.1,
+   "br11": 15.8,
+   "gz9": 18,
+   "raw": 20.1
+  },
+  "cssBrotli": 1923,
+  "cssRaw": 3895,
+  "holdout": {
+   "dE": 9.4,
+   "ssim": 0.479,
+   "bytes": 20.5,
+   "br11": 18.0,
+   "gz9": 19.1,
+   "raw": 21.5
+  },
+  "cost": {
+   "recalc2": 7.75,
+   "raster2": 6.67
+  },
+  "judged": {
+   "round1-first-low": {
+    "score": 7.0,
+    "colour": 7.0,
+    "structure": 8.25,
+    "cleanliness": 6.0,
+    "scores": [
+     7.5,
+     6.5
+    ]
+   },
+   "round1-opus-low": {
+    "score": 8.25,
+    "colour": 8.75,
+    "structure": 8.5,
+    "cleanliness": 7.0,
+    "scores": [
+     8.5,
+     8
+    ]
+   },
+   "round2-opus-small": {
+    "score": 6.75,
+    "colour": 7.0,
+    "structure": 7.25,
+    "cleanliness": 8.0,
+    "scores": [
+     6.5,
+     7
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-font2-n24",
+  "label": "Font decoder, 24 characters",
+  "family": "font",
+  "needs": "wrapper",
+  "corpus": {
+   "dE": 6.65,
+   "ssim": 0.614,
+   "bytes": 28.1,
+   "br11": 23.7,
+   "gz9": 26.0,
+   "raw": 29.1
+  },
+  "cssBrotli": 1923,
+  "cssRaw": 3895,
+  "holdout": {
+   "dE": 8.47,
+   "ssim": 0.565,
+   "bytes": 29.1,
+   "br11": 24.8,
+   "gz9": 27.0,
+   "raw": 30.1
+  },
+  "cost": {
+   "recalc": 8.0,
+   "main4x": 0.14,
+   "memKB": 41.5
+  },
+  "judged": {
+   "round1-first-high": {
+    "score": 5.9,
+    "colour": 6.25,
+    "structure": 6.25,
+    "cleanliness": 6.75,
+    "scores": [
+     6,
+     5.8
+    ]
+   },
+   "round1-opus-high": {
+    "score": 7.25,
+    "colour": 7.75,
+    "structure": 7.0,
+    "cleanliness": 7.75,
+    "scores": [
+     7,
+     7.5
+    ]
+   },
+   "round2-opus-small": {
+    "score": 8.0,
+    "colour": 8.5,
+    "structure": 8.75,
+    "cleanliness": 6.25,
+    "scores": [
+     8,
+     8
+    ]
+   },
+   "round3-opus-all": {
+    "score": 3.8333333333333335,
+    "colour": 4.333333333333333,
+    "structure": 5.833333333333333,
+    "cleanliness": 2.3333333333333335,
+    "scores": [
+     4.5,
+     3.5,
+     3.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-font2-n48",
+  "label": "Font decoder, 48 characters",
+  "family": "font",
+  "needs": "wrapper",
+  "corpus": {
+   "dE": 5.5,
+   "ssim": 0.749,
+   "bytes": 55.7,
+   "br11": 46.0,
+   "gz9": 50.0,
+   "raw": 56.7
+  },
+  "cssBrotli": 1923,
+  "cssRaw": 3895,
+  "holdout": {
+   "dE": 6.8,
+   "ssim": 0.721,
+   "bytes": 57.6,
+   "br11": 47.4,
+   "gz9": 51.3,
+   "raw": 58.6
+  },
+  "cost": {},
+  "judged": {
+   "round1-first-high": {
+    "score": 5.3,
+    "colour": 6.75,
+    "structure": 7.0,
+    "cleanliness": 4.25,
+    "scores": [
+     5.5,
+     5.1
+    ]
+   },
+   "round1-opus-high": {
+    "score": 6.5,
+    "colour": 8.25,
+    "structure": 7.75,
+    "cleanliness": 4.75,
+    "scores": [
+     6,
+     7
+    ]
+   },
+   "round2-opus-large": {
+    "score": 6.0,
+    "colour": 7.75,
+    "structure": 7.75,
+    "cleanliness": 3.75,
+    "scores": [
+     6.5,
+     5.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-font2-n96",
+  "label": "Font decoder, 96 characters",
+  "family": "font",
+  "needs": "wrapper",
+  "corpus": {
+   "dE": 4.49,
+   "ssim": 0.852,
+   "bytes": 105.8,
+   "br11": 82.6,
+   "gz9": 89.6,
+   "raw": 106.8
+  },
+  "cssBrotli": 1923,
+  "cssRaw": 3895,
+  "holdout": {
+   "dE": 5.49,
+   "ssim": 0.824,
+   "bytes": 106.9,
+   "br11": 84.1,
+   "gz9": 89.7,
+   "raw": 107.9
+  },
+  "cost": {
+   "recalc": 7.0,
+   "main4x": 0.16,
+   "memKB": 40.2
+  },
+  "judged": {
+   "round1-first-high": {
+    "score": 4.65,
+    "colour": 6.5,
+    "structure": 7.25,
+    "cleanliness": 3.0,
+    "scores": [
+     4.5,
+     4.8
+    ]
+   },
+   "round1-opus-high": {
+    "score": 5.75,
+    "colour": 8.25,
+    "structure": 7.5,
+    "cleanliness": 3.75,
+    "scores": [
+     5,
+     6.5
+    ]
+   },
+   "round2-opus-large": {
+    "score": 4.25,
+    "colour": 6.75,
+    "structure": 7.5,
+    "cleanliness": 1.5,
+    "scores": [
+     5,
+     3.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "lab-priorart-ref-datauri-webp-16",
+  "label": "16 px WebP data URI (reference)",
+  "family": "ref",
+  "needs": "bare img",
+  "corpus": {
+   "dE": 5.07,
+   "ssim": 0.767,
+   "bytes": 197.1,
+   "br11": 79.1,
+   "gz9": 86.8,
+   "raw": 198.1
+  },
+  "holdout": {
+   "dE": 6.23,
+   "ssim": 0.762,
+   "bytes": 210.0,
+   "br11": 90.0,
+   "gz9": 98.6,
+   "raw": 211.0
+  },
+  "cost": {
+   "recalc": 44.0,
+   "main4x": 0.03,
+   "memKB": 1.4
+  },
+  "judged": {
+   "round1-first-high": {
+    "score": 6.6,
+    "colour": 7.0,
+    "structure": 8.25,
+    "cleanliness": 5.25,
+    "scores": [
+     6.5,
+     6.7
+    ]
+   },
+   "round1-opus-high": {
+    "score": 8.0,
+    "colour": 9.0,
+    "structure": 9.0,
+    "cleanliness": 6.25,
+    "scores": [
+     8,
+     8
+    ]
+   },
+   "round2-opus-large": {
+    "score": 7.25,
+    "colour": 7.5,
+    "structure": 8.75,
+    "cleanliness": 5.5,
+    "scores": [
+     7.5,
+     7
+    ]
+   }
+  }
+ },
+ {
+  "id": "oracle-grid-4x3",
+  "label": "Unquantised 4x3 colour grid (not CSS)",
+  "family": "oracle",
+  "needs": "-",
+  "corpus": {
+   "dE": 8.42,
+   "ssim": 0.358,
+   "bytes": 0
+  },
+  "holdout": {
+   "dE": 11.45,
+   "ssim": 0.255,
+   "bytes": 0
+  },
+  "cost": {},
+  "judged": {
+   "round1-first-low": {
+    "score": 7.15,
+    "colour": 8.0,
+    "structure": 6.25,
+    "cleanliness": 6.75,
+    "scores": [
+     6.8,
+     7.5
+    ]
+   },
+   "round1-opus-low": {
+    "score": 6.5,
+    "colour": 7.25,
+    "structure": 6.0,
+    "cleanliness": 5.25,
+    "scores": [
+     6.5,
+     6.5
+    ]
+   },
+   "round2-opus-small": {
+    "score": 5.5,
+    "colour": 6.25,
+    "structure": 4.5,
+    "cleanliness": 8.5,
+    "scores": [
+     6,
+     5
+    ]
+   },
+   "round3-opus-all": {
+    "score": 4.166666666666667,
+    "colour": 6.166666666666667,
+    "structure": 2.8333333333333335,
+    "cleanliness": 7.5,
+    "scores": [
+     3.5,
+     4.5,
+     4.5
+    ]
+   }
+  }
+ },
+ {
+  "id": "oracle-grid-8x6",
+  "label": "Unquantised 8x6 colour grid (not CSS)",
+  "family": "oracle",
+  "needs": "-",
+  "corpus": {
+   "dE": 5.82,
+   "ssim": 0.62,
+   "bytes": 0
+  },
+  "holdout": {
+   "dE": 7.89,
+   "ssim": 0.572,
+   "bytes": 0
+  },
+  "cost": {},
+  "judged": {
+   "round1-first-high": {
+    "score": 8.25,
+    "colour": 8.75,
+    "structure": 6.5,
+    "cleanliness": 8.75,
+    "scores": [
+     8,
+     8.5
+    ]
+   },
+   "round1-opus-high": {
+    "score": 7.5,
+    "colour": 8.5,
+    "structure": 7.0,
+    "cleanliness": 8.5,
+    "scores": [
+     7.5,
+     7.5
+    ]
+   },
+   "round2-opus-large": {
+    "score": 6.75,
+    "colour": 8.5,
+    "structure": 6.25,
+    "cleanliness": 8.0,
+    "scores": [
+     7,
+     6.5
+    ]
+   }
+  }
+ }
+]

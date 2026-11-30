@@ -1,0 +1,231 @@
+<main>
+<header>
+	<p class="eyebrow">lquip · CSS-only image placeholders</p>
+	<h1>Spend the bits on colour</h1>
+	<p class="lede">lquip packs a blurry image placeholder into a 20-bit number and decodes it with CSS alone. This study built and measured more than 330 alternative decoders in Chromium against 98 photographs, had the leaders ranked blind, and checked the claims independently.</p>
+	<p>Three things came out of it. One attribute can carry far more than 20 bits. A few dozen bytes buy a CSS-only placeholder that blind judges put level with a 16-pixel WebP. And the eye rewards bits spent on colour more than bits spent on detail, which the usual error metric does not show.</p>
+</header>
+
+<section aria-label="Key findings">
+	<div class="findings">
+		<div>
+			<span class="figure">{{base.dc}} → {{enc.dc}} <small>dE</small></span>
+			<p><b>A free upgrade.</b> A new encoder for the existing format, with the shipped CSS untouched, searches every payload against a model of the decoder. On held-out photos: {{base.dh}} → {{enc.dh}}.</p>
+		</div>
+		<div>
+			<span class="figure">53 <small>bits per number</small></span>
+			<p><b>A bigger carrier.</b> A decimal number read with <code>attr()</code> is an exact 64-bit float, so <code>l="3646334173652918"</code> holds 2.6 times what <code>--lqip</code> does, and several numbers fit in one attribute.</p>
+		</div>
+		<div>
+			<span class="figure">{{c265.s}} <small>vs</small> {{webp.s}} <small>judged</small></span>
+			<p><b>CSS-only can match a tiny image.</b> Five numbers ({{c265.raw}} bytes, {{c265.wire}} compressed) against a 16 px WebP data URI ({{webp.raw}} bytes, {{webp.wire}} compressed), scored blind out of 10.</p>
+		</div>
+		<div>
+			<span class="figure">+1.1 to +3.1 <small>points</small></span>
+			<p><b>Colour over detail.</b> At the same bytes and with the same renderer, moving bits from luma to chroma raised blind scores from {{l103.s}} to 5.5 at 103 bits and from {{l265.s}} to {{c265f.s}} at 265 bits.</p>
+		</div>
+	</div>
+</section>
+
+<section>
+	<h2>What to use</h2>
+	<p>Every row was rendered in Chromium 158 and scored against the source photo. All but the font decoder work on a bare <code>&lt;img&gt;</code> and leave the loaded image pixel-identical. “Judged” is the blind score from Opus judges on a common 0–10 scale; dE is mean colour error on 50 held-out photos (lower is better); “style work” is style recalculation per image relative to the shipped decoder.</p>
+	{{OPTIONS}}
+	<ul>
+		<li><b>Changing nothing but the encoder</b> is worth doing, but the format itself is the limit: both versions were the lowest-rated placeholders in the study.</li>
+		<li><b>For galleries on a bare <code>&lt;img&gt;</code></b>, the two-number colour-first codec ({{c96.raw}} bytes) is the best trade found: judged {{c96.s}}, about twice the shipped style cost. The plain 4×3 colour grid is close ({{grid.s}}) with a 363-byte stylesheet and little extra cost, at {{grid.raw}} bytes.</li>
+		<li><b>For a few hero images</b>, three to five numbers reach {{c149.s}}–{{c265.s}}, but cost 4–9 times the shipped style work each, so they do not suit pages with hundreds of images.</li>
+		<li><b>With a wrapper element</b>, the font decoder gives the most quality per byte below 30 bytes, with conditions listed further down. Judges split on it: the 24-character tier scored 7–8 in two line-ups and 3.8 in a third, where its blocky patches stood out beside smoother methods.</li>
+		<li><b>One number alone</b> (12–20 bytes) beats the shipped format clearly on error and on blind score, but stays grey-brown on colourful photos.</li>
+	</ul>
+</section>
+
+<section>
+	<h2>Quality against bytes</h2>
+	<p>The two panels plot the same methods. On the left, the judges; on the right, the error metric the methods were tuned on. The metric puts the luma-led codecs (green, yellow) close to the colour-first ones. The judges do not.</p>
+	{{LEGEND}}
+	<div class="charts">
+		<figure>
+			<span class="fig-title" id="c1t">Blind score, higher is better</span>
+			{{CHART_JUDGED}}
+		</figure>
+		<figure>
+			<span class="fig-title" id="c2t">Colour error on held-out photos, lower is better</span>
+			{{CHART_DE}}
+		</figure>
+	</div>
+	<p>Bytes are the marginal cost per image after brotli compression of a realistic gallery page. That matters: the 21 raw bytes of <code>style="--lqip:N"</code> cost 5 on the wire, attribute boilerplate is nearly free, and a long decimal number costs 1.3 to 1.5 times its information content.</p>
+	<p>Scores come from {{N_JUDGES}} blind Opus judges across five line-ups of 11–15 methods and 24 photos each. A score only means something inside its line-up, since the same placeholder was marked lower when it sat beside better ones, so the chart uses a least-squares fit that gives each line-up an offset. Methods shared between line-ups tie the scale together, and the full table lists the raw scores. Four earlier judges on a different model put the families in the same order. The comparison with the WebP is partly indirect: the five-number gradient codec and the WebP never shared a line-up. Its filter-rendered sibling did, and both judges ranked it above the WebP (7.75 against 7.25).</p>
+</section>
+
+<section>
+	<h2>Side by side</h2>
+	<figure class="sheet">
+		<figcaption><b>Up to 53 bytes.</b> The shipped format, the one-number codecs, a plain colour grid and the font decoder. Rendered by Chromium from the real payloads.</figcaption>
+		<div class="sheet-scroll"><img src="sheet-small.jpg" alt="Contact sheet: eight photographs and their placeholders from the shipped decoder, the new encoder, two one-number codecs, a 4x3 colour grid and two font-decoder tiers" style="--w:1336px" width="1336" height="1176" loading="lazy"></div>
+	</figure>
+	<figure class="sheet">
+		<figcaption><b>34 to 93 bytes.</b> A luma-led codec, then the colour-first ladder from two to five numbers, with the font decoder and a 16 px WebP for comparison. Note the bus, the hats and the parrots.</figcaption>
+		<div class="sheet-scroll"><img src="sheet-large.jpg" alt="Contact sheet: eight photographs and their placeholders from a luma-led codec, five colour-first codecs of increasing size, the font decoder and a 16 pixel WebP" style="--w:1414px" width="1414" height="1108" loading="lazy"></div>
+	</figure>
+</section>
+
+<section>
+	<h2>How the shipped decoder works, and where it runs out</h2>
+	<p>The shipped decoder reads one integer from <code>style="--lqip:N"</code> and pulls nine bit-fields out of it with <code>mod(round(down, N / 2<sup>k</sup>), 4)</code>. Eight bits pick an Oklab base colour (2 for lightness, 3 each for a and b). The other twelve give six cells, in a 3×2 layout, one of four greys each.</p>
+	<p>Each cell is a radial gradient with ten eased alpha stops, and the six are composited over the base with <code>background-blend-mode: hard-light</code>, so a grey lightens or darkens the base colour instead of replacing it. Everything is a background, so it works on a bare <code>&lt;img&gt;</code> and disappears under the loaded image.</p>
+	<p>Two limits follow. There is only one hue per image, and the four greys have no neutral value, so even a flat grey image renders with a 106–151 range. And 20 bits is a choice, not a ceiling: the carrier can hold much more.</p>
+</section>
+
+<section>
+	<h2>Techniques that held up</h2>
+	<div class="two">
+		<div>
+			<h3>Carrying the bits</h3>
+			<ul>
+				<li><b><code>attr(l type(*))</code> instead of a custom property.</b> The raw number token keeps all 53 bits; typed <code>&lt;number&gt;</code> paths round to six significant digits. Chrome 133+, Firefox 155+, Safari 27.3.</li>
+				<li><b>Mixed radix.</b> Fields need not be powers of two. Packing level counts such as 15 × 10 × 8 × 5 fills a decimal number almost exactly.</li>
+				<li><b>Several numbers in one attribute.</b> <code>l="A,B,C"</code> in ascending order splits with <code>min()</code>, <code>clamp()</code> and <code>max()</code>. Beyond three, the attribute holds a function call, <code>l="--q(A,B,…)"</code>.</li>
+				<li><b>Variable length.</b> Ordering digits by importance makes a shorter number a valid coarser image, so one stylesheet serves any budget.</li>
+			</ul>
+		</div>
+		<div>
+			<h3>Spending the bits</h3>
+			<ul>
+				<li><b>A transform codec in <code>calc()</code>.</b> Quantised cosine coefficients with a per-image gain, dequantised by a cubic in the index, replaced per-cell values. At 20 bytes it cuts the shipped error by about 40%.</li>
+				<li><b>Colour-first allocation.</b> Chroma coefficients up to 4×3 or 5×4, at an allocation weight of 16–24 where the luma-led codecs used 3. Worth little on the error metric and a lot to judges.</li>
+				<li><b>Guaranteed chroma bits.</b> Without a floor on the two mean-chroma fields, a greedy allocation gives the image a colour cast.</li>
+			</ul>
+		</div>
+		<div>
+			<h3>Painting</h3>
+			<ul>
+				<li><b><code>@function</code> as a macro system.</b> The shipped decoder rewritten with it is pixel-identical at 320 bytes brotli instead of 511. Row functions with typed default parameters do the transform once per row.</li>
+				<li><b>Least-squares control values.</b> Solving for the blob colours that best reproduce the target after blending, instead of sampling the image, lets plain two-stop gradients reach bicubic quality.</li>
+				<li><b>One background tile per blob.</b> Same pixels as full-size layers, three to four times less raster work.</li>
+				<li><b>A colour font as the decoder.</b> Each character of an attribute maps to a 3×2 colour patch in a 1.3 kB COLR font; a blurred pseudo-element paints the text.</li>
+			</ul>
+		</div>
+		<div>
+			<h3>Encoding</h3>
+			<ul>
+				<li><b>Analysis by synthesis.</b> Every encoder optimises against a model of what the browser will paint. The models match Chromium to about one grey level in 255 on average.</li>
+				<li><b>Exhaustive search for 20 bits.</b> Hard-light with a grey source is affine in the backdrop, which makes all 2<sup>20</sup> payloads searchable in 1.5 ms.</li>
+				<li><b>Cover-aware decoding.</b> Reading <code>width</code> and <code>height</code> with <code>attr()</code> lets the placeholder crop like <code>object-fit: cover</code> does; stretched, a 53-bit placeholder in a square card scores like a 20-bit one.</li>
+			</ul>
+		</div>
+	</div>
+</section>
+
+<section>
+	<h2>What independent checks changed</h2>
+	<p>Five independent audits re-ran, fuzzed and measured the headline methods with their own code. Most numbers held exactly. These did not, or came with conditions.</p>
+	<ul>
+		<li><span class="verdict fell">Overturned</span><b>The error metric as a guide to quality.</b> Luma-led codecs lead on dE and were judged far below colour-correct ones. Mean saturation is not the issue either: a single flat colour has the same saturation deficit. Colour has to be in the right place.</li>
+		<li><span class="verdict fell">Overturned</span><b>The filter-based renderer leaves the image untouched.</b> It does only for an integer-aligned, untransformed box. With fractional positions, rounded corners, transforms or box shadows it alters the loaded image, and it overrides a site's own <code>filter</code>. The recommended ladder uses gradients only.</li>
+		<li><span class="verdict fell">Overturned</span><b>The shipped decoder is cheap.</b> With a different payload per image it costs about 530 µs of style work, not 115. Earlier measurements repeated payloads, which Blink caches.</li>
+		<li><span class="verdict fell">Overturned</span><b>Style cost is paid once.</b> Changing any inherited or custom property on an ancestor re-runs every decoder on the page. <code>content-visibility: auto</code> on a container defers the cost; <code>loading="lazy"</code> does not.</li>
+		<li><span class="verdict fell">Conditions</span><b>The font decoder on a real page.</b> It missed the first frame in 7 of 12 loads, can collapse the image in shrink-to-fit layouts, needs <code>data:</code> allowed for fonts and images, and painted black blocks when the font was blocked. The audit found a fix for the last one that costs 11 compressed bytes.</li>
+		<li><span class="verdict held">Held</span><b>Decode exactness.</b> 10.3 million probed payloads, no wrong field. Decoding only fails at or above 2<sup>53</sup>, which no encoder emits.</li>
+		<li><span class="verdict held">Held</span><b>Every score.</b> All headline numbers reproduced on both photo sets, including re-encodes with caches bypassed.</li>
+		<li><span class="verdict held">Held</span><b>Page behaviour of the gradient decoders.</b> A loaded opaque image is pixel-identical in ten layout scenarios at three pixel densities, and placeholders do not depend on page background, size or density.</li>
+	</ul>
+</section>
+
+<section>
+	<h2>Cost and browser support</h2>
+	<div class="two">
+		<div>
+			<h3>What each image costs the browser</h3>
+			<ul>
+				<li>The shipped decoder and the 8–10 digit codecs take about 0.5 ms of style recalculation per image; the crossed-gradient decoder and an <code>@function</code> rewrite of the shipped one take half that.</li>
+				<li>Colour-first codecs take 1.2 ms at 96 bits, 3 ms at 149 and 5 ms at 199–265.</li>
+				<li>Renderer memory is 40–57 kB per placeholder for the small decoders and 106–166 kB for the large ones.</li>
+				<li>The placeholder keeps being rastered under a loaded image while scrolling. Removing the attribute on load is the reliable fix.</li>
+				<li>Raster was software-only in this setup, so paint numbers do not transfer to a phone GPU. Style numbers do.</li>
+			</ul>
+		</div>
+		<div>
+			<h3>Where it runs</h3>
+			<ul>
+				<li>Everything was rendered in Chromium 158 only.</li>
+				<li>The shipped decoder and the new encoder need nothing new.</li>
+				<li>Every other bare-<code>&lt;img&gt;</code> decoder needs <code>@function</code>: Chrome 139+, Safari 27.3 (in beta at the time of writing), not Firefox. An <code>@supports</code> rule can fall back to a flat colour.</li>
+				<li>The font decoder needs COLR fonts and typed <code>attr()</code>, and was not tried outside Chromium.</li>
+				<li>In forced-colours mode all placeholders disappear. All of them, shipped included, stay visible behind transparent images.</li>
+				<li><code>l</code> is not a valid HTML attribute; <code>data-l</code> adds 5 raw bytes and nothing measurable on the wire.</li>
+			</ul>
+		</div>
+	</div>
+</section>
+
+<section>
+	<h2>Not built yet</h2>
+	<ul>
+		<li><b>A cheaper colour-first decoder.</b> More than half the style cost is the per-row functions. A plain per-node grid decoder was a third of the cost with a 0.9 kB stylesheet, but was only tried luma-led.</li>
+		<li><b>Colour-first at one number.</b> At 53 bits, heavier chroma weighting and a chroma-from-luma term were tried and did not convince the judges. A codec designed around a small colour grid might.</li>
+		<li><b>Tuning against judges instead of dE.</b> The chroma weight was picked from three values per size. Colour error and spurious texture together explain the scores much better than dE does, and could drive the allocation directly.</li>
+		<li><b>A smoother font decoder.</b> Larger blur and a codebook trained for smoothness would trade its mosaic look for cleanliness, which is what judges marked it down for.</li>
+		<li><b>Other engines.</b> Safari 27.3 and the Firefox fallback path were never run.</li>
+	</ul>
+</section>
+
+<section>
+	<h2>All measured results</h2>
+	<p>The headline methods of each family, with the reference points. Compressed bytes are brotli level 11; style work is relative to the shipped decoder with a unique payload per image.</p>
+	<details>
+		<summary>Show the full table</summary>
+		{{FULL}}
+	</details>
+</section>
+
+<section>
+	<h2>Reproduce</h2>
+	<p>Everything is on the branch <code>claude/youthful-ritchie-spu4sn</code> under <code>bench/</code>. Nothing in <code>src/</code> was changed.</p>
+<pre>bun bench/run.mjs lab-colour-s96-n6x5-blobs --sheet        # render and score one method
+bun bench/run.mjs lab-colour-s96-n6x5-blobs --corpus holdout
+bun bench/compare.mjs                                      # table of every measured method
+python3 bench/lab/verify/judged/assemble.py                # the summary behind this page</pre>
+	<ul>
+		<li><code>bench/FINDINGS.md</code> is this report in plain text.</li>
+		<li><code>bench/lab/enc20/encoder.mjs</code> is the drop-in encoder, with porting notes beside it.</li>
+		<li><code>bench/lab/tclow</code> and <code>bench/lab/tchigh</code> generate the one-number and multi-number codecs; <code>bench/lab/verify/chroma-high</code> holds the colour-first configurations.</li>
+		<li><code>bench/lab/font2</code> is the font decoder; <code>bench/lab/verify</code> holds the audits and the judges' scores.</li>
+		<li>The codec stylesheets are generated from 958 training photos that are not in the repository; <code>bench/lab/codec</code> has the script that fetches them.</li>
+	</ul>
+</section>
+
+<footer>
+	Photographs: the Kodak test suite and Lorem Picsum (48, used for tuning) and COCO val2017 (50, held out). Browser support from MDN browser-compat-data. dE is mean Oklab distance ×100 at 32 px.
+</footer>
+</main>
+<div id="tip" hidden><b></b><span></span><span></span></div>
+<script>
+(() => {
+	const tip = document.getElementById("tip");
+	const [value, name, detail] = tip.children;
+	const show = (el) => {
+		const [n, v, d] = el.dataset.tip.split("|");
+		value.textContent = v;
+		name.textContent = n;
+		detail.textContent = d;
+		tip.hidden = false;
+		const box = el.getBoundingClientRect();
+		const w = tip.offsetWidth;
+		const h = tip.offsetHeight;
+		let left = box.left + box.width / 2 - w / 2;
+		left = Math.max(8, Math.min(left, document.documentElement.clientWidth - w - 8));
+		let top = box.top - h - 8;
+		if (top < 8) top = box.bottom + 8;
+		tip.style.left = `${left}px`;
+		tip.style.top = `${top}px`;
+	};
+	for (const el of document.querySelectorAll(".hit")) {
+		el.addEventListener("pointerenter", () => show(el));
+		el.addEventListener("focus", () => show(el));
+		el.addEventListener("pointerleave", () => { tip.hidden = true; });
+		el.addEventListener("blur", () => { tip.hidden = true; });
+	}
+	addEventListener("scroll", () => { tip.hidden = true; }, { passive: true });
+})();
+</script>

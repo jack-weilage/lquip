@@ -1,0 +1,102 @@
+{
+ "flat": {
+  "recalc": 5.0,
+  "main4x": 0.0,
+  "memKB": 0.0
+ },
+ "lab-priorart-ref-datauri-webp-16": {
+  "recalc": 44.0,
+  "main4x": 0.03,
+  "memKB": 1.4
+ },
+ "lab-font2-n24": {
+  "recalc": 8.0,
+  "main4x": 0.14,
+  "memKB": 41.5
+ },
+ "lab-font2-n96": {
+  "recalc": 7.0,
+  "main4x": 0.16,
+  "memKB": 40.2
+ },
+ "lab-tclow-sep-d6": {
+  "recalc": 215.0,
+  "main4x": 0.19,
+  "memKB": 22.6
+ },
+ "lab-enc20-fn": {
+  "recalc": 248.0,
+  "main4x": 0.23,
+  "memKB": 24.2
+ },
+ "lab-enc20-prop": {
+  "recalc": 247.0,
+  "main4x": 0.29,
+  "memKB": 39.2
+ },
+ "lab-priorart-lumagrid-4x3-attr": {
+  "recalc": 318.0,
+  "main4x": 0.35,
+  "memKB": 34.0
+ },
+ "lab-tclow-dct-d8": {
+  "recalc": 429.0,
+  "main4x": 0.57,
+  "memKB": 48.2
+ },
+ "baseline": {
+  "recalc": 533.0,
+  "main4x": 0.61,
+  "memKB": 44.2
+ },
+ "lab-tclow-dct-d10": {
+  "recalc": 504.0,
+  "main4x": 0.66,
+  "memKB": 51.8
+ },
+ "lab-tchigh-pcm170-n10x7-q4": {
+  "recalc": 922.0,
+  "main4x": 0.95,
+  "memKB": 105.9
+ },
+ "lab-critic-prog-p16-l15-f19": {
+  "recalc": 1028.0,
+  "main4x": 1.19,
+  "memKB": 56.8
+ },
+ "lab-tclow-dct-d16": {
+  "recalc": 1357.0,
+  "main4x": 1.21,
+  "memKB": 57.1
+ },
+ "lab-tchigh-s103-n10x7": {
+  "recalc": 1614.0,
+  "main4x": 1.74,
+  "memKB": 120.2
+ },
+ "lab-tchigh-s149-n12x8": {
+  "recalc": 2694.0,
+  "main4x": 2.68,
+  "memKB": 166.3
+ },
+ "lab-tchigh-f265-n12x8": {
+  "recalc": 3488.0,
+  "main4x": 3.51,
+  "memKB": 150.7
+ },
+ "lab-tchigh-s149-n12x8-blobs": {
+  "recalc": 4345.0,
+  "main4x": 3.74,
+  "memKB": 109.5
+ },
+ "lab-priorart-lumagrid-8x6-180b": {
+  "recalc": 4647.0,
+  "main4x": 4.96,
+  "memKB": 162.8
+ },
+ "lab-enc20-cast": {
+  "recalc": 533.0,
+  "main4x": 0.61,
+  "memKB": 44.2
+ }
+}

@@ -1,0 +1,1374 @@
+{
+ "baseline": {
+  "element": "img",
+  "bits": 20,
+  "description": "lquip 1.0: 20-bit integer, 3×2 greyscale hard-light blobs over an 8-bit Oklab base",
+  "cssSizes": {
+   "raw": 5581,
+   "gzip": 652,
+   "brotli": 511
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "style=\"--lqip:170595\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:170595"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "style=\"--lqip:-158301\"",
+    "inner": "",
+    "bytes": 22,
+    "attrs": {
+     "style": "--lqip:-158301"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "style=\"--lqip:174436\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:174436"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "style=\"--lqip:158307\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:158307"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "style=\"--lqip:-174669\"",
+    "inner": "",
+    "bytes": 22,
+    "attrs": {
+     "style": "--lqip:-174669"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "style=\"--lqip:-110110\"",
+    "inner": "",
+    "bytes": 22,
+    "attrs": {
+     "style": "--lqip:-110110"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-enc20-cast": {
+  "element": "img",
+  "bits": 20,
+  "description": "shipped format + shipped decoder; fast ABS encoder, stage 1 + Oklab squared-error refinement of 8 bases with a mean-chroma (colour cast) penalty",
+  "cssSizes": {
+   "raw": 5581,
+   "gzip": 652,
+   "brotli": 511
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "style=\"--lqip:100516\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:100516"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "style=\"--lqip:453149\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:453149"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "style=\"--lqip:-108380\"",
+    "inner": "",
+    "bytes": 22,
+    "attrs": {
+     "style": "--lqip:-108380"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "style=\"--lqip:141860\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:141860"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "style=\"--lqip:173631\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:173631"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "style=\"--lqip:-40478\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:-40478"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-enc20-fn": {
+  "element": "img",
+  "bits": 20,
+  "description": "same integer, same pixels: recommended encoder + @function decoder (typed color() form) with a flat-colour @supports fallback",
+  "cssSizes": {
+   "raw": 1056,
+   "gzip": 387,
+   "brotli": 344
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "style=\"--lqip:100516\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:100516"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "style=\"--lqip:453149\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:453149"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "style=\"--lqip:-108380\"",
+    "inner": "",
+    "bytes": 22,
+    "attrs": {
+     "style": "--lqip:-108380"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "style=\"--lqip:141860\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:141860"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "style=\"--lqip:173631\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:173631"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "style=\"--lqip:-40478\"",
+    "inner": "",
+    "bytes": 21,
+    "attrs": {
+     "style": "--lqip:-40478"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-enc20-attr": {
+  "element": "img",
+  "bits": 20,
+  "description": "same integer, same pixels: recommended encoder + @function decoder reading l=\"N\" through attr(l type(*)), flat-colour fallback",
+  "cssSizes": {
+   "raw": 1042,
+   "gzip": 381,
+   "brotli": 337
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"100516\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "100516"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"453149\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "453149"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"-108380\"",
+    "inner": "",
+    "bytes": 11,
+    "attrs": {
+     "l": "-108380"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"141860\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "141860"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "l=\"173631\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "173631"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "l=\"-40478\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "-40478"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-tclow-sep-d6": {
+  "element": "img",
+  "bits": 19.9,
+  "description": "tclow dct transform codec, crossed gradients 4+5 stops (add), one number < 967680 in l=\"N\", poly dequant; fields gain:4 L0,3:2 L1,0:3 L0,2:3 L2,0:3 L0,1:7 b0,0:8 a0,0:8 L0,0:10",
+  "cssSizes": {
+   "raw": 2610,
+   "gzip": 719,
+   "brotli": 608
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"334978\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "334978"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"431509\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "431509"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"430936\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "430936"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"248298\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "248298"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "l=\"382836\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "382836"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "l=\"717328\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "717328"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-tclow-dct-d8": {
+  "element": "img",
+  "bits": 26.5,
+  "description": "tclow dct transform codec, 6x5 cone blobs, one number < 97320960 in l=\"N\", poly dequant; fields gain:4 L1,1:2 L2,1:2 L0,4:2 b0,1:2 L0,3:3 L0,2:4 L2,0:4 L1,0:5 b0,0:8 a0,0:8 L0,1:9 L0,0:11",
+  "cssSizes": {
+   "raw": 3044,
+   "gzip": 913,
+   "brotli": 767
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"39772669\"",
+    "inner": "",
+    "bytes": 12,
+    "attrs": {
+     "l": "39772669"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"47639961\"",
+    "inner": "",
+    "bytes": 12,
+    "attrs": {
+     "l": "47639961"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"35847208\"",
+    "inner": "",
+    "bytes": 12,
+    "attrs": {
+     "l": "35847208"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"20227326\"",
+    "inner": "",
+    "bytes": 12,
+    "attrs": {
+     "l": "20227326"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "l=\"37317472\"",
+    "inner": "",
+    "bytes": 12,
+    "attrs": {
+     "l": "37317472"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "l=\"75121634\"",
+    "inner": "",
+    "bytes": 12,
+    "attrs": {
+     "l": "75121634"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-tclow-dct-d10": {
+  "element": "img",
+  "bits": 33.2,
+  "description": "tclow dct transform codec, 6x5 cone blobs, one number < 9953280000 in l=\"N\", poly dequant; fields gain:4 L2,1:2 L1,2:2 L2,2:2 L4,0:2 L0,3:3 L1,1:3 L0,4:3 b0,1:4 L1,0:5 L2,0:5 L0,2:6 b0,0:8 a0,0:8 L0,1:10 L0,0:15",
+  "cssSizes": {
+   "raw": 3652,
+   "gzip": 1060,
+   "brotli": 894
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"3613741493\"",
+    "inner": "",
+    "bytes": 14,
+    "attrs": {
+     "l": "3613741493"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"4940645366\"",
+    "inner": "",
+    "bytes": 14,
+    "attrs": {
+     "l": "4940645366"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"3480942165\"",
+    "inner": "",
+    "bytes": 14,
+    "attrs": {
+     "l": "3480942165"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"2161310898\"",
+    "inner": "",
+    "bytes": 14,
+    "attrs": {
+     "l": "2161310898"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "l=\"3580537225\"",
+    "inner": "",
+    "bytes": 14,
+    "attrs": {
+     "l": "3580537225"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "l=\"6995070234\"",
+    "inner": "",
+    "bytes": 14,
+    "attrs": {
+     "l": "6995070234"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-tclow-dct-d16": {
+  "element": "img",
+  "bits": 53,
+  "description": "tclow dct transform codec, 8x6 cone blobs, one number < 8766887244595200 in l=\"N\", poly dequant; fields gain:4 L2,3:2 L4,1:2 L6,0:2 L3,1:2 L1,4:2 L2,4:2 a0,1:2 L1,2:3 L2,2:3 L4,0:3 L3,0:3 L1,3:3 L1,1:4 L2,1:4 L0,4:4 L0,5:4 L0,3:5 b0,1:6 L1,0:8 L0,2:8 L2,0:8 b0,0:8 a0,0:8 L0,1:14 L0,0:20",
+  "cssSizes": {
+   "raw": 5910,
+   "gzip": 1593,
+   "brotli": 1290
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"2863886769619989\"",
+    "inner": "",
+    "bytes": 20,
+    "attrs": {
+     "l": "2863886769619989"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"4084836880572697\"",
+    "inner": "",
+    "bytes": 20,
+    "attrs": {
+     "l": "4084836880572697"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"3646334173652918\"",
+    "inner": "",
+    "bytes": 20,
+    "attrs": {
+     "l": "3646334173652918"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"1426804004756366\"",
+    "inner": "",
+    "bytes": 20,
+    "attrs": {
+     "l": "1426804004756366"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "l=\"2785482415108401\"",
+    "inner": "",
+    "bytes": 20,
+    "attrs": {
+     "l": "2785482415108401"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "l=\"6776035276672438\"",
+    "inner": "",
+    "bytes": 20,
+    "attrs": {
+     "l": "6776035276672438"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-critic-prog-p16-l15-f19": {
+  "element": "img",
+  "description": "scalable tclow DCT codec (8x6 cone blobs): one stylesheet, number length chosen per image by dE + 0.15*bytes, never below the 19-bit base tier; 28 mixed-radix digits ordered by importance, centre-relative (52.9 bits at full length)",
+  "cssSizes": {
+   "raw": 6212,
+   "gzip": 1628,
+   "brotli": 1332
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"35678419357\"",
+    "inner": "",
+    "bytes": 15,
+    "attrs": {
+     "l": "35678419357"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"2505755721621919\"",
+    "inner": "",
+    "bytes": 20,
+    "attrs": {
+     "l": "2505755721621919"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"842434718\"",
+    "inner": "",
+    "bytes": 13,
+    "attrs": {
+     "l": "842434718"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"470913926\"",
+    "inner": "",
+    "bytes": 13,
+    "attrs": {
+     "l": "470913926"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "l=\"405877\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "405877"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "l=\"28159722152\"",
+    "inner": "",
+    "bytes": 15,
+    "attrs": {
+     "l": "28159722152"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-critic-prog-p16-l15-f19-cover": {
+  "element": "img",
+  "description": "scalable tclow DCT codec (8x6 cone blobs): one stylesheet, number length chosen per image by dE + 0.15*bytes, never below the 19-bit base tier; 28 mixed-radix digits ordered by importance, centre-relative (52.9 bits at full length)",
+  "cssSizes": {
+   "raw": 7857,
+   "gzip": 1962,
+   "brotli": 1617
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"35678419357\"",
+    "inner": "",
+    "bytes": 15,
+    "attrs": {
+     "l": "35678419357"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"2505755721621919\"",
+    "inner": "",
+    "bytes": 20,
+    "attrs": {
+     "l": "2505755721621919"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"842434718\"",
+    "inner": "",
+    "bytes": 13,
+    "attrs": {
+     "l": "842434718"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"470913926\"",
+    "inner": "",
+    "bytes": 13,
+    "attrs": {
+     "l": "470913926"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "l=\"405877\"",
+    "inner": "",
+    "bytes": 10,
+    "attrs": {
+     "l": "405877"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "l=\"28159722152\"",
+    "inner": "",
+    "bytes": 15,
+    "attrs": {
+     "l": "28159722152"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-tchigh-s103-n10x7": {
+  "element": "img",
+  "bits": 102.5,
+  "description": "tchigh DCT transform codec, 45 coefficients in 2 numbers (l=\"A,B\" ascending), 10x7 hard cells + constant alpha-keyed SVG blur filter (data: URL), sigma 0.5 cell, strip functions per row",
+  "cssSizes": {
+   "raw": 9224,
+   "gzip": 2590,
+   "brotli": 2094
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"319889432883670,3029171773546117\"",
+    "inner": "",
+    "bytes": 36,
+    "attrs": {
+     "l": "319889432883670,3029171773546117"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"442705676263073,8457509313362154\"",
+    "inner": "",
+    "bytes": 36,
+    "attrs": {
+     "l": "442705676263073,8457509313362154"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"397947213887394,4821818804045147\"",
+    "inner": "",
+    "bytes": 36,
+    "attrs": {
+     "l": "397947213887394,4821818804045147"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"179460956858386,5380926649604460\"",
+    "inner": "",
+    "bytes": 36,
+    "attrs": {
+     "l": "179460956858386,5380926649604460"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "l=\"272452405940145,3697240796113028\"",
+    "inner": "",
+    "bytes": 36,
+    "attrs": {
+     "l": "272452405940145,3697240796113028"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "l=\"702281733041498,6749705208252467\"",
+    "inner": "",
+    "bytes": 36,
+    "attrs": {
+     "l": "702281733041498,6749705208252467"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-tchigh-s149-n12x8-blobs": {
+  "element": "img",
+  "bits": 148.7,
+  "description": "tchigh DCT transform codec, 64 coefficients in 3 numbers (l=\"A,B,C\" ascending), 12x8 radial blobs, strip functions per row",
+  "cssSizes": {
+   "raw": 13166,
+   "gzip": 3360,
+   "brotli": 2644
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"36892851734381,565285079847785,3724782652004890\"",
+    "inner": "",
+    "bytes": 51,
+    "attrs": {
+     "l": "36892851734381,565285079847785,3724782652004890"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"47002512166862,430251291707705,3483693710274276\"",
+    "inner": "",
+    "bytes": 51,
+    "attrs": {
+     "l": "47002512166862,430251291707705,3483693710274276"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"43231068705909,765776127232243,5910879992503263\"",
+    "inner": "",
+    "bytes": 51,
+    "attrs": {
+     "l": "43231068705909,765776127232243,5910879992503263"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"18204617401969,527651223826220,5108818482758116\"",
+    "inner": "",
+    "bytes": 51,
+    "attrs": {
+     "l": "18204617401969,527651223826220,5108818482758116"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "l=\"25944822700631,638452822157349,2908217785455579\"",
+    "inner": "",
+    "bytes": 51,
+    "attrs": {
+     "l": "25944822700631,638452822157349,2908217785455579"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "l=\"75319399161357,427899580995881,6038791423714761\"",
+    "inner": "",
+    "bytes": 51,
+    "attrs": {
+     "l": "75319399161357,427899580995881,6038791423714761"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-tchigh-f265-n12x8": {
+  "element": "img",
+  "bits": 264.7,
+  "description": "tchigh DCT transform codec, 100 coefficients in 5 numbers (l=\"--q(…)\"), 12x8 hard cells + constant alpha-keyed SVG blur filter (data: URL), sigma 0.5 cell, strip functions per row",
+  "cssSizes": {
+   "raw": 18039,
+   "gzip": 4522,
+   "brotli": 3502
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"--q(4337842758606586,2228219737850106,7241231459322815,2124045063388558,4107183601260665)\"",
+    "inner": "",
+    "bytes": 93,
+    "attrs": {
+     "l": "--q(4337842758606586,2228219737850106,7241231459322815,2124045063388558,4107183601260665)"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"--q(2511251751089377,4833323312770196,2260180126011080,4890133942083538,2468771418761001)\"",
+    "inner": "",
+    "bytes": 93,
+    "attrs": {
+     "l": "--q(2511251751089377,4833323312770196,2260180126011080,4890133942083538,2468771418761001)"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"--q(2763235281102445,4359141689465712,6391506820253072,3927040651852106,6071266018191060)\"",
+    "inner": "",
+    "bytes": 93,
+    "attrs": {
+     "l": "--q(2763235281102445,4359141689465712,6391506820253072,3927040651852106,6071266018191060)"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"--q(1638032371042585,4648659207250030,3272492538089815,5092911756604191,4156585319690424)\"",
+    "inner": "",
+    "bytes": 93,
+    "attrs": {
+     "l": "--q(1638032371042585,4648659207250030,3272492538089815,5092911756604191,4156585319690424)"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "l=\"--q(2720467454128074,5190016646637389,3223347664309611,3838088067609241,4173959888680277)\"",
+    "inner": "",
+    "bytes": 93,
+    "attrs": {
+     "l": "--q(2720467454128074,5190016646637389,3223347664309611,3838088067609241,4173959888680277)"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "l=\"--q(4182228766347180,4016324246399270,3284363823576583,3264370739948352,3924276009259971)\"",
+    "inner": "",
+    "bytes": 93,
+    "attrs": {
+     "l": "--q(4182228766347180,4016324246399270,3284363823576583,3264370739948352,3924276009259971)"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-tchigh-pcm170-n10x7-q4": {
+  "element": "img",
+  "bits": 170,
+  "description": "tchigh DCT transform codec, 6 coefficients in 4 numbers (l=\"--q(…)\"), 10x7 hard cells + constant alpha-keyed SVG blur filter (data: URL), sigma 0.5 cell, strip functions per row",
+  "cssSizes": {
+   "raw": 3432,
+   "gzip": 1019,
+   "brotli": 914
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"--q(3208095394524739,1290081820562253,58134808294766,615061)\"",
+    "inner": "",
+    "bytes": 64,
+    "attrs": {
+     "l": "--q(3208095394524739,1290081820562253,58134808294766,615061)"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"--q(2958121791745863,1927733894751040,32985462964188,349525)\"",
+    "inner": "",
+    "bytes": 64,
+    "attrs": {
+     "l": "--q(2958121791745863,1927733894751040,32985462964188,349525)"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "l=\"--q(1576588971372354,1219816511506169,39300052257520,403125)\"",
+    "inner": "",
+    "bytes": 64,
+    "attrs": {
+     "l": "--q(1576588971372354,1219816511506169,39300052257520,403125)"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "l=\"--q(99189339561664,896626749741476,41883945410299,504469)\"",
+    "inner": "",
+    "bytes": 61,
+    "attrs": {
+     "l": "--q(99189339561664,896626749741476,41883945410299,504469)"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "l=\"--q(2705465915641091,2070197144559056,83177774733862,300373)\"",
+    "inner": "",
+    "bytes": 64,
+    "attrs": {
+     "l": "--q(2705465915641091,2070197144559056,83177774733862,300373)"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "l=\"--q(2247391477153613,512760370271977,59285012767865,559402)\"",
+    "inner": "",
+    "bytes": 63,
+    "attrs": {
+     "l": "--q(2247391477153613,512760370271977,59285012767865,559402)"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-priorart-lumagrid-4x3-attr": {
+  "element": "img",
+  "bits": 48,
+  "description": "luma grid 4x3 x 3 bit + 1 chroma pair, 48 bits in one bare attribute read with attr(a type(*))",
+  "cssSizes": {
+   "raw": 3029,
+   "gzip": 533,
+   "brotli": 473
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "a=\"187005607467400\"",
+    "inner": "",
+    "bytes": 19,
+    "attrs": {
+     "a": "187005607467400"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "a=\"46003314375053\"",
+    "inner": "",
+    "bytes": 18,
+    "attrs": {
+     "a": "46003314375053"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "a=\"152517297195632\"",
+    "inner": "",
+    "bytes": 19,
+    "attrs": {
+     "a": "152517297195632"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "a=\"149595226229121\"",
+    "inner": "",
+    "bytes": 19,
+    "attrs": {
+     "a": "149595226229121"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "a=\"8973752580824\"",
+    "inner": "",
+    "bytes": 17,
+    "attrs": {
+     "a": "8973752580824"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "a=\"190193711404678\"",
+    "inner": "",
+    "bytes": 19,
+    "attrs": {
+     "a": "190193711404678"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ },
+ "lab-priorart-lumagrid-8x6-180b": {
+  "element": "img",
+  "bits": 180,
+  "description": "luma grid 8x6 x 3 bit + chroma 2x2, plain radial blobs, 180 bits in 4 integer(s)",
+  "cssSizes": {
+   "raw": 42391,
+   "gzip": 3389,
+   "brotli": 2524
+  },
+  "payloads": [
+   {
+    "name": "kodim03",
+    "w": 512,
+    "h": 341,
+    "attrText": "style=\"--a:19080856107634;--b:7452233464547;--c:15558857578270;--d:15131848754400\"",
+    "inner": "",
+    "bytes": 82,
+    "attrs": {
+     "style": "--a:19080856107634;--b:7452233464547;--c:15558857578270;--d:15131848754400"
+    }
+   },
+   {
+    "name": "kodim19",
+    "w": 341,
+    "h": 512,
+    "attrText": "style=\"--a:19561622046599;--b:11292199983420;--c:15075309073869;--d:14540436252894\"",
+    "inner": "",
+    "bytes": 83,
+    "attrs": {
+     "style": "--a:19561622046599;--b:11292199983420;--c:15075309073869;--d:14540436252894"
+    }
+   },
+   {
+    "name": "kodim23",
+    "w": 512,
+    "h": 341,
+    "attrText": "style=\"--a:31111322843990;--b:19418401868571;--c:10184962423021;--d:10552437749607\"",
+    "inner": "",
+    "bytes": 83,
+    "attrs": {
+     "style": "--a:31111322843990;--b:19418401868571;--c:10184962423021;--d:10552437749607"
+    }
+   },
+   {
+    "name": "p-portrait-1",
+    "w": 341,
+    "h": 512,
+    "attrText": "style=\"--a:20042876557705;--b:23402656704219;--c:8463806171399;--d:8805757989513\"",
+    "inner": "",
+    "bytes": 81,
+    "attrs": {
+     "style": "--a:20042876557705;--b:23402656704219;--c:8463806171399;--d:8805757989513"
+    }
+   },
+   {
+    "name": "p-square-1",
+    "w": 512,
+    "h": 512,
+    "attrText": "style=\"--a:16126962227944;--b:6970485650730;--c:24924071483717;--d:13486617802793\"",
+    "inner": "",
+    "bytes": 82,
+    "attrs": {
+     "style": "--a:16126962227944;--b:6970485650730;--c:24924071483717;--d:13486617802793"
+    }
+   },
+   {
+    "name": "p-wide-1",
+    "w": 512,
+    "h": 213,
+    "attrText": "style=\"--a:29594849937014;--b:10417409477549;--c:25129700051740;--d:22958845802150\"",
+    "inner": "",
+    "bytes": 83,
+    "attrs": {
+     "style": "--a:29594849937014;--b:10417409477549;--c:25129700051740;--d:22958845802150"
+    }
+   }
+  ],
+  "keys": [
+   "element",
+   "bits",
+   "css",
+   "description",
+   "encode",
+   "id"
+  ]
+ }
+}

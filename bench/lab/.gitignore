@@ -7,3 +7,7 @@ priorart/web/
 */cache/
 enc20/sheets/
 */sheet-*.png
+# Verification screenshots are regenerable.
+verify/**/*.png
+verify/**/*.jpg
+verify/**/*.webp

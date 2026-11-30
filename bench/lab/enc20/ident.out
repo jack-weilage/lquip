@@ -1,0 +1,30 @@
+decoder                          raw  gzip    br   differing px / total, max channel diff   (2048 payloads at 120x80 and 80x120)
+shipped                         5581   652   511   reference
+shippedMin                      3887   590   455   0 / 39321600, max 0
+shippedProp                     6108   725   588   0 / 39321600, max 0
+shippedMinProp                  4342   662   522   0 / 39321600, max 0
+fn                               625   354   320   0 / 39321600, max 0
+fnT                              747   359   321   0 / 39321600, max 0
+fnC                              879   353   318   0 / 39321600, max 0
+fnI                             1504   472   393   0 / 39321600, max 0
+fnFlat                           802   390   350   0 / 39321600, max 0
+fnFlatC                         1056   387   344   0 / 39321600, max 0
+fnCascade                        814   383   346   0 / 39321600, max 0
+fnLegacy                        4578   844   670   0 / 39321600, max 0
+fnAttr                           614   347   313   0 / 39321600, max 0
+fnAttrC                          868   346   300   0 / 39321600, max 0
+fnAttrFlatC                     1042   381   337   0 / 39321600, max 0
+fnDual                           661   375   339   0 / 39321600, max 0
+fnDualC                          915   373   329   0 / 39321600, max 0
+fnDualC (style carrier)          915   373   329   0 / 39321600, max 0
+fnDualFlatC                     1101   407   365   0 / 39321600, max 0
+fnDualFlatC (style carrier)     1101   407   365   0 / 39321600, max 0
+shippedDual                     5612   672   547   0 / 39321600, max 0
+shippedDual (style carrier)     5612   672   547   0 / 39321600, max 0
+shippedMinDual                  3918   608   473   0 / 39321600, max 0
+fnFlatC w/o @function (sim.)    1066   388   348   39317289 / 39321600, max 206
+fnCascade w/o @function (sim.)   836   385   352   39317289 / 39321600, max 206
+fnFlat fallback vs flat base colour: 0 / 19660800 px differ, max 0
+fnFlatC fallback vs flat base colour: 0 / 19660800 px differ, max 0
+fnCascade fallback vs flat base colour: 0 / 19660800 px differ, max 0
+fnCascadeVar fallback vs no stylesheet at all: 0 / 19660800 px differ (0 = paints nothing)

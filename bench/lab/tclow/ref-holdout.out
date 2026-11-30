@@ -1,0 +1,2 @@
+lab-priorart-lumagrid-4x3-attr: dE 11.68  ssim 0.265  psnr 14.94  dEBlur 9.07  | 18.5 B/img (max 19) | css 3029B raw / 473B br | 50 images
+lab-priorart-abs-rada20: dE 13.38  ssim 0.200  psnr 13.94  dEBlur 10.93  | 21.4 B/img (max 22) | css 5581B raw / 511B br | 50 images

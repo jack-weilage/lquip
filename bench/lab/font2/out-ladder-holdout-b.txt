@@ -1,0 +1,5 @@
+lab-font2-n96: dE 5.49  ssim 0.824  psnr 19.64  dEBlur 3.68  | 106.9 B/img (max 116) | css 3895B raw / 1923B br | 50 images
+lab-font2-n96-s10: dE 5.70  ssim 0.801  psnr 19.42  dEBlur 3.38  | 106.9 B/img (max 116) | css 3893B raw / 1920B br | 50 images
+lab-font2-n192: dE 4.23  ssim 0.906  psnr 20.95  dEBlur 4.09  | 201.3 B/img (max 214) | css 3895B raw / 1923B br | 50 images
+lab-font2-n192-s125: dE 4.76  ssim 0.862  psnr 20.29  dEBlur 3.16  | 201.3 B/img (max 214) | css 3893B raw / 1932B br | 50 images
+lab-font2-n240: dE 3.78  ssim 0.929  psnr 21.43  dEBlur 4.28  | 251.6 B/img (max 270) | css 3895B raw / 1923B br | 50 images

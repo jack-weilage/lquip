@@ -3,3 +3,7 @@ codec/train/
 codec/trainp/
 codec/train-excluded/
 priorart/web/
+# Regenerable per-image encode caches, training caches and contact sheets.
+*/cache/
+enc20/sheets/
+*/sheet-*.png

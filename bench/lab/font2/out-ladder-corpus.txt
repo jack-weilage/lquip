@@ -1,0 +1,16 @@
+lab-font2-n4: dE 9.62  ssim 0.312  psnr 16.63  dEBlur 7.78  | 8.1 B/img (max 10) | css 3895B raw / 1923B br | 48 images
+lab-font2-n6: dE 9.29  ssim 0.344  psnr 16.88  dEBlur 7.42  | 9.4 B/img (max 14) | css 3895B raw / 1923B br | 48 images
+lab-font2-n12: dE 8.19  ssim 0.438  psnr 17.64  dEBlur 6.20  | 13.8 B/img (max 19) | css 3895B raw / 1923B br | 48 images
+lab-font2-n14: dE 7.46  ssim 0.522  psnr 18.27  dEBlur 5.41  | 19.1 B/img (max 24) | css 3895B raw / 1923B br | 48 images
+lab-font2-n24: dE 6.65  ssim 0.614  psnr 19.05  dEBlur 4.59  | 28.1 B/img (max 29) | css 3895B raw / 1923B br | 48 images
+lab-font2-n48: dE 5.50  ssim 0.749  psnr 20.22  dEBlur 3.72  | 55.7 B/img (max 64) | css 3895B raw / 1923B br | 48 images
+lab-font2-n96: dE 4.49  ssim 0.852  psnr 21.41  dEBlur 3.54  | 105.8 B/img (max 116) | css 3895B raw / 1923B br | 48 images
+lab-font2-n192: dE 3.55  ssim 0.919  psnr 22.55  dEBlur 3.84  | 199.4 B/img (max 220) | css 3895B raw / 1923B br | 48 images
+lab-font2-n240: dE 3.30  ssim 0.931  psnr 22.85  dEBlur 3.83  | 234.3 B/img (max 264) | css 3895B raw / 1923B br | 48 images
+lab-font2-n24-mirror: dE 6.64  ssim 0.617  psnr 19.05  dEBlur 4.59  | 28.1 B/img (max 29) | css 3881B raw / 1824B br | 48 images
+lab-font2-n24-s10: dE 6.76  ssim 0.584  psnr 18.93  dEBlur 4.63  | 28.1 B/img (max 29) | css 3893B raw / 1920B br | 48 images
+lab-font2-n48-s10: dE 5.61  ssim 0.721  psnr 20.04  dEBlur 3.62  | 55.7 B/img (max 64) | css 3893B raw / 1920B br | 48 images
+lab-font2-n96-s10: dE 4.55  ssim 0.833  psnr 21.23  dEBlur 3.15  | 105.8 B/img (max 116) | css 3893B raw / 1920B br | 48 images
+lab-font2-n192-s10: dE 3.57  ssim 0.911  psnr 22.46  dEBlur 3.51  | 199.4 B/img (max 220) | css 3893B raw / 1920B br | 48 images
+lab-font2-n240-s10: dE 3.33  ssim 0.925  psnr 22.76  dEBlur 3.55  | 234.3 B/img (max 264) | css 3893B raw / 1920B br | 48 images
+lab-font2-n192-s125: dE 3.74  ssim 0.888  psnr 22.13  dEBlur 3.04  | 199.4 B/img (max 220) | css 3893B raw / 1932B br | 48 images

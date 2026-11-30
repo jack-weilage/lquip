@@ -1,0 +1,1 @@
+chroma weight 4: N12: 8.231 | N24: 6.682 | N48: 5.538 | N96: 4.485 | palette max-min spread: top5 178,122,116,111,104 median 35

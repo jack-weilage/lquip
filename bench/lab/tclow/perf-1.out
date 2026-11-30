@@ -1,0 +1,14 @@
+flat colour reference: recalc 1.8 µs/el, first frame 192 ms, repaint 192 ms (200 elements)
+method                          recalc µs/el   first-frame ms/el   repaint ms/el   (over flat)
+baseline                            125.2            2.140            1.226
+lab-priorart-lumagrid-4x3-attr      301.8            2.671            1.500
+lab-priorart-lumagrid-8x6-180b     1088.2           10.478            7.556
+lab-tclow-sep-b20-hard-style         97.3            0.491            0.378
+lab-tclow-sep-d7-hard               140.8            0.637            0.286
+lab-tclow-sep-d7                    202.4            1.027            0.515
+lab-tclow-dct-d8-n5x4               307.1            1.873            1.266
+lab-tclow-dct-d8                    387.9            2.425            1.392
+
+real	1m14.952s
+user	0m9.337s
+sys	0m3.104s

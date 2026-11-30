@@ -1,0 +1,10 @@
+flat colour reference                        recalc    0.4  layout    1.1  paint    2.3  raster    20  wall   133 ms
+baseline                                     recalc   18.7  layout    1.3  paint   12.7  raster   384  wall   432 ms  | over flat: 300 ms = 1.50 ms/placeholder
+lab-wildcards-fontvq-3x2-n24                 recalc    6.3  layout    7.4  paint    6.0  raster   317  wall   299 ms  | over flat: 166 ms = 0.83 ms/placeholder
+lab-font2-n24                                recalc   11.8  layout    9.3  paint    8.9  raster   365  wall   312 ms  | over flat: 179 ms = 0.90 ms/placeholder
+lab-font2-n24+nofilter                       recalc    8.6  layout    7.9  paint    3.4  raster    26  wall   148 ms  | over flat: 15 ms = 0.08 ms/placeholder
+lab-font2-n24+blurOnly                       recalc    9.3  layout    8.2  paint    4.6  raster   234  wall   241 ms  | over flat: 109 ms = 0.54 ms/placeholder
+lab-font2-n24-mirror                         recalc   10.3  layout    8.7  paint    9.0  raster    23  wall   417 ms  | over flat: 285 ms = 1.42 ms/placeholder
+lab-font2-n96                                recalc   11.9  layout   13.3  paint   27.3  raster   463  wall   368 ms  | over flat: 235 ms = 1.17 ms/placeholder
+lab-font2-n192                               recalc   12.5  layout   17.9  paint   15.6  raster   413  wall   362 ms  | over flat: 229 ms = 1.14 ms/placeholder
+lab-font2-n192-s125                          recalc   12.4  layout   15.6  paint   10.3  raster   375  wall   337 ms  | over flat: 204 ms = 1.02 ms/placeholder

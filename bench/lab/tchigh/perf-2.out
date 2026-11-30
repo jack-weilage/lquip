@@ -1,0 +1,10 @@
+flat colour reference: recalc 1.3 µs/el, first frame 204 ms, repaint 164 ms (200 elements)
+method                               recalc µs/el   first-frame ms/el   repaint ms/el   (over flat)
+baseline                                  116.9            1.929            1.524
+lab-tchigh-s149-n10x7                    2109.2            4.371            1.864
+lab-tchigh-s149-n12x8                    2419.0            5.032            2.001
+lab-tchigh-f199-n10x7                    2269.5            4.714            2.138
+lab-tchigh-f199-n12x8                    2839.4            5.400            2.037
+lab-tchigh-f265-n10x7                    2156.1            4.327            2.174
+lab-tchigh-f265-n12x8                    3255.7            5.355            1.706
+lab-tchigh-f318-n12x8                    3364.2            5.536            1.858

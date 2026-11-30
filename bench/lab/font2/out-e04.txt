@@ -1,0 +1,9 @@
+{"shape":"3x2","sigma":0.85,"mode":"mix","cw":3}: ttf 4104 B, woff2 1308 B | tables raw/brotli: COLR 2714/796  CPAL 270/257  OS/2 78/38  cmap 44/40  glyf 216/80  head 54/57  hhea 36/25  hmtx 204/28  loca 204/25  maxp 32/23  name 6/10  post 32/12
+stylesheet with woff2: 3892 raw / 2233 gzip / 1925 br | with ttf: 7618 raw / 2905 gzip / 2170 br | rules only (no font): 2126 raw / 570 br
+div 3895 raw 2237 gzip 1923 br | font woff2 1308 ttf 4104
+picture 4111 raw 2245 gzip 1919 br | font woff2 1308 ttf 4104
+@font-face{font-family:q;src:url(data:font/woff2;base64,<1308 B woff2>)}
+picture:is([a],[b],[c],[d],[e],[f],[g],[h],[i],[j],[k],[l],[m],[n],[o],[p],[q],[r],[s],[t],[u],[v],[w],[x],[y],[z]){display:block;position:relative;container-type:inline-size;overflow:hidden;isolation:isolate;writing-mode:horizontal-tb}
+picture:is([a],[b],[c],[d],[e],[f],[g],[h],[i],[j],[k],[l],[m],[n],[o],[p],[q],[r],[s],[t],[u],[v],[w],[x],[y],[z])::before{all:initial;position:absolute;left:0;top:0;z-index:-1;forced-color-adjust:none;width:calc((var(--w) + .5)*48px);font:32px/1 q;white-space:pre-wrap;line-break:anywhere;direction:ltr;transform-origin:0 0;scale:tan(atan2(100cqw,var(--w)*48px));filter:blur(13.6px) url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg"><filter id="a" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncA type="linear" slope="255"/></feComponentTransfer></filter></svg>#a')}
+picture[a]{--w:1}picture[a]::before{content:attr(a)/""}
+picture[b]{--w:2}picture[b]::before{content:attr(b)/""}

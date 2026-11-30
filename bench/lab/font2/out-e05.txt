@@ -1,0 +1,6 @@
+book means@0.5 rendered at sigma 0.7 (init means / init ls): N12: 8.374 / 8.367 | N24: 6.840 / 6.839 | N96: 4.671 / 4.664 | N192: 3.697 / 3.684
+book means@0.5 rendered at sigma 0.85 (init means / init ls): N12: 8.449 / 8.431 | N24: 6.933 / 6.919 | N96: 4.721 / 4.699 | N192: 3.721 / 3.691
+book means@0.5 rendered at sigma 1 (init means / init ls): N12: 8.549 / 8.537 | N24: 7.043 / 7.038 | N96: 4.808 / 4.784 | N192: 3.792 / 3.750
+book mix@0.85 rendered at sigma 0.7 (init means / init ls): N12: 8.203 / 8.165 | N24: 6.754 / 6.748 | N96: 4.710 / 4.681 | N192: 3.854 / 3.810
+book mix@0.85 rendered at sigma 0.85 (init means / init ls): N12: 8.321 / 8.292 | N24: 6.882 / 6.850 | N96: 4.790 / 4.744 | N192: 3.883 / 3.826
+book mix@0.85 rendered at sigma 1 (init means / init ls): N12: 8.489 / 8.438 | N24: 7.029 / 7.006 | N96: 4.912 / 4.865 | N192: 3.967 / 3.905

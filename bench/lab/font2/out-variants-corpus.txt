@@ -1,0 +1,16 @@
+lab-font2-n96-s05: dE 4.67  ssim 0.855  psnr 21.22  dEBlur 4.51  | 105.8 B/img (max 116) | css 3892B raw / 1925B br | 48 images
+lab-font2-n96-s07: dE 4.49  ssim 0.860  psnr 21.46  dEBlur 3.88  | 105.8 B/img (max 116) | css 3895B raw / 1922B br | 48 images
+lab-font2-n96-s125: dE 4.77  ssim 0.793  psnr 20.90  dEBlur 2.89  | 105.8 B/img (max 116) | css 3893B raw / 1932B br | 48 images
+lab-font2-n24-p32: dE 6.82  ssim 0.615  psnr 18.93  dEBlur 4.78  | 28.1 B/img (max 29) | css 3651B raw / 1751B br | 48 images
+lab-font2-n24-p128: dE 6.61  ssim 0.615  psnr 19.08  dEBlur 4.55  | 28.1 B/img (max 29) | css 4431B raw / 2309B br | 48 images
+lab-font2-n96-p128: dE 4.45  ssim 0.852  psnr 21.42  dEBlur 3.52  | 105.8 B/img (max 116) | css 4431B raw / 2309B br | 48 images
+lab-font2-f-1x1-n24: dE 8.02  ssim 0.389  psnr 17.62  dEBlur 6.01  | 28.6 B/img (max 36) | css 3247B raw / 1421B br | 48 images
+lab-font2-f-2x1-n24: dE 7.58  ssim 0.457  psnr 18.05  dEBlur 5.49  | 28.3 B/img (max 31) | css 3427B raw / 1592B br | 48 images
+lab-font2-f-2x2-n24: dE 7.13  ssim 0.534  psnr 18.43  dEBlur 5.09  | 28.6 B/img (max 36) | css 3703B raw / 1763B br | 48 images
+lab-font2-f-3x2-n24: dE 6.91  ssim 0.573  psnr 18.74  dEBlur 4.82  | 28.1 B/img (max 29) | css 3903B raw / 1915B br | 48 images
+lab-font2-f-3x2p32-n24: dE 7.05  ssim 0.572  psnr 18.65  dEBlur 4.98  | 28.1 B/img (max 29) | css 3543B raw / 1641B br | 48 images
+lab-font2-f-3x2p16-n24: dE 7.39  ssim 0.568  psnr 18.40  dEBlur 5.33  | 28.1 B/img (max 29) | css 3383B raw / 1525B br | 48 images
+lab-font2-f-3x2k64-n24: dE 7.12  ssim 0.567  psnr 18.59  dEBlur 5.05  | 28.1 B/img (max 29) | css 3751B raw / 1795B br | 48 images
+lab-font2-f-1x1-n96: dE 5.83  ssim 0.640  psnr 19.57  dEBlur 3.63  | 100.8 B/img (max 109) | css 3247B raw / 1421B br | 48 images
+lab-font2-f-2x2-n96: dE 4.92  ssim 0.787  psnr 20.68  dEBlur 3.20  | 100.8 B/img (max 109) | css 3703B raw / 1763B br | 48 images
+lab-font2-f-3x2p32-n96: dE 4.91  ssim 0.829  psnr 20.87  dEBlur 3.62  | 105.8 B/img (max 116) | css 3543B raw / 1641B br | 48 images

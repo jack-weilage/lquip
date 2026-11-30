@@ -1,4 +1,4 @@
-// Usage: bun bench/run.mjs <method-id> [--images a,b,c] [--sheet] [--per-image]
+// Usage: bun bench/run.mjs <method-id> [--images a,b,c] [--sheet] [--per-image] [--corpus holdout]
 // Renders the method in Chromium over the corpus, prints aggregate scores and writes
 // bench/out/<id>/results.json plus one render per image.
 import { contactSheet, runMethod } from "./lib/harness.mjs";
@@ -15,7 +15,8 @@ if (!id) {
 	process.exit(1);
 }
 const filter = option("images")?.split(",");
-const result = await runMethod(id, { filter });
+const corpus = option("corpus") ?? "corpus";
+const result = await runMethod(id, { filter, corpus });
 if (flag("per-image")) {
 	for (const r of result.perImage) {
 		console.log(
@@ -23,4 +24,4 @@ if (flag("per-image")) {
 		);
 	}
 }
-if (flag("sheet")) console.log("sheet:", await contactSheet([id], { filter }));
+if (flag("sheet")) console.log("sheet:", await contactSheet([id], { filter, corpus }));

@@ -20,11 +20,11 @@ Create `bench/methods/<id>.mjs`:
 ```js
 export const id = "my-method";
 export const description = "one line";
-export const bits = 32;            // information bits per image (optional, for the report)
-export const element = "img";      // "img" (default) or "div". Pseudo-elements do not exist on <img>.
-export const css = `[style*="--lqip:"]{ ... }`;   // the decoder stylesheet: a one-time cost
+export const bits = 32; // information bits per image (optional, for the report)
+export const element = "img"; // "img" (default) or "div". Pseudo-elements do not exist on <img>.
+export const css = `[style*="--lqip:"]{ ... }`; // the decoder stylesheet: a one-time cost
 export async function encode(imagePath, { sharp, name }) {
-	return { style: "--lqip:12345" };              // and/or { attrs: {"data-l": "…"}, inner: "<i></i>" }
+	return { style: "--lqip:12345" }; // and/or { attrs: {"data-l": "…"}, inner: "<i></i>" }
 }
 ```
 
@@ -36,12 +36,12 @@ Rules for a method to count as CSS-only: no JavaScript on the client, no `url()`
 
 Placeholders are rendered at 384px on the longest side and compared with the source:
 
-| metric | meaning | better |
-| --- | --- | --- |
-| `dE` | mean Oklab ΔE×100 at 32px on the longest side (≈2 is a just-noticeable difference) | lower |
-| `ssim` | luma SSIM at 32px | higher |
-| `psnr` | sRGB PSNR in dB at 64px | higher |
-| `dEBlur` | mean Oklab ΔE×100 at 64px against the source blurred with σ = 3% of the longest side | lower |
+| metric   | meaning                                                                              | better |
+| -------- | ------------------------------------------------------------------------------------ | ------ |
+| `dE`     | mean Oklab ΔE×100 at 32px on the longest side (≈2 is a just-noticeable difference)   | lower  |
+| `ssim`   | luma SSIM at 32px                                                                    | higher |
+| `psnr`   | sRGB PSNR in dB at 64px                                                              | higher |
+| `dEBlur` | mean Oklab ΔE×100 at 64px against the source blurred with σ = 3% of the longest side | lower  |
 
 `oracle-*` methods are not CSS. They bypass the browser to show what an unquantised W×H colour grid (bicubic upscale) or a pure Gaussian blur would score, as calibration for how much headroom a given resolution has.
 

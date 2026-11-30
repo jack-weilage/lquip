@@ -1,0 +1,67 @@
+shape kernel | LS-oklab | L1-oklab | LS-srgb
+2x2 box       | dE 11.15 ssim 0.186 psnr 15.89 dEBlur 9.32 | dE 10.75 ssim 0.187 psnr 15.65 dEBlur 9.09 | dE 11.17 ssim 0.186 psnr 15.90 dEBlur 9.34
+2x2 lin       | dE 10.58 ssim 0.228 psnr 16.29 dEBlur 8.69 | dE 10.23 ssim 0.233 psnr 16.07 dEBlur 8.51 | dE 10.60 ssim 0.228 psnr 16.30 dEBlur 8.70
+2x2 linc      | dE 10.74 ssim 0.213 psnr 16.21 dEBlur 8.88 | dE 10.36 ssim 0.220 psnr 16.00 dEBlur 8.65 | dE 10.76 ssim 0.213 psnr 16.22 dEBlur 8.90
+2x2 smooth    | dE 10.63 ssim 0.225 psnr 16.25 dEBlur 8.74 | dE 10.28 ssim 0.230 psnr 16.02 dEBlur 8.55 | dE 10.65 ssim 0.225 psnr 16.26 dEBlur 8.75
+2x2 cub       | dE 10.58 ssim 0.228 psnr 16.29 dEBlur 8.69 | dE 10.22 ssim 0.233 psnr 16.08 dEBlur 8.50 | dE 10.59 ssim 0.227 psnr 16.30 dEBlur 8.70
+2x2 cubc      | dE 10.66 ssim 0.219 psnr 16.26 dEBlur 8.79 | dE 10.29 ssim 0.225 psnr 16.05 dEBlur 8.57 | dE 10.68 ssim 0.218 psnr 16.26 dEBlur 8.80
+2x2 bsp       | dE 10.61 ssim 0.223 psnr 16.29 dEBlur 8.72 | dE 10.24 ssim 0.229 psnr 16.07 dEBlur 8.52 | dE 10.62 ssim 0.223 psnr 16.29 dEBlur 8.74
+2x2 bspc      | dE 10.70 ssim 0.216 psnr 16.24 dEBlur 8.83 | dE 10.32 ssim 0.223 psnr 16.03 dEBlur 8.60 | dE 10.72 ssim 0.216 psnr 16.24 dEBlur 8.84
+2x2 gauss0.5  | dE 10.58 ssim 0.226 psnr 16.29 dEBlur 8.69 | dE 10.22 ssim 0.231 psnr 16.08 dEBlur 8.50 | dE 10.60 ssim 0.225 psnr 16.30 dEBlur 8.71
+2x2 gauss0.7  | dE 10.65 ssim 0.219 psnr 16.26 dEBlur 8.77 | dE 10.27 ssim 0.226 psnr 16.05 dEBlur 8.56 | dE 10.66 ssim 0.219 psnr 16.27 dEBlur 8.79
+2x2 cos       | dE 10.61 ssim 0.223 psnr 16.29 dEBlur 8.72 | dE 10.24 ssim 0.229 psnr 16.07 dEBlur 8.52 | dE 10.62 ssim 0.223 psnr 16.29 dEBlur 8.74
+3x2 box       | dE 10.37 ssim 0.212 psnr 16.31 dEBlur 8.48 | dE 9.97 ssim 0.210 psnr 16.04 dEBlur 8.25 | dE 10.39 ssim 0.211 psnr 16.32 dEBlur 8.50
+3x2 lin       | dE 9.61 ssim 0.271 psnr 16.87 dEBlur 7.60 | dE 9.30 ssim 0.274 psnr 16.63 dEBlur 7.47 | dE 9.63 ssim 0.271 psnr 16.88 dEBlur 7.62
+3x2 linc      | dE 9.71 ssim 0.257 psnr 16.81 dEBlur 7.72 | dE 9.39 ssim 0.262 psnr 16.58 dEBlur 7.57 | dE 9.74 ssim 0.257 psnr 16.82 dEBlur 7.74
+3x2 smooth    | dE 9.69 ssim 0.264 psnr 16.80 dEBlur 7.71 | dE 9.36 ssim 0.267 psnr 16.55 dEBlur 7.55 | dE 9.71 ssim 0.264 psnr 16.81 dEBlur 7.72
+3x2 cub       | dE 9.59 ssim 0.271 psnr 16.89 dEBlur 7.57 | dE 9.28 ssim 0.273 psnr 16.65 dEBlur 7.44 | dE 9.61 ssim 0.270 psnr 16.90 dEBlur 7.59
+3x2 cubc      | dE 9.63 ssim 0.262 psnr 16.86 dEBlur 7.62 | dE 9.32 ssim 0.266 psnr 16.63 dEBlur 7.48 | dE 9.65 ssim 0.262 psnr 16.87 dEBlur 7.65
+3x2 bsp       | dE 9.56 ssim 0.269 psnr 16.91 dEBlur 7.54 | dE 9.25 ssim 0.272 psnr 16.68 dEBlur 7.41 | dE 9.58 ssim 0.268 psnr 16.92 dEBlur 7.56
+3x2 bspc      | dE 9.65 ssim 0.261 psnr 16.85 dEBlur 7.65 | dE 9.33 ssim 0.265 psnr 16.62 dEBlur 7.50 | dE 9.67 ssim 0.260 psnr 16.86 dEBlur 7.67
+3x2 gauss0.5  | dE 9.58 ssim 0.269 psnr 16.89 dEBlur 7.56 | dE 9.26 ssim 0.272 psnr 16.66 dEBlur 7.42 | dE 9.60 ssim 0.269 psnr 16.90 dEBlur 7.58
+3x2 gauss0.7  | dE 9.59 ssim 0.265 psnr 16.89 dEBlur 7.58 | dE 9.28 ssim 0.269 psnr 16.66 dEBlur 7.44 | dE 9.61 ssim 0.265 psnr 16.90 dEBlur 7.60
+3x2 cos       | dE 9.55 ssim 0.269 psnr 16.91 dEBlur 7.54 | dE 9.25 ssim 0.272 psnr 16.68 dEBlur 7.40 | dE 9.57 ssim 0.268 psnr 16.93 dEBlur 7.56
+4x3 box       | dE 8.74 ssim 0.325 psnr 17.25 dEBlur 6.80 | dE 8.39 ssim 0.335 psnr 16.99 dEBlur 6.71 | dE 8.74 ssim 0.326 psnr 17.27 dEBlur 6.80
+4x3 lin       | dE 8.15 ssim 0.386 psnr 17.85 dEBlur 6.03 | dE 7.85 ssim 0.390 psnr 17.59 dEBlur 5.94 | dE 8.17 ssim 0.388 psnr 17.87 dEBlur 6.04
+4x3 linc      | dE 8.32 ssim 0.361 psnr 17.74 dEBlur 6.22 | dE 8.02 ssim 0.365 psnr 17.47 dEBlur 6.11 | dE 8.35 ssim 0.361 psnr 17.75 dEBlur 6.24
+4x3 smooth    | dE 8.17 ssim 0.387 psnr 17.81 dEBlur 6.08 | dE 7.87 ssim 0.393 psnr 17.56 dEBlur 6.00 | dE 8.18 ssim 0.388 psnr 17.83 dEBlur 6.09
+4x3 cub       | dE 8.10 ssim 0.389 psnr 17.88 dEBlur 5.98 | dE 7.80 ssim 0.393 psnr 17.61 dEBlur 5.89 | dE 8.12 ssim 0.390 psnr 17.90 dEBlur 5.99
+4x3 cubc      | dE 8.24 ssim 0.365 psnr 17.79 dEBlur 6.13 | dE 7.93 ssim 0.369 psnr 17.51 dEBlur 6.02 | dE 8.27 ssim 0.366 psnr 17.80 dEBlur 6.16
+4x3 bsp       | dE 8.12 ssim 0.381 psnr 17.88 dEBlur 5.99 | dE 7.81 ssim 0.385 psnr 17.60 dEBlur 5.88 | dE 8.14 ssim 0.382 psnr 17.90 dEBlur 6.01
+4x3 bspc      | dE 8.26 ssim 0.362 psnr 17.79 dEBlur 6.15 | dE 7.95 ssim 0.366 psnr 17.51 dEBlur 6.04 | dE 8.29 ssim 0.363 psnr 17.80 dEBlur 6.18
+4x3 gauss0.5  | dE 8.10 ssim 0.387 psnr 17.88 dEBlur 5.97 | dE 7.79 ssim 0.391 psnr 17.61 dEBlur 5.87 | dE 8.11 ssim 0.388 psnr 17.90 dEBlur 5.99
+4x3 gauss0.7  | dE 8.15 ssim 0.375 psnr 17.86 dEBlur 6.03 | dE 7.85 ssim 0.379 psnr 17.58 dEBlur 5.92 | dE 8.18 ssim 0.376 psnr 17.88 dEBlur 6.05
+4x3 cos       | dE 8.14 ssim 0.377 psnr 17.88 dEBlur 6.01 | dE 7.83 ssim 0.380 psnr 17.60 dEBlur 5.90 | dE 8.16 ssim 0.378 psnr 17.89 dEBlur 6.03
+6x4 box       | dE 7.64 ssim 0.434 psnr 17.99 dEBlur 5.59 | dE 7.32 ssim 0.439 psnr 17.69 dEBlur 5.63 | dE 7.64 ssim 0.435 psnr 18.00 dEBlur 5.58
+6x4 lin       | dE 6.91 ssim 0.513 psnr 18.83 dEBlur 4.67 | dE 6.64 ssim 0.511 psnr 18.55 dEBlur 4.66 | dE 6.94 ssim 0.515 psnr 18.85 dEBlur 4.69
+6x4 linc      | dE 7.06 ssim 0.478 psnr 18.71 dEBlur 4.79 | dE 6.79 ssim 0.475 psnr 18.42 dEBlur 4.77 | dE 7.09 ssim 0.480 psnr 18.73 dEBlur 4.83
+6x4 smooth    | dE 6.96 ssim 0.511 psnr 18.74 dEBlur 4.76 | dE 6.68 ssim 0.510 psnr 18.47 dEBlur 4.76 | dE 6.98 ssim 0.513 psnr 18.75 dEBlur 4.77
+6x4 cub       | dE 6.87 ssim 0.515 psnr 18.87 dEBlur 4.60 | dE 6.60 ssim 0.513 psnr 18.60 dEBlur 4.59 | dE 6.90 ssim 0.517 psnr 18.89 dEBlur 4.63
+6x4 cubc      | dE 6.99 ssim 0.482 psnr 18.78 dEBlur 4.71 | dE 6.71 ssim 0.479 psnr 18.48 dEBlur 4.68 | dE 7.03 ssim 0.485 psnr 18.80 dEBlur 4.75
+6x4 bsp       | dE 6.87 ssim 0.506 psnr 18.91 dEBlur 4.58 | dE 6.60 ssim 0.503 psnr 18.62 dEBlur 4.56 | dE 6.90 ssim 0.508 psnr 18.93 dEBlur 4.61
+6x4 bspc      | dE 6.98 ssim 0.482 psnr 18.82 dEBlur 4.70 | dE 6.70 ssim 0.480 psnr 18.52 dEBlur 4.65 | dE 7.02 ssim 0.485 psnr 18.84 dEBlur 4.73
+6x4 gauss0.5  | dE 6.87 ssim 0.512 psnr 18.87 dEBlur 4.60 | dE 6.60 ssim 0.510 psnr 18.60 dEBlur 4.59 | dE 6.89 ssim 0.514 psnr 18.89 dEBlur 4.62
+6x4 gauss0.7  | dE 6.89 ssim 0.500 psnr 18.90 dEBlur 4.60 | dE 6.62 ssim 0.497 psnr 18.60 dEBlur 4.57 | dE 6.93 ssim 0.502 psnr 18.92 dEBlur 4.63
+6x4 cos       | dE 6.88 ssim 0.499 psnr 18.92 dEBlur 4.59 | dE 6.60 ssim 0.497 psnr 18.62 dEBlur 4.55 | dE 6.91 ssim 0.502 psnr 18.94 dEBlur 4.62
+8x6 box       | dE 6.29 ssim 0.579 psnr 19.02 dEBlur 4.39 | dE 6.03 ssim 0.579 psnr 18.78 dEBlur 4.54 | dE 6.29 ssim 0.579 psnr 19.03 dEBlur 4.38
+8x6 lin       | dE 5.59 ssim 0.659 psnr 20.10 dEBlur 3.36 | dE 5.36 ssim 0.651 psnr 19.82 dEBlur 3.46 | dE 5.60 ssim 0.662 psnr 20.14 dEBlur 3.36
+8x6 linc      | dE 5.74 ssim 0.620 psnr 19.92 dEBlur 3.46 | dE 5.50 ssim 0.614 psnr 19.67 dEBlur 3.55 | dE 5.75 ssim 0.623 psnr 19.95 dEBlur 3.46
+8x6 smooth    | dE 5.64 ssim 0.653 psnr 19.99 dEBlur 3.46 | dE 5.41 ssim 0.645 psnr 19.73 dEBlur 3.57 | dE 5.64 ssim 0.655 psnr 20.02 dEBlur 3.47
+8x6 cub       | dE 5.56 ssim 0.662 psnr 20.16 dEBlur 3.27 | dE 5.32 ssim 0.655 psnr 19.88 dEBlur 3.37 | dE 5.57 ssim 0.665 psnr 20.19 dEBlur 3.28
+8x6 cubc      | dE 5.68 ssim 0.626 psnr 20.00 dEBlur 3.38 | dE 5.44 ssim 0.620 psnr 19.73 dEBlur 3.46 | dE 5.69 ssim 0.629 psnr 20.03 dEBlur 3.39
+8x6 bsp       | dE 5.55 ssim 0.659 psnr 20.22 dEBlur 3.22 | dE 5.31 ssim 0.652 psnr 19.94 dEBlur 3.28 | dE 5.56 ssim 0.662 psnr 20.25 dEBlur 3.23
+8x6 bspc      | dE 5.67 ssim 0.629 psnr 20.07 dEBlur 3.35 | dE 5.43 ssim 0.623 psnr 19.79 dEBlur 3.40 | dE 5.68 ssim 0.633 psnr 20.10 dEBlur 3.36
+8x6 gauss0.5  | dE 5.55 ssim 0.661 psnr 20.16 dEBlur 3.26 | dE 5.31 ssim 0.654 psnr 19.88 dEBlur 3.35 | dE 5.56 ssim 0.664 psnr 20.20 dEBlur 3.27
+8x6 gauss0.7  | dE 5.56 ssim 0.655 psnr 20.21 dEBlur 3.23 | dE 5.32 ssim 0.648 psnr 19.93 dEBlur 3.28 | dE 5.58 ssim 0.658 psnr 20.25 dEBlur 3.24
+8x6 cos       | dE 5.59 ssim 0.649 psnr 20.22 dEBlur 3.25 | dE 5.34 ssim 0.644 psnr 19.93 dEBlur 3.28 | dE 5.61 ssim 0.653 psnr 20.26 dEBlur 3.26
+12x8 box       | dE 5.09 ssim 0.712 psnr 19.95 dEBlur 3.67 | - | dE 5.09 ssim 0.712 psnr 19.96 dEBlur 3.66
+12x8 lin       | dE 4.42 ssim 0.786 psnr 21.37 dEBlur 2.54 | - | dE 4.43 ssim 0.788 psnr 21.40 dEBlur 2.54
+12x8 linc      | dE 4.47 ssim 0.762 psnr 21.24 dEBlur 2.60 | - | dE 4.49 ssim 0.764 psnr 21.27 dEBlur 2.61
+12x8 smooth    | dE 4.48 ssim 0.780 psnr 21.24 dEBlur 2.69 | - | dE 4.49 ssim 0.782 psnr 21.27 dEBlur 2.69
+12x8 cub       | dE 4.38 ssim 0.790 psnr 21.45 dEBlur 2.46 | - | dE 4.39 ssim 0.792 psnr 21.48 dEBlur 2.47
+12x8 cubc      | dE 4.44 ssim 0.765 psnr 21.33 dEBlur 2.48 | - | dE 4.45 ssim 0.767 psnr 21.36 dEBlur 2.49
+12x8 bsp       | dE 4.37 ssim 0.789 psnr 21.52 dEBlur 2.38 | - | dE 4.38 ssim 0.792 psnr 21.55 dEBlur 2.39
+12x8 bspc      | dE 4.45 ssim 0.768 psnr 21.39 dEBlur 2.42 | - | dE 4.46 ssim 0.770 psnr 21.43 dEBlur 2.43
+12x8 gauss0.5  | dE 4.37 ssim 0.789 psnr 21.45 dEBlur 2.46 | - | dE 4.38 ssim 0.792 psnr 21.48 dEBlur 2.46
+12x8 gauss0.7  | dE 4.38 ssim 0.787 psnr 21.51 dEBlur 2.36 | - | dE 4.39 ssim 0.790 psnr 21.55 dEBlur 2.38
+12x8 cos       | dE 4.43 ssim 0.778 psnr 21.51 dEBlur 2.37 | - | dE 4.44 ssim 0.781 psnr 21.55 dEBlur 2.39

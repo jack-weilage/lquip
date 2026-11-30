@@ -1,4 +1,4 @@
-// Usage: bun bench/compare.mjs [--sheet a,b,c] [--images x,y]
+// Usage: bun bench/compare.mjs [--sheet a,b,c] [--images x,y] [--corpus holdout] [--no-lab]
 // Prints a table of every method with a full-corpus results.json, sorted by dE.
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -9,11 +9,14 @@ const option = (name) => {
 	const index = args.indexOf(`--${name}`);
 	return index === -1 ? undefined : args[index + 1];
 };
+const corpus = option("corpus") ?? "corpus";
+const resultsFile = corpus === "corpus" ? "results.json" : `results.${corpus}.json`;
 const rows = [];
 for (const entry of await readdir(OUT_DIR, { withFileTypes: true })) {
 	if (!entry.isDirectory()) continue;
+	if (args.includes("--no-lab") && entry.name.startsWith("lab-")) continue;
 	try {
-		rows.push(JSON.parse(await readFile(join(OUT_DIR, entry.name, "results.json"), "utf8")));
+		rows.push(JSON.parse(await readFile(join(OUT_DIR, entry.name, resultsFile), "utf8")));
 	} catch {}
 }
 rows.sort((a, b) => a.aggregate.dE - b.aggregate.dE);
@@ -52,5 +55,5 @@ const sheet = option("sheet");
 if (sheet)
 	console.log(
 		"sheet:",
-		await contactSheet(sheet.split(","), { filter: option("images")?.split(",") }),
+		await contactSheet(sheet.split(","), { filter: option("images")?.split(","), corpus }),
 	);

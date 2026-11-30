@@ -1,0 +1,40 @@
+seps-16 ideal            | dE 10.55 ssim 0.271 psnr 16.07 dEBlur 8.81 | L(0,0):3 L(0,1):2 L(1,0):2 L(0,2):1 L(2,0):1 b(0,0):3 a(0,0):2
+seps-16 cross 3+4 stops | dE 10.61 ssim 0.267 psnr 16.00 dEBlur 8.86
+seps-16 cross 4+5 stops | dE 10.59 ssim 0.271 psnr 16.03 dEBlur 8.85
+seps-16 cross 5+6 stops | dE 10.58 ssim 0.270 psnr 16.03 dEBlur 8.84
+seps-16 cross 6+8 stops | dE 10.58 ssim 0.271 psnr 16.03 dEBlur 8.85
+seps-16 cross 8+10 stops | dE 10.58 ssim 0.270 psnr 16.01 dEBlur 8.85
+seps-20 ideal            | dE 10.05 ssim 0.307 psnr 16.38 dEBlur 8.23 | L(0,0):3 L(0,1):3 L(1,0):2 L(0,2):2 L(2,0):1 L(0,3):1 b(0,0):3 a(0,0):3
+seps-20 cross 3+4 stops | dE 10.13 ssim 0.307 psnr 16.31 dEBlur 8.32
+seps-20 cross 4+5 stops | dE 10.10 ssim 0.304 psnr 16.34 dEBlur 8.29
+seps-20 cross 5+6 stops | dE 10.08 ssim 0.307 psnr 16.35 dEBlur 8.27
+seps-20 cross 6+8 stops | dE 10.08 ssim 0.307 psnr 16.36 dEBlur 8.27
+seps-20 cross 8+10 stops | dE 10.08 ssim 0.307 psnr 16.34 dEBlur 8.27
+seps-24 ideal            | dE 9.53 ssim 0.336 psnr 16.62 dEBlur 7.72 | L(0,0):4 L(0,1):3 L(1,0):2 L(0,2):2 L(2,0):2 L(0,3):2 b(0,0):3 L(0,4):1 a(0,0):3
+seps-24 cross 3+4 stops | dE 9.70 ssim 0.324 psnr 16.51 dEBlur 7.90
+seps-24 cross 4+5 stops | dE 9.58 ssim 0.332 psnr 16.57 dEBlur 7.79
+seps-24 cross 5+6 stops | dE 9.56 ssim 0.334 psnr 16.61 dEBlur 7.76
+seps-24 cross 6+8 stops | dE 9.57 ssim 0.332 psnr 16.59 dEBlur 7.76
+seps-24 cross 8+10 stops | dE 9.57 ssim 0.333 psnr 16.60 dEBlur 7.76
+seps-28 ideal            | dE 9.30 ssim 0.356 psnr 16.77 dEBlur 7.47 | L(0,0):4 L(0,1):3 L(1,0):3 L(0,2):3 L(2,0):2 L(0,3):2 b(0,0):3 L(0,4):1 L(4,0):1 L(3,0):1 a(0,0):3
+seps-28 cross 3+4 stops | dE 9.58 ssim 0.325 psnr 16.54 dEBlur 7.80
+seps-28 cross 4+5 stops | dE 9.41 ssim 0.348 psnr 16.66 dEBlur 7.63
+seps-28 cross 5+6 stops | dE 9.33 ssim 0.357 psnr 16.73 dEBlur 7.52
+seps-28 cross 6+8 stops | dE 9.34 ssim 0.352 psnr 16.72 dEBlur 7.52
+seps-28 cross 8+10 stops | dE 9.33 ssim 0.352 psnr 16.72 dEBlur 7.52
+seps-32 ideal            | dE 9.12 ssim 0.375 psnr 16.86 dEBlur 7.27 | L(0,0):4 L(0,1):4 L(1,0):3 L(0,2):3 L(2,0):3 L(0,3):2 b(0,0):3 L(0,4):2 L(4,0):1 L(3,0):1 a(0,0):3 L(0,5):1
+seps-32 cross 3+4 stops | dE 9.51 ssim 0.330 psnr 16.58 dEBlur 7.71
+seps-32 cross 4+5 stops | dE 9.29 ssim 0.359 psnr 16.77 dEBlur 7.46
+seps-32 cross 5+6 stops | dE 9.16 ssim 0.375 psnr 16.86 dEBlur 7.32
+seps-32 cross 6+8 stops | dE 9.16 ssim 0.376 psnr 16.85 dEBlur 7.30
+seps-32 cross 8+10 stops | dE 9.15 ssim 0.377 psnr 16.86 dEBlur 7.30
+seps-40 ideal            | dE 8.88 ssim 0.411 psnr 17.07 dEBlur 7.04 | L(0,0):5 L(0,1):4 L(1,0):3 L(0,2):3 L(2,0):3 L(0,3):2 b(0,0):3 L(0,4):2 L(4,0):2 L(3,0):2 a(0,0):3 L(0,5):2 L(6,0):1 L(0,6):1 L(5,0):1 L(0,7):1
+seps-40 cross 3+4 stops | dE 9.47 ssim 0.334 psnr 16.59 dEBlur 7.67
+seps-40 cross 4+5 stops | dE 9.20 ssim 0.370 psnr 16.78 dEBlur 7.38
+seps-40 cross 5+6 stops | dE 9.04 ssim 0.386 psnr 16.89 dEBlur 7.20
+seps-40 cross 6+8 stops | dE 8.96 ssim 0.405 psnr 16.98 dEBlur 7.16
+seps-40 cross 8+10 stops | dE 8.91 ssim 0.409 psnr 17.01 dEBlur 7.10
+
+real	0m19.728s
+user	0m22.012s
+sys	0m4.779s

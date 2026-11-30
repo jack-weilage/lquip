@@ -1,0 +1,11 @@
+rvq 20b stages[5,5,5,5] dim 24 | L2-enc dE | L1-refined dE 10.23 ssim 0.329 psnr 16.22 dEBlur 8.51 | coefMSE train 54.0 corpus 76.6 | codebook constants 3072
+rvq 20b stages[4,4,4,4,4] dim 24 | L2-enc dE | L1-refined dE 10.03 ssim 0.349 psnr 16.46 dEBlur 8.30 | coefMSE train 60.3 corpus 75.1 | codebook constants 1920
+rvq 20b stages[7,7,6] dim 24 | L2-enc dE | L1-refined dE 10.15 ssim 0.333 psnr 16.30 dEBlur 8.40 | coefMSE train 39.0 corpus 76.2 | codebook constants 7680
+rvq 32b stages[4,4,4,4,4,4,4,4] dim 30 | L2-enc dE | L1-refined dE 9.31 ssim 0.392 psnr 17.02 dEBlur 7.45 | coefMSE train 41.7 corpus 58.7 | codebook constants 3840
+scalar 20b round dE 10.37 ssim 0.332 psnr 16.37 dEBlur 8.57 | cd1 dE 10.21 ssim 0.331 psnr 16.29 dEBlur 8.46
+scalar 32b round dE 9.28 ssim 0.397 psnr 17.08 dEBlur 7.32 | cd1 dE 9.09 ssim 0.396 psnr 17.00 dEBlur 7.19
+scalar 48b round dE 8.62 ssim 0.462 psnr 17.63 dEBlur 6.64 | cd1 dE 8.43 ssim 0.460 psnr 17.46 dEBlur 6.54
+
+real	0m9.092s
+user	0m9.639s
+sys	0m0.844s

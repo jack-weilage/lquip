@@ -1,0 +1,11 @@
+pcag-20 nodes L 4x3 ab 1x1 | ideal 9.87 | per-aspect matrix, transposed nodes for portrait 10.10 | per-aspect, stretched 10.13 | ONE fixed matrix, stretched: dE 10.13 ssim 0.307 psnr 16.30 dEBlur 8.35
+pcag-20 nodes L 5x4 ab 1x1 | ideal 9.87 | per-aspect matrix, transposed nodes for portrait 9.94 | per-aspect, stretched 9.93 | ONE fixed matrix, stretched: dE 9.93 ssim 0.334 psnr 16.43 dEBlur 8.14
+pcag-20 nodes L 5x4 ab 2x2 | ideal 9.87 | per-aspect matrix, transposed nodes for portrait 9.91 | per-aspect, stretched 9.90 | ONE fixed matrix, stretched: dE 9.90 ssim 0.333 psnr 16.43 dEBlur 8.13
+pcag-32 nodes L 6x4 ab 2x2 | ideal 8.95 | per-aspect matrix, transposed nodes for portrait 9.03 | per-aspect, stretched 9.04 | ONE fixed matrix, stretched: dE 9.04 ssim 0.387 psnr 16.98 dEBlur 7.19
+pcag-48 nodes L 6x4 ab 2x2 | ideal 8.21 | per-aspect matrix, transposed nodes for portrait 8.42 | per-aspect, stretched 8.45 | ONE fixed matrix, stretched: dE 8.45 ssim 0.417 psnr 17.35 dEBlur 6.55
+pcag-48 nodes L 8x6 ab 2x2 | ideal 8.21 | per-aspect matrix, transposed nodes for portrait 8.26 | per-aspect, stretched 8.27 | ONE fixed matrix, stretched: dE 8.27 ssim 0.457 psnr 17.52 dEBlur 6.35
+pcag-64 nodes L 8x6 ab 2x2 | ideal 7.60 | per-aspect matrix, transposed nodes for portrait 7.73 | per-aspect, stretched 7.74 | ONE fixed matrix, stretched: dE 7.75 ssim 0.494 psnr 17.94 dEBlur 5.77
+pcag-96 nodes L 8x6 ab 2x2 | ideal 6.96 | per-aspect matrix, transposed nodes for portrait 7.13 | per-aspect, stretched 7.14 | ONE fixed matrix, stretched: dE 7.14 ssim 0.554 psnr 18.37 dEBlur 5.15
+pcag-96 nodes L 12x8 ab 2x2 | ideal 6.96 | per-aspect matrix, transposed nodes for portrait 7.01 | per-aspect, stretched 7.02 | ONE fixed matrix, stretched: dE 7.02 ssim 0.582 psnr 18.54 dEBlur 5.07
+pcag-128 nodes L 12x8 ab 3x2 | ideal 6.51 | per-aspect matrix, transposed nodes for portrait 6.58 | per-aspect, stretched 6.59 | ONE fixed matrix, stretched: dE 6.59 ssim 0.627 psnr 18.93 dEBlur 4.69
+dctg-48 nodes L 8x6 ab 2x2 | ideal 8.32 | per-aspect matrix, transposed nodes for portrait 8.37 | per-aspect, stretched 8.38 | ONE fixed matrix, stretched: dE 8.38 ssim 0.429 psnr 17.45 dEBlur 6.47

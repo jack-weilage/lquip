@@ -1,0 +1,5 @@
+# Regenerable training thumbnails and cached third-party web pages.
+codec/train/
+codec/trainp/
+codec/train-excluded/
+priorart/web/

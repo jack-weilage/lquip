@@ -38,13 +38,18 @@ const COLUMNS = 8;
 /** A 1×1 transparent GIF, so <img> placeholders are rendered without a broken image icon. */
 const BLANK_GIF = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==";
 
-export async function loadCorpus(filter) {
-	const files = (await readdir(CORPUS_DIR)).filter((f) => /\.(jpe?g|png|webp)$/.test(f)).sort();
+/**
+ * Lists the images of a set: "corpus" (the default, used while developing a method) or "holdout"
+ * (COCO val2017 photos that no method was tuned against, for final scoring).
+ */
+export async function loadCorpus(filter, corpus = "corpus") {
+	const corpusDir = join(BENCH_DIR, "images", corpus);
+	const files = (await readdir(corpusDir)).filter((f) => /\.(jpe?g|png|webp)$/.test(f)).sort();
 	const images = [];
 	for (const file of files) {
 		const name = parse(file).name;
 		if (filter && !filter.includes(name)) continue;
-		const path = join(CORPUS_DIR, file);
+		const path = join(corpusDir, file);
 		const meta = await sharp(path).metadata();
 		const scale = RENDER_LONG / Math.max(meta.width, meta.height);
 		images.push({
@@ -290,9 +295,12 @@ function mean(values) {
 // ---------------------------------------------------------------------------------------------
 // Running a method end to end
 
-export async function runMethod(id, { filter, save = true, quiet = false } = {}) {
+export async function runMethod(
+	id,
+	{ filter, save = true, quiet = false, corpus = "corpus" } = {},
+) {
 	const method = await loadMethod(id);
-	const images = await loadCorpus(filter);
+	const images = await loadCorpus(filter, corpus);
 	const ctx = { sharp };
 	let renders;
 	const payloads = [];
@@ -346,6 +354,7 @@ export async function runMethod(id, { filter, save = true, quiet = false } = {})
 	};
 	const result = {
 		id: method.id,
+		corpus,
 		description: method.description ?? "",
 		element: method.element,
 		oracle: Boolean(method.renderPixels),
@@ -362,7 +371,14 @@ export async function runMethod(id, { filter, save = true, quiet = false } = {})
 		const dir = join(OUT_DIR, method.id);
 		await mkdir(join(dir, "renders"), { recursive: true });
 		await writeFile(
-			join(dir, filter ? "results.partial.json" : "results.json"),
+			join(
+				dir,
+				filter
+					? "results.partial.json"
+					: corpus === "corpus"
+						? "results.json"
+						: `results.${corpus}.json`,
+			),
 			JSON.stringify(result, null, "\t"),
 		);
 		for (let index = 0; index < images.length; index++) {
@@ -386,8 +402,8 @@ export function printResult(result) {
 }
 
 /** Builds a contact sheet: one row per image, columns are the source then each method's render. */
-export async function contactSheet(ids, { filter, tile = 192, output } = {}) {
-	const images = await loadCorpus(filter);
+export async function contactSheet(ids, { filter, tile = 192, output, corpus = "corpus" } = {}) {
+	const images = await loadCorpus(filter, corpus);
 	const gap = 6;
 	const columns = ids.length + 1;
 	const perRow = Math.max(1, Math.floor(2400 / (columns * (tile + gap) + 18)));

@@ -1,0 +1,21 @@
+ 20b endpoints 3/2/3 ×2 + 2x2@1 | independent dE 12.08 ssim 0.222 psnr 15.30 dEBlur 10.43 | joint dE 11.62 ssim 0.216 psnr 15.48 dEBlur 9.99
+ 20b endpoints 3/1/2 ×2 + 2x2@2 | independent dE 15.01 ssim 0.221 psnr 12.49 dEBlur 13.59 | joint dE 12.29 ssim 0.212 psnr 14.92 dEBlur 10.69
+ 20b endpoints 3/2/2 ×2 + 3x2@1 | independent dE 12.65 ssim 0.258 psnr 14.90 dEBlur 11.18 | joint dE 11.59 ssim 0.247 psnr 15.45 dEBlur 10.01
+ 32b endpoints 4/3/3 ×2 + 3x2@2 | independent dE 10.38 ssim 0.265 psnr 16.37 dEBlur 8.52 | joint dE 9.97 ssim 0.267 psnr 16.35 dEBlur 8.18
+ 32b endpoints 4/3/3 ×2 + 4x3@1 | independent dE 12.17 ssim 0.329 psnr 15.22 dEBlur 10.86 | joint dE 9.84 ssim 0.319 psnr 16.49 dEBlur 8.08
+ 32b endpoints 3/2/2 ×2 + 3x3@2 | independent dE 10.58 ssim 0.336 psnr 16.20 dEBlur 8.81 | joint dE 9.85 ssim 0.330 psnr 16.43 dEBlur 8.14
+ 48b endpoints 5/3/4 ×2 + 4x3@2 | independent dE 9.21 ssim 0.372 psnr 17.12 dEBlur 7.29 | joint dE 8.76 ssim 0.373 psnr 17.08 dEBlur 6.93
+ 48b endpoints 4/4/4 ×2 + 4x3@2 | independent dE 9.22 ssim 0.372 psnr 17.11 dEBlur 7.30 | joint dE 8.83 ssim 0.371 psnr 17.06 dEBlur 7.00
+ 48b endpoints 3/3/3 ×2 + 5x3@2 | independent dE 9.52 ssim 0.395 psnr 16.96 dEBlur 7.60 | joint dE 8.83 ssim 0.392 psnr 17.09 dEBlur 7.03
+ 64b endpoints 5/3/4 ×2 + 5x4@2 | independent dE 8.72 ssim 0.459 psnr 17.57 dEBlur 6.80 | joint dE 8.15 ssim 0.463 psnr 17.60 dEBlur 6.28
+ 64b endpoints 5/4/5 ×2 + 4x3@3 | independent dE 8.77 ssim 0.385 psnr 17.44 dEBlur 6.73 | joint dE 8.44 ssim 0.386 psnr 17.28 dEBlur 6.55
+ 68b endpoints 4/3/3 ×2 + 6x4@2 | independent dE 8.62 ssim 0.484 psnr 17.61 dEBlur 6.73 | joint dE 8.20 ssim 0.471 psnr 17.65 dEBlur 6.36
+ 96b endpoints 5/3/4 ×2 + 6x4@3 | independent dE 7.96 ssim 0.500 psnr 18.07 dEBlur 5.86 | joint dE 7.58 ssim 0.498 psnr 18.00 dEBlur 5.64
+ 96b endpoints 5/3/4 ×2 + 6x6@2 | independent dE 8.18 ssim 0.546 psnr 18.03 dEBlur 6.35 | joint dE 7.43 ssim 0.551 psnr 18.25 dEBlur 5.60
+ 96b endpoints 5/4/4 ×2 + 7x5@2 | independent dE 8.25 ssim 0.542 psnr 18.02 dEBlur 6.40 | joint dE 7.50 ssim 0.544 psnr 18.16 dEBlur 5.66
+128b endpoints 6/5/5 ×2 + 8x6@2 | independent dE 8.10 ssim 0.585 psnr 18.20 dEBlur 6.35 | joint dE 7.03 ssim 0.600 psnr 18.60 dEBlur 5.19
+129b endpoints 5/3/4 ×2 + 7x5@3 | independent dE 7.53 ssim 0.578 psnr 18.52 dEBlur 5.43 | joint dE 7.01 ssim 0.579 psnr 18.48 dEBlur 5.08
+
+real	0m43.994s
+user	0m42.339s
+sys	0m6.749s

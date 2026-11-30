@@ -1,0 +1,6 @@
+lab-codec-seps-16-x4y5: dE 10.59  ssim 0.271  psnr 16.03  dEBlur 8.85 
+lab-codec-seps-20-x4y5: dE 10.10  ssim 0.304  psnr 16.34  dEBlur 8.29 
+lab-codec-seps-20: dE 10.04  ssim 0.307  psnr 16.38  dEBlur 8.23 
+lab-codec-seps-24-x5y6: dE 9.56  ssim 0.335  psnr 16.61  dEBlur 7.76 
+lab-codec-seps-28-x5y6: dE 9.33  ssim 0.357  psnr 16.72  dEBlur 7.52 
+lab-codec-seps-32-x5y6: dE 9.15  ssim 0.375  psnr 16.86  dEBlur 7.33 

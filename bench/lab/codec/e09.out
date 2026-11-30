@@ -1,0 +1,30 @@
+gradient 2 stops Lab + angle (7 DOF) | dE 10.75 ssim 0.209 psnr 15.84 dEBlur 9.05
+gradient 3 stops Lab + angle (10 DOF) | dE 9.62 ssim 0.275 psnr 16.40 dEBlur 7.87
+gradient 4 stops Lab + angle (13 DOF) | dE 9.31 ssim 0.313 psnr 16.62 dEBlur 7.55
+gradient 6 stops Lab + angle (19 DOF) | dE 8.83 ssim 0.353 psnr 16.87 dEBlur 7.08
+gradient 3 stops L-only + flat ab + angle (6 DOF) | dE 9.90 ssim 0.276 psnr 16.27 dEBlur 8.15
+gradient 4 stops L-only + flat ab + angle (7 DOF) | dE 9.61 ssim 0.317 psnr 16.46 dEBlur 7.87
+gradient 6 stops L-only + flat ab + angle (9 DOF) | dE 9.23 ssim 0.353 psnr 16.65 dEBlur 7.50
+gradient 8 stops L-only + flat ab + angle (11 DOF) | dE 9.12 ssim 0.382 psnr 16.75 dEBlur 7.41
+base + 1 blobs (L amplitude) ~20b at 3b/amplitude, 7.2b position+size | dE 10.23 ssim 0.278 psnr 16.05 dEBlur 8.48
+base + 2 blobs (L amplitude) ~30b at 3b/amplitude, 7.2b position+size | dE 9.24 ssim 0.343 psnr 16.78 dEBlur 7.40
+base + 3 blobs (L amplitude) ~41b at 3b/amplitude, 7.2b position+size | dE 8.65 ssim 0.391 psnr 17.18 dEBlur 6.77
+base + 4 blobs (L amplitude) ~51b at 3b/amplitude, 7.2b position+size | dE 8.26 ssim 0.430 psnr 17.45 dEBlur 6.34
+base + 6 blobs (L amplitude) ~71b at 3b/amplitude, 7.2b position+size | dE 7.80 ssim 0.471 psnr 17.77 dEBlur 5.84
+base + 8 blobs (L amplitude) ~92b at 3b/amplitude, 7.2b position+size | dE 7.51 ssim 0.504 psnr 17.97 dEBlur 5.55
+base + 1 blobs (Lab amplitude) ~26b at 3b/amplitude, 7.2b position+size | dE 10.11 ssim 0.273 psnr 16.14 dEBlur 8.36
+base + 2 blobs (Lab amplitude) ~42b at 3b/amplitude, 7.2b position+size | dE 8.99 ssim 0.342 psnr 16.94 dEBlur 7.13
+base + 3 blobs (Lab amplitude) ~59b at 3b/amplitude, 7.2b position+size | dE 8.33 ssim 0.387 psnr 17.42 dEBlur 6.41
+base + 4 blobs (Lab amplitude) ~75b at 3b/amplitude, 7.2b position+size | dE 7.83 ssim 0.421 psnr 17.80 dEBlur 5.86
+base + 6 blobs (Lab amplitude) ~107b at 3b/amplitude, 7.2b position+size | dE 7.27 ssim 0.469 psnr 18.21 dEBlur 5.26
+base + 8 blobs (Lab amplitude) ~140b at 3b/amplitude, 7.2b position+size | dE 6.89 ssim 0.495 psnr 18.51 dEBlur 4.85
+palette 2 colours (unquantised) + 3x2 map @1b (6b map + ~20-24b colours) | dE 10.28 ssim 0.247 psnr 16.17 dEBlur 8.50
+palette 2 colours (unquantised) + 4x3 map @1b (12b map + ~20-24b colours) | dE 9.45 ssim 0.317 psnr 16.61 dEBlur 7.68
+palette 2 colours (unquantised) + 4x3 map @2b (24b map + ~20-24b colours) | dE 8.63 ssim 0.371 psnr 17.17 dEBlur 6.75
+palette 2 colours (unquantised) + 6x4 map @1b (24b map + ~20-24b colours) | dE 8.81 ssim 0.392 psnr 17.09 dEBlur 7.03
+palette 2 colours (unquantised) + 6x4 map @2b (48b map + ~20-24b colours) | dE 7.81 ssim 0.477 psnr 17.79 dEBlur 5.90
+palette 2 colours (unquantised) + 8x6 map @1b (48b map + ~20-24b colours) | dE 8.12 ssim 0.484 psnr 17.69 dEBlur 6.40
+
+real	0m45.970s
+user	0m44.960s
+sys	0m5.663s

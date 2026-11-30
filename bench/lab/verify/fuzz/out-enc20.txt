@@ -1,1 +1,2 @@
 A. stage 1 against my brute force over 2^20 payloads
+  kodim05      brute 153187 stage1 153187 SAME | resample max diff 4.4e-16 | grid dE: stage1 8.045, default encoder 8.572 (payload 173604, rank 24), best of 2^20 7.823 (payload -179037) | 25.8 s

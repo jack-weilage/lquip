@@ -1,6 +1,6 @@
 {
 	"name": "lquip",
-	"version": "1.0.0",
+	"version": "1.1.0",
 	"description": "A lightweight library for generating smarter low-quality image placeholders (LQIP).",
 	"author": "Jack Weilage",
 	"keywords": [
